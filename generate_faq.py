@@ -3,7 +3,7 @@
 OZ Sponsor Jobs - AI-Optimized (AEO / GEO) Visa Sponsorship FAQ Engine
 File: generate_faq.py
 Description: Generates the master /faq/index.html knowledge hub, embeds dual Schema.org
-             (FAQPage + BreadcrumbList), and renders 30 authoritative PAA Q&As designed
+             (FAQPage + BreadcrumbList), and renders 37 authoritative PAA Q&As designed
              specifically for Google AI Overviews, Perplexity, and rich snippet extraction.
 """
 
@@ -694,6 +694,111 @@ FAQ_MODULES = [
                 """
             }
         ]
+    },
+    {
+        "id": "module-top-searched-questions",
+        "title": "6. Top Searched Sponsorship Questions",
+        "badge": "Top Searched Questions",
+        "questions": [
+            {
+                "id": "q31",
+                "q": "How long does sponsorship take, from job offer to visa grant?",
+                "bluf": "There is no single clock. Employer sponsorship has three separate stages, and each one must be approved: 1) Sponsorship — the employer is approved as a sponsor. 2) Nomination — the employer nominates you for a specific job. 3) Visa — you apply for the 482 (or 186/494) visa itself.",
+                "legal": "Department of Home Affairs - Employer Sponsorship Processing Times",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  There is no single clock. Employer sponsorship has three separate stages, and each one must be approved: 1) Sponsorship — the employer is approved as a sponsor. 2) Nomination — the employer nominates you for a specific job. 3) Visa — you apply for the 482 (or 186/494) visa itself.
+                </div>
+                <p>Processing times change month to month, so any fixed number of months quoted online goes stale quickly. Check the current Home Affairs processing times for your stream before you plan travel or resign. Method: get the job offer in writing first, confirm the salary is at least A$79,423 and at market rate, then ask the employer which stage they are at — an approved sponsor with a lodged nomination is much faster than an employer starting from zero. More on <a href="../guides/find-482-visa-sponsorship-job-australia.html">finding a genuine sponsor</a>.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Employer Sponsorship Processing Times</span>
+                """
+            },
+            {
+                "id": "q32",
+                "q": "Can I get sponsorship without Australian work experience?",
+                "bluf": "Usually, yes. Australian experience is generally not required for a 482. Relevant overseas experience counts when it is genuine and evidenced — the 482 generally asks for at least 1 year of relevant experience.",
+                "legal": "Department of Home Affairs - Subclass 482 Experience Requirements",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  Usually, yes. Australian experience is generally not required for a 482. Relevant overseas experience counts when it is genuine and evidenced — the 482 generally asks for at least 1 year of relevant experience.
+                </div>
+                <p>What you still need: an occupation on the Core Skills Occupation List (CSOL), English at the required level, a skills assessment or licence where your occupation requires one, and a salary of at least A$79,423 and at market rate. Method: prepare reference letters and payslips that prove your overseas experience before you apply, so the employer can nominate you without delay.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Subclass 482 Experience Requirements</span>
+                """
+            },
+            {
+                "id": "q33",
+                "q": "Are there unskilled jobs with visa sponsorship?",
+                "bluf": "Be careful: standard 482 sponsorship needs a listed occupation and a salary of at least A$79,423, so most 'unskilled job with sponsorship' ads — cleaning, labouring, warehouse work — are not genuine 482 offers. Anyone asking you to pay for sponsorship is breaking the law.",
+                "legal": "Department of Home Affairs - Subclass 482 Occupation and Salary Requirements",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  Be careful: standard 482 sponsorship needs a listed occupation and a salary of at least A$79,423, so most 'unskilled job with sponsorship' ads — cleaning, labouring, warehouse work — are not genuine 482 offers. Anyone asking you to pay for sponsorship is breaking the law.
+                </div>
+                <p>The real routes for lower-skilled work are different programs: Working Holiday visas (eligible passports only), the PALM scheme (eligible Pacific countries, approved employers), and industry labour agreements and regional DAMA agreements. Method: if an ad promises sponsorship for an unskilled job with no occupation list and no salary figure, treat it as a scam until proven otherwise. <a href="../guides/dama-regional-sponsorship-agreements-explained.html">Regional options explained</a>.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Subclass 482 Occupation and Salary Requirements</span>
+                """
+            },
+            {
+                "id": "q34",
+                "q": "What if I lose my job or want to change sponsor on a 482?",
+                "bluf": "Your 482 is tied to your sponsor. If your employment ends, condition 8607 generally gives you up to 180 days at a time (365 days in total across the visa) to find a new approved sponsor, move to another visa, or leave Australia.",
+                "legal": "Department of Home Affairs - Subclass 482 Condition 8607",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  Your 482 is tied to your sponsor. If your employment ends, condition 8607 generally gives you up to 180 days at a time (365 days in total across the visa) to find a new approved sponsor, move to another visa, or leave Australia.
+                </div>
+                <p>During that window you may be able to work for other employers — check your exact conditions in VEVO. To change employer voluntarily, the new employer must be an approved sponsor and lodge a new nomination for you; for the same occupation you usually do not need a brand-new visa. Method: do not resign or stop working before you understand your 180-day dates, and get advice early — overstaying the window risks visa cancellation.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Subclass 482 Condition 8607</span>
+                """
+            },
+            {
+                "id": "q35",
+                "q": "Can I add my partner or children to my 482?",
+                "bluf": "Yes. A spouse or de facto partner and dependent children can be included in your original application, or added later as subsequent entrants.",
+                "legal": "Department of Home Affairs - Subclass 482 Family Members",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  Yes. A spouse or de facto partner and dependent children can be included in your original application, or added later as subsequent entrants.
+                </div>
+                <p>For a later application you generally need your sponsor's written agreement to sponsor your family too, evidence of a genuine relationship (for a partner), and health and character checks for each family member. Parents and siblings do not qualify as family unit members on a 482. Method: tell your employer about your family before nomination, so their agreement covers everyone from the start.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Subclass 482 Family Members</span>
+                """
+            },
+            {
+                "id": "q36",
+                "q": "How does the 494 lead to permanent residence (191)?",
+                "bluf": "The 494 is a 5-year regional employer-sponsored visa: the job must be in regional Australia (everywhere except Sydney, Melbourne and Brisbane).",
+                "legal": "Department of Home Affairs - Subclass 494 and Subclass 191",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  The 494 is a 5-year regional employer-sponsored visa: the job must be in regional Australia (everywhere except Sydney, Melbourne and Brisbane).
+                </div>
+                <p>It generally requires you to be under 45, have a skills assessment, at least 3 years of relevant experience, Competent English, and a salary of at least A$79,423 and at market rate. After 3 years living and working regionally on the 494, with tax records to prove it, you can apply for the subclass 191 permanent visa. Method: compare 482, 186 and 494 before accepting an offer — the regional path is slower to PR but opens jobs the cities cannot sponsor.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Subclass 494 and Subclass 191</span>
+                """
+            },
+            {
+                "id": "q37",
+                "q": "Who pays what? The costs of sponsorship",
+                "bluf": "The employer must pay sponsorship approval, the nomination charge, and the Skilling Australians Fund (SAF) levy. By law the employer cannot recover these costs from you, and paying for sponsorship itself is illegal.",
+                "legal": "Department of Home Affairs - Sponsorship Costs and SAF Levy",
+                "answer_html": """
+                <div class="bluf-box">
+                  <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
+                  The employer must pay sponsorship approval, the nomination charge, and the Skilling Australians Fund (SAF) levy. By law the employer cannot recover these costs from you, and paying for sponsorship itself is illegal.
+                </div>
+                <p>Your own visa application charge is normally your cost, unless the employer chooses to pay it. Government charges change, so confirm the current amounts on Home Affairs before budgeting. Method: ask for every cost in writing before you sign. If anyone asks you to pay for the nomination, the SAF levy, or 'sponsorship' itself, walk away. <a href="../guides/sponsored-salary-market-rate-australia.html">Salary rules explained</a> — <a href="../guides/482-to-186-trt-pathway-timeline.html">482 to permanent residence</a>.</p>
+                <span class="legal-authority-badge">&#128220; Source: Department of Home Affairs - Sponsorship Costs and SAF Levy</span>
+                """
+            }
+        ]
     }
 ]
 
@@ -709,7 +814,7 @@ def clean_text_for_schema(html_str: str) -> str:
 def build_faq_html() -> str:
     canonical_url = f"{SITE_DOMAIN}/faq/"
     title_seo = "Australian Visa Sponsorship FAQ (2026) | Rules, 482 Jobs & Pathways"
-    meta_desc = "Authoritative 2026 guide answering the top 30 Australian visa sponsorship questions. Comprehensive legal criteria for Subclass 482, 186, 494, TSMIT, and sponsoring employers."
+    meta_desc = "Authoritative 2026 guide answering the top 37 Australian visa sponsorship questions. Comprehensive legal criteria for Subclass 482, 186, 494, TSMIT, and sponsoring employers."
 
     # Build Schema.org FAQPage data
     schema_main_entity = []
@@ -917,6 +1022,7 @@ def build_faq_html() -> str:
         <button class="faq-tab-btn" data-target="module-roles-sectors">Warehouse, Drivers & Trades</button>
         <button class="faq-tab-btn" data-target="module-companies-employers">Accredited Companies</button>
         <button class="faq-tab-btn" data-target="module-international-comparisons">UK & Global Comparisons</button>
+        <button class="faq-tab-btn" data-target="module-top-searched-questions">Top Searched Questions</button>
       </div>
 
       <!-- FAQ Modules Output -->
