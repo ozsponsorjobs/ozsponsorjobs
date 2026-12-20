@@ -1228,6 +1228,22 @@ def validate_job(job: dict) -> tuple[bool, str]:
     if state not in AU_STATES:
         return False, f"Invalid state: {state}"
 
+    # Sponsorship negation: fetched jobs are tagged 482/186/494 from the source
+    # query, so reject any ad that rules sponsorship out before it is recorded
+    # or reaches a sponsorship hub.
+    _no_sponsorship = [
+        r"\bno\s+(?:visa\s+)?sponsorship\b",
+        r"\b(?:visa\s+)?sponsorship\s+(?:is\s+|will\s+be\s+)?(?:not|n't|no\s+longer)\s+(?:available|offered|provided|supported|considered)\b",
+        r"\b(?:do\s+not|don't|does\s+not|doesn't|cannot|can't|can\s+not|will\s+not|won't|unable\s+to)\s+(?:\w+\s+){0,3}?(?:offer|provide|support)?\s*(?:visa\s+)?sponsorship\b",
+        r"\bnot\s+(?:able\s+to\s+)?(?:offer|provide|sponsor)\b[^.]{0,40}\b(?:visa|sponsorship)\b",
+        r"\b(?:must|required\s+to|need\s+to|needs\s+to)\s+have\s+(?:full|unrestricted|permanent)\s+(?:australian\s+)?working\s+rights\b",
+        r"\b(?:full|unrestricted)\s+(?:australian\s+)?working\s+rights\s+(?:is\s+|are\s+)?(?:required|essential|mandatory)\b",
+        r"\b(?:australian\s+)?(?:citizens?|permanent\s+residents?)\s+only\b",
+        r"\bonly\s+(?:australian\s+)?(?:citizens?|permanent\s+residents?)\b",
+    ]
+    if any(re.search(p, desc, re.IGNORECASE) for p in _no_sponsorship):
+        return False, "Description states no visa sponsorship / full working rights required."
+
     has_valid_visa = any(v in ["482", "186", "494", "tss", "dama", "sponsorship", "sponsor"] for v in visas)
     if not has_valid_visa:
         return False, "No valid sponsorship visa."
@@ -1237,6 +1253,12 @@ def validate_job(job: dict) -> tuple[bool, str]:
     _smin, _smax = job.get("salary_min"), job.get("salary_max")
     if _smin is not None and (_smin <= 0 or (_smax is not None and _smax < _smin)):
         return False, "Invalid salary range."
+    # CSIT floor: a stated salary whose maximum is below the 79,423 Core
+    # Skills Income Threshold cannot support 482/186/494 sponsorship, so keep
+    # it out of the sponsorship hubs. Unspecified pay is not excluded here.
+    _stated_max = _smax if _smax is not None else _smin
+    if _stated_max is not None and _stated_max < 79423:
+        return False, "Stated salary maximum is below the 79,423 CSIT."
 
     return True, "Valid"
 
@@ -1312,7 +1334,7 @@ def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple
     sal_min = job.get('salary_min')
     sal_max = job.get('salary_max')
     sal_display = job.get('salary_display')
-    est_super = int(sal_min * 0.115) if sal_min else None
+    est_super = int(sal_min * 0.12) if sal_min else None
     total_package = (sal_min + est_super) if sal_min else None
 
 
@@ -3287,7 +3309,7 @@ def update_sitemap(valid_jobs_with_slugs: list[tuple[dict, str]]):
     '  </url>',
 ]
 
-hubs_xml_lines = [
+    hubs_xml_lines = [
         '  <!-- Programmatic Visa Category Hubs -->',
     ]
     for v_hub in VISA_HUBS:
