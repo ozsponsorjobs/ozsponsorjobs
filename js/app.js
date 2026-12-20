@@ -9080,84 +9080,6 @@ const JOBS_DATA = [
     "description": "Community Physiotherapist Key Points Permanent opportunity with a varied caseload and the flexibility to work across different community settings Relocation assistance and settling-in support may be available for eligibl..."
   },
   {
-    "id": "adzuna-5936753857",
-    "title": "Trainee Optical Dispenser | Castle Hill | No optical experience Required !",
-    "company": "Eyecare Recruitment",
-    "logoInitial": "E",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$54,000 - $90,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-22",
-    "slug": "sydney-trainee-optical-dispenser-castle-hill-no-optical-experience-required-482-186-sponsorship",
-    "url": "jobs/sydney-trainee-optical-dispenser-castle-hill-no-optical-experience-required-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5936753857?utm_medium=api&utm_source=13c876f1",
-    "description": "Start a new career with our client, an optical practice in Castle Hill. This part-time opportunity combines reception and optical dispensing, with support to complete the Certificate IV in Optical Dispensing. Why join th..."
-  },
-  {
-    "id": "adzuna-5936531774",
-    "title": "Registered Nurse - Community Aged Care",
-    "company": "Talent Quarter Pty Limited",
-    "logoInitial": "T",
-    "location": "Darwin, NT",
-    "state": "NT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-21",
-    "slug": "darwin-registered-nurse-community-aged-care-482-494-sponsorship",
-    "url": "jobs/darwin-registered-nurse-community-aged-care-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/5936531774?se=ek4lQm7N8RGI54QPRiQJtQ&utm_medium=api&utm_source=13c876f1&v=5C98501977472C167F5243D7D0C9638A4C496164",
-    "description": "Registered Nurse – Aged Care | Darwin, NT FREE Accommodation | Company Car Ready for a change of scenery? Relocate to sunny Darwin with FREE accommodation, a company car and excellent career opportunities! We're recruiti..."
-  },
-  {
-    "id": "adzuna-5935475077",
-    "title": "Consultant Anaesthetics",
-    "company": "Connecting the Docs",
-    "logoInitial": "C",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$300,000 - $500,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-21",
-    "slug": "melbourne-consultant-anaesthetics-482-186-sponsorship",
-    "url": "jobs/melbourne-consultant-anaesthetics-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5935475077?utm_medium=api&utm_source=13c876f1",
-    "description": "Consultant Anaesthetist Multiple Opportunities Across Victoria's Loddon Mallee Region Looking for More Than Just Another Anaesthetic Role? Connecting the Docs is partnering with several leading health services across Vic..."
-  },
-  {
     "id": "adzuna-5934277678",
     "title": "Occupational Therapist - Tailored Caseload",
     "company": "Brightside Recruitment",
@@ -9182,58 +9104,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-occupational-therapist-tailored-caseload-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5934277678?utm_medium=api&utm_source=13c876f1",
     "description": "Occupational Therapist Location: Western & Northern Melbourne Employment Type: Full-Time (Part-Time Also Considered) Salary: Up to $115k  Super  bonuses  car options We’re partnering with one of our long-standing and mos..."
-  },
-  {
-    "id": "jooble-4071010203346431105",
-    "title": "SOC Monitoring and Response Analyst II",
-    "company": "Mastercard",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-20",
-    "slug": "sydney-soc-monitoring-and-response-analyst-ii-482-186-sponsorship",
-    "url": "jobs/sydney-soc-monitoring-and-response-analyst-ii-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/4071010203346431105",
-    "description": " Our Purpose  Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a w..."
-  },
-  {
-    "id": "jooble-3748758234085527849",
-    "title": "Manager, Payments Solutions & Commercialisation (ANZ)",
-    "company": "Mastercard",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-20",
-    "slug": "sydney-manager-payments-solutions-commercialisation-anz-482-186-sponsorship",
-    "url": "jobs/sydney-manager-payments-solutions-commercialisation-anz-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3748758234085527849",
-    "description": " Our Purpose  Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a w..."
   },
   {
     "id": "adzuna-5923682822",
@@ -9390,32 +9260,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-licensed-qualified-electrician-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5903358259?utm_medium=api&utm_source=13c876f1",
     "description": "Position Title: Licensed / Qualified Electrician Location: Melbourne, Victoria, Australia Employment Type: Full-Time Salary: Up to $100,000-120,000 AUD per annum (approx. ₹50 Lakhs INR)  12% Superannuation  Penalties Abo..."
-  },
-  {
-    "id": "jooble--7015965452741628787",
-    "title": "Head of Data Platform Engineering & Delivery",
-    "company": "ASX Limited",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-09-29",
-    "slug": "sydney-head-of-data-platform-engineering-delivery-482-186-sponsorship",
-    "url": "jobs/sydney-head-of-data-platform-engineering-delivery-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-7015965452741628787",
-    "description": " ASX: Powering Australia's financial markets  Why join the ASX?\r\n When you join ASX, you’re joining a company with a strong purpose – to power a stronger economic future by enabling a fair and dynamic marketplace for all..."
   },
   {
     "id": "adzuna-5896056643",
