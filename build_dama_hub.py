@@ -148,7 +148,7 @@ html_content = f"""<!DOCTYPE html>
             "name": "What concessions does a DAMA visa offer over standard 482 visas?",
             "acceptedAnswer": {{
               "@type": "Answer",
-              "text": "DAMA agreements offer four critical concessions: 1. Age Concessions: Nominees can be sponsored and transition to Permanent Residency up to age 50 or 55 (compared to the strict 45-year cutoff for standard 186/482 PR). 2. English Concessions: Lower English test scores accepted (e.g., IELTS 4.5 or 5.0 overall). 3. TSMIT Salary Concessions: Up to a 10% reduction on the statutory $73,150 AUD salary threshold. 4. Expanded Occupation Lists: Access to hundreds of occupations not on the standard skilled lists (such as truck drivers, farm supervisors, aged care workers, and hospitality supervisors)."
+              "text": "DAMA agreements offer four critical concessions: 1. Age Concessions: Nominees can be sponsored and transition to Permanent Residency up to age 50 or 55 (compared to the strict 45-year cutoff for standard 186/482 PR). 2. English Concessions: Lower English test scores accepted (e.g., IELTS 4.5 or 5.0 overall). 3. TSMIT Salary Concessions: Up to a 10% reduction on the statutory $79,423 AUD salary threshold. 4. Expanded Occupation Lists: Access to hundreds of occupations not on the standard skilled lists (such as truck drivers, farm supervisors, aged care workers, and hospitality supervisors)."
             }}
           }},
           {{
@@ -164,7 +164,7 @@ html_content = f"""<!DOCTYPE html>
             "name": "Which regions in Australia have active DAMA agreements?",
             "acceptedAnswer": {{
               "@type": "Answer",
-              "text": "There are 12 active DAMA regions across Australia: 1. South Australia (Adelaide City & Regional SA). 2. Northern Territory (entire territory). 3. Western Australia (Pilbara, Goldfields, Kimberley, South West). 4. New South Wales (Orana Region). 5. Victoria (Great South Coast / Warrnambool). 6. Queensland (Far North Queensland / Cairns, Townsville). 7. Tasmania (statewide)."
+              "text": "There are 13 Active DAMA regions across Australia: 1. South Australia (Adelaide City & Regional SA). 2. Northern Territory (entire territory). 3. Western Australia (Pilbara, Goldfields, Kimberley, South West). 4. New South Wales (Orana Region). 5. Victoria (Great South Coast / Warrnambool). 6. Queensland (Far North Queensland / Cairns, Townsville). 7. Tasmania (statewide)."
             }}
           }},
           {{
@@ -249,7 +249,7 @@ html_content = f"""<!DOCTYPE html>
       <div style="display:flex; flex-wrap:wrap; gap:1.5rem; font-size:0.85rem; color:#94a3b8; border-top:1px solid rgba(255,255,255,0.15); padding-top:1.25rem;">
         <span><strong>Updated:</strong> October 2026</span>
         <span><strong>Legal Basis:</strong> Migration Regulations 1994 (Labour Agreement Stream)</span>
-        <span><strong>Coverage:</strong> 12 Active Australian DAMA Regions</span>
+        <span><strong>Coverage:</strong> 13 Active Australian DAMA Regions</span>
       </div>
     </div>
   </header>
@@ -261,7 +261,7 @@ html_content = f"""<!DOCTYPE html>
     <div class="bluf-box" style="margin-top:0; margin-bottom: 2.5rem;">
       <strong class="bluf-label">&#10004; Direct Answer (BLUF)</strong>
       <p style="margin-top:0.35rem; color:#064e3b; font-size:1.02rem; line-height:1.65;">
-        A <strong>Designated Area Migration Agreement (DAMA)</strong> is Australia's premier regional sponsorship mechanism. Unlike standard Subclass 482 or 186 visas which enforce a strict 45-year age limit and $73,150 TSMIT salary floor, DAMA permits regional employers in designated zones (like South Australia, Pilbara, Goldfields, and NT) to sponsor candidates <strong>up to age 50 or 55</strong>, with <strong>lower IELTS/PTE English scores</strong> and a <strong>10% TSMIT concession</strong>, backed by a statutory pathway to Permanent Residency (Subclass 186 Labour Agreement stream) after 3 years.
+        A <strong>Designated Area Migration Agreement (DAMA)</strong> is Australia's premier regional sponsorship mechanism. Unlike standard Subclass 482 or 186 visas which enforce a strict 45-year age limit and $79,423 TSMIT salary floor, DAMA permits regional employers in designated zones (like South Australia, Pilbara, Goldfields, and NT) to sponsor candidates <strong>up to age 50 or 55</strong>, with <strong>lower IELTS/PTE English scores</strong> and a <strong>10% TSMIT concession</strong>, backed by a statutory pathway to Permanent Residency (Subclass 186 Labour Agreement stream) after 3 years.
       </p>
       <div class="legal-authority-badge">
         &#128220; Source: Australian Department of Home Affairs - Designated Area Migration Agreements Framework
@@ -274,7 +274,7 @@ html_content = f"""<!DOCTYPE html>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0.5rem; font-size:0.92rem;">
         <a href="#what-is-dama" style="color:#004575; font-weight:500;">&bull; 1. What is DAMA &amp; How It Works</a>
         <a href="#dama-concessions" style="color:#004575; font-weight:500;">&bull; 2. Key Concessions (Age 55 &amp; English)</a>
-        <a href="#active-regions" style="color:#004575; font-weight:500;">&bull; 3. The 12 Active DAMA Regions</a>
+        <a href="#active-regions" style="color:#004575; font-weight:500;">&bull; 3. The 13 Active DAMA Regions</a>
         <a href="#pr-pathway" style="color:#004575; font-weight:500;">&bull; 4. Permanent Residency (Subclass 186)</a>
         <a href="#regional-jobs" style="color:#004575; font-weight:500;">&bull; 5. Active Regional Sponsorship Jobs</a>
         <a href="#faq-section" style="color:#004575; font-weight:500;">&bull; 6. Frequently Asked Questions (FAQ)</a>
@@ -338,8 +338,8 @@ html_content = f"""<!DOCTYPE html>
             </tr>
             <tr>
               <td><strong>TSMIT Minimum Salary</strong></td>
-              <td>Strict AUD $73,150 + Super</td>
-              <td><strong>Up to 10% TSMIT Concession</strong> (~$65,835 AUD)</td>
+              <td>Strict AUD $79,423 + Super</td>
+              <td><strong>TSMIT Concession</strong> (concession varies by agreement)</td>
               <td><span style="color:#047857; font-weight:700;">Realistic regional business wage</span></td>
             </tr>
             <tr>
@@ -359,10 +359,10 @@ html_content = f"""<!DOCTYPE html>
       </div>
     </section>
 
-    <!-- SECTION 3: The 12 Active DAMA Regions -->
+    <!-- SECTION 3: The 13 Active DAMA Regions -->
     <section id="active-regions" style="margin-bottom: 3.5rem;">
       <h2 style="font-size: 1.85rem; font-weight: 800; color: #002b49; margin-bottom: 1rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.5rem;">
-        3. The 12 Active DAMA Regional Agreements in Australia
+        3. The 13 Active DAMA Regional Agreements in Australia
       </h2>
 
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem;">

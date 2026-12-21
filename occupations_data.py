@@ -20,7 +20,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Short-term Skilled Occupation List (STSOL) & MLTSSL (via DAMA/Regional)",
         "sector": "hospitality",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $75,000 - $115,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $75,000 - $115,000)",
         "pr_pathways": "Subclass 186 (TRT Stream after 2 years on 482), Subclass 494 to 191 Regional PR, and DAMA Labor Agreements.",
         "duties": [
             "Designing innovative menus, planning recipe costing, and monitoring kitchen budgets.",
@@ -41,7 +41,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Short-term Skilled Occupation List (STSOL)",
         "sector": "hospitality",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $73,150 - $85,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $79,423 - $85,000)",
         "pr_pathways": "Subclass 482 TSS to 186 TRT transition, Subclass 494 Regional SESR to Subclass 191 PR, and regional DAMA concessions.",
         "duties": [
             "Seasoning and cooking food according to specified recipes and dietary needs.",
@@ -62,7 +62,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL) & Regional / DAMA",
         "sector": "hospitality",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $75,000 - $95,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $75,000 - $95,000)",
         "pr_pathways": "Subclass 482 TSS with TRT transition to Subclass 186 PR, Subclass 494 SESR regional stream, or DAMA company-specific agreements.",
         "duties": [
             "Directing day-to-day hospitality operations, dining room management, and customer service delivery.",
@@ -87,7 +87,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Nursing and Midwifery Accreditation Council (ANMAC)",
         "skills_list": "Priority Migration Skilled Occupation List (PMSOL) / MLTSSL",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $125,000 + penalties)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $125,000 + penalties)",
         "pr_pathways": "Immediate Direct Entry PR via Subclass 186 ENS, Subclass 482 TSS with fast-track processing, Subclass 189/190 points stream, or Subclass 494 regional.",
         "duties": [
             "Assessing, planning, implementing, and evaluating nursing care for acute and chronic patients.",
@@ -108,7 +108,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Nursing and Midwifery Accreditation Council (ANMAC)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $88,000 - $120,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $88,000 - $120,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT, and Subclass 494 Regional PR.",
         "duties": [
             "Providing antenatal, intrapartum, and postnatal care to mothers and infants.",
@@ -169,7 +169,7 @@ ANZSCO_HUBS = [
         "authority": "ANMAC / ACWA (Labour Agreement)",
         "skills_list": "Aged Care Industry Labour Agreement (Direct PR Pathway)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD or Labour Agreement conceeded award rate + penalties",
+        "salary_guide": "TSMIT $79,423 AUD or Labour Agreement conceeded award rate + penalties",
         "pr_pathways": "Aged Care Industry Labour Agreement: Direct transition to Subclass 186 PR after 2 years of qualifying sponsorship with an approved aged care provider.",
         "duties": [
             "Assisting elderly and disabled residents with personal hygiene, mobility, and daily living activities.",
@@ -190,7 +190,7 @@ ANZSCO_HUBS = [
         "authority": "ANMAC / ACWA",
         "skills_list": "Aged Care Industry Labour Agreement (Concessions)",
         "sector": "healthcare",
-        "salary_guide": "$73,150 AUD award benchmark + shift penalties",
+        "salary_guide": "$79,423 AUD award benchmark + shift penalties",
         "pr_pathways": "Subclass 482 Labour Agreement transitioning to Subclass 186 Permanent Residency after 24 months of full-time service.",
         "duties": [
             "Delivering compassionate personal care, meal assistance, and physical transfer support.",
@@ -210,7 +210,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Physiotherapy Council (APC)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $80,000 - $110,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $80,000 - $110,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT, and Subclass 494 Regional PR.",
         "duties": [
             "Assessing physical dysfunction, musculoskeletal injuries, and neuromuscular disorders.",
@@ -230,7 +230,7 @@ ANZSCO_HUBS = [
         "authority": "Occupational Therapy Council (OTC)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $82,000 - $115,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $82,000 - $115,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional SESR.",
         "duties": [
             "Evaluating physical, cognitive, and sensory function in clients across all ages.",
@@ -250,7 +250,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Psychological Society (APS)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $90,000 - $135,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $90,000 - $135,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to TRT, and Subclass 494 Regional.",
         "duties": [
             "Administering standardized psychometric tests and cognitive assessments.",
@@ -270,7 +270,7 @@ ANZSCO_HUBS = [
         "authority": "Speech Pathology Australia (SPA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $80,000 - $110,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $80,000 - $110,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Assessing speech, language, voice, fluency, and swallowing disorders (dysphagia).",
@@ -310,7 +310,7 @@ ANZSCO_HUBS = [
         "authority": "Australasian Veterinary Boards Council (AVBC)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $130,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $130,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Diagnosing and medically treating companion animals, equine, or livestock.",
@@ -330,7 +330,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Association of Social Workers (AASW)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "healthcare",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $115,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $115,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Conducting risk assessments and safety plans for vulnerable children and families.",
@@ -354,7 +354,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Computer Society (ACS)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "technology",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $110,000 - $175,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $110,000 - $175,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT after 2 years, Subclass 189/190 points stream, or Subclass 494 Regional.",
         "duties": [
             "Designing, architecting, and writing scalable backend and frontend software services.",
@@ -375,7 +375,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Computer Society (ACS)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "technology",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $105,000 - $160,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $105,000 - $160,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Configuring, optimizing, and monitoring enterprise networks (LAN, WAN, SD-WAN).",
@@ -395,7 +395,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Computer Society (ACS)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "technology",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $115,000 - $180,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $115,000 - $180,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Monitoring Security Operations Center (SOC) telemetry, SIEM alerts, and endpoint anomalies.",
@@ -415,7 +415,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL) / Core Skills",
         "sector": "technology",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $95,000 - $150,000 + OTE)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $95,000 - $150,000 + OTE)",
         "pr_pathways": "Subclass 482 TSS with TRT transition to 186, Subclass 494 Regional SESR.",
         "duties": [
             "Identifying prospective enterprise clients for cloud, software, and managed IT solutions.",
@@ -439,7 +439,7 @@ ANZSCO_HUBS = [
         "authority": "Engineers Australia (EA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "engineering",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $95,000 - $160,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $95,000 - $160,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to TRT, and Subclass 494 Regional SESR.",
         "duties": [
             "Designing civil infrastructure including highways, bridges, tunnels, and water treatment plants.",
@@ -459,7 +459,7 @@ ANZSCO_HUBS = [
         "authority": "Engineers Australia (EA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "engineering",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $95,000 - $165,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $95,000 - $165,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Designing mechanical machinery, HVAC systems, fluid power, and thermodynamic equipment.",
@@ -479,7 +479,7 @@ ANZSCO_HUBS = [
         "authority": "Engineers Australia (EA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "engineering",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $100,000 - $165,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $100,000 - $165,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Designing high-voltage distribution networks, substations, and solar/wind renewable connections.",
@@ -523,7 +523,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $145,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $145,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT, Subclass 494 Regional SESR to 191 PR, and DAMA agreements.",
         "duties": [
             "Diagnosing and overhauling heavy diesel engines, hydraulic systems, and transmissions.",
@@ -543,7 +543,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $80,000 - $135,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $80,000 - $135,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Interpreting engineering blueprints, weld procedures (WPS), and metallurgical specifications.",
@@ -563,7 +563,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $82,000 - $130,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $82,000 - $130,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Fabricating precision metal components using CNC mills, lathes, and grinding machines.",
@@ -583,7 +583,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $75,000 - $110,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $75,000 - $110,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Preparing automotive surfaces, masking, applying primers, and color matching basecoats.",
@@ -603,7 +603,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $90,000 - $150,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $90,000 - $150,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT, Subclass 494 Regional SESR to 191 PR.",
         "duties": [
             "Installing, testing, and maintaining electrical wiring, switchboards, and conduit systems.",
@@ -623,7 +623,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $78,000 - $120,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $78,000 - $120,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Constructing structural timber frameworks, wall frames, roof trusses, and subfloors.",
@@ -643,7 +643,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $135,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $135,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Installing sanitary piping, stormwater drainage, and gas supply systems.",
@@ -663,7 +663,7 @@ ANZSCO_HUBS = [
         "authority": "Trades Recognition Australia (TRA)",
         "skills_list": "Short-term Skilled Occupation List (STSOL) & DAMA",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $73,150 - $105,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $79,423 - $105,000)",
         "pr_pathways": "Subclass 482 TSS to 186 TRT transition, Subclass 494 Regional SESR to 191 PR, and DAMA concessions.",
         "duties": [
             "Installing concrete and clay roof tiles, metal flashing, and waterproofing membranes.",
@@ -683,7 +683,7 @@ ANZSCO_HUBS = [
         "authority": "DAMA Regional Designated Area Authority",
         "skills_list": "Designated Area Migration Agreement (DAMA)",
         "sector": "trades",
-        "salary_guide": "TSMIT $73,150 AUD or DAMA conceeded award rate (Market: $80,000 - $130,000)",
+        "salary_guide": "TSMIT $79,423 AUD or DAMA conceeded award rate (Market: $80,000 - $130,000)",
         "pr_pathways": "Designated Area Migration Agreements (DAMA) offering direct transitions to Subclass 186 or Subclass 494 to 191 Permanent Residency in regional Australia.",
         "duties": [
             "Operating heavy rigid (HR), heavy combination (HC), or multi-combination (MC) transport rigs.",
@@ -707,7 +707,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Core Skills List / Regional Skilled List",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $75,000 - $110,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $75,000 - $110,000)",
         "pr_pathways": "Subclass 482 TSS with TRT transition to Subclass 186 PR, or Subclass 494 Regional SESR to 191 PR.",
         "duties": [
             "Planning, coordinating, and monitoring project milestones, project budgets, and resource allocation.",
@@ -727,7 +727,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL)",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $75,000 - $105,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $75,000 - $105,000)",
         "pr_pathways": "Subclass 482 TSS with TRT transition to 186, and Subclass 494 Regional SESR.",
         "duties": [
             "Directing administrative operations, recordkeeping, and operational budgets.",
@@ -747,7 +747,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL) / Core Skills",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $80,000 - $125,000 + commission)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $80,000 - $125,000 + commission)",
         "pr_pathways": "Subclass 482 TSS to 186 TRT transition and Subclass 494 Regional.",
         "duties": [
             "Interviewing candidates, conducting skills testing, and referencing prospective hires.",
@@ -767,7 +767,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL) / Core Skills",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $130,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $130,000)",
         "pr_pathways": "Subclass 482 TSS to 186 TRT transition, Subclass 494 Regional SESR to 191 PR.",
         "duties": [
             "Formulating multi-channel marketing campaigns, brand positioning, and go-to-market strategies.",
@@ -807,7 +807,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Short-term Skilled Occupation List (STSOL)",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super + Car allowance + Commission",
+        "salary_guide": "TSMIT $79,423 AUD + Super + Car allowance + Commission",
         "pr_pathways": "Subclass 482 TSS to 186 TRT transition and Subclass 494 Regional.",
         "duties": [
             "Representing industrial equipment, chemical, and building supply manufacturers.",
@@ -827,7 +827,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Core Skills Stream / Regional Employer Sponsor",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $95,000 - $160,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $95,000 - $160,000)",
         "pr_pathways": "Subclass 186 ENS, Subclass 482 TSS to TRT, and Subclass 494 Regional.",
         "duties": [
             "Directing cross-functional business operations, resource logistics, and supply chains.",
@@ -847,7 +847,7 @@ ANZSCO_HUBS = [
         "authority": "Australian Institute for Teaching and School Leadership (AITSL)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "management",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $82,000 - $120,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $82,000 - $120,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to TRT, Subclass 189/190 points stream, Subclass 494 Regional.",
         "duties": [
             "Delivering curriculum teaching across secondary subject specialisms or early childhood milestones.",
@@ -871,7 +871,7 @@ ANZSCO_HUBS = [
         "authority": "CPA Australia / Chartered Accountants ANZ (CA ANZ)",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "finance",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $85,000 - $140,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $85,000 - $140,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS to 186 TRT, Subclass 189/190 points stream, Subclass 494 Regional.",
         "duties": [
             "Preparing statutory financial statements, balance sheets, and tax compliance returns.",
@@ -891,7 +891,7 @@ ANZSCO_HUBS = [
         "authority": "VETASSESS",
         "skills_list": "Medium and Long-term Strategic Skills List (MLTSSL)",
         "sector": "finance",
-        "salary_guide": "TSMIT $73,150 AUD + Super (Market range: $95,000 - $165,000)",
+        "salary_guide": "TSMIT $79,423 AUD + Super (Market range: $95,000 - $165,000)",
         "pr_pathways": "Subclass 186 ENS Direct Entry PR, Subclass 482 TSS, and Subclass 494 Regional.",
         "duties": [
             "Building complex financial models (DCF, LBO), valuations, and sensitivity scenario analysis.",

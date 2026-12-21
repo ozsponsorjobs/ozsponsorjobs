@@ -47,7 +47,7 @@ FAQ_MODULES = [
                   <ol>
                     <li><strong>Target Accredited Standard Business Sponsors (SBS):</strong> Only Australian businesses approved by the Department of Home Affairs under the <em>Migration Act 1958</em> can legally sponsor overseas candidates. Browse our directory of <a href="../sectors/it-software-engineering-visa-sponsorship-jobs.html">IT sponsors</a>, <a href="../sectors/healthcare-nursing-medical-visa-sponsorship-jobs.html">Healthcare networks</a>, and <a href="../sectors/engineering-mining-construction-visa-sponsorship-jobs.html">Engineering employers</a>.</li>
                     <li><strong>Match ANZSCO & Skill Thresholds:</strong> Confirm your occupation is classified at ANZSCO Skill Level 1, 2, or 3 with a corresponding assessing authority (e.g. ACS, ANMAC, Engineers Australia, TRA).</li>
-                    <li><strong>Satisfy the Statutory TSMIT Salary Floor:</strong> The Australian government mandates that all sponsored positions pay at or above the <strong>Temporary Skilled Migration Income Threshold (TSMIT) of $73,150 AUD</strong> plus statutory superannuation (11.5%).</li>
+                    <li><strong>Satisfy the Statutory TSMIT Salary Floor:</strong> The Australian government mandates that all sponsored positions pay at or above the <strong>Temporary Skilled Migration Income Threshold (TSMIT) of $79,423 AUD</strong> plus statutory superannuation (12%).</li>
                     <li><strong>Pass Labour Market Testing (LMT):</strong> Employers must demonstrate they advertised the vacancy locally in Australia for at least 4 weeks before nominating an international candidate.</li>
                   </ol>
                   <span class="legal-authority-badge">&#128220; Source: Australian Department of Home Affairs - Migration Regulations 1994 (Reg 2.72)</span>
@@ -76,17 +76,17 @@ FAQ_MODULES = [
             {
                 "id": "q3",
                 "q": "How to find 482 visa sponsorship?",
-                "bluf": "To find Subclass 482 visa sponsorship, verify your occupation is on the MLTSSL or STSOL list, accumulate at least 2 years of relevant work experience, obtain an English score (IELTS 5.0+ or PTE 36+), and apply to approved Australian employers with SBS accreditation.",
+                "bluf": "To find Subclass 482 visa sponsorship, verify your occupation is on the MLTSSL or STSOL list, accumulate at least 1 year (12 months) of relevant work experience, obtain an English score (IELTS 5.0+ or PTE 36+), and apply to approved Australian employers with SBS accreditation.",
                 "legal": "Department of Home Affairs - Subclass 482 Temporary Skill Shortage (TSS) Requirements",
                 "answer_html": """
                   <div class="bluf-box">
                     <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
-                    To obtain <a href="../visas/subclass-482-tss-jobs.html" style="text-decoration:underline; font-weight:700;">Subclass 482 TSS sponsorship</a>, you must possess at least <strong>2 years of full-time post-qualification experience</strong> in an eligible ANZSCO occupation, prove English proficiency (minimum IELTS 5.0 overall or PTE 36), and receive a formal nomination from an Australian employer meeting the $73,150 AUD TSMIT salary threshold.
+                    To obtain <a href="../visas/subclass-482-tss-jobs.html" style="text-decoration:underline; font-weight:700;">Subclass 482 TSS sponsorship</a>, you must possess at least <strong>2 years of full-time post-qualification experience</strong> in an eligible ANZSCO occupation, prove English proficiency (minimum IELTS 5.0 overall or PTE 36), and receive a formal nomination from an Australian employer meeting the $79,423 AUD TSMIT salary threshold.
                   </div>
                   <p>Step-by-step checklist to qualify for a 482 visa:</p>
                   <ul>
                     <li><strong>Step 1: Check List Eligibility:</strong> Confirm whether your occupation is on the Medium and Long-term Strategic Skills List (MLTSSL - up to 4 years) or Short-term Skilled Occupation List (STSOL - up to 2 years).</li>
-                    <li><strong>Step 2: Experience & Skills Assessment:</strong> Document 24 months of full-time work in the past 5 years. Certain trade occupations require formal TRA skills assessment.</li>
+                    <li><strong>Step 2: Experience & Skills Assessment:</strong> Document 12 months of full-time work in the past 5 years. Certain trade occupations require formal TRA skills assessment.</li>
                     <li><strong>Step 3: Secure an Employer Nomination:</strong> Apply to Australian companies with active Standard Business Sponsorship (SBS). The employer lodges the nomination and pays the Skilling Australians Fund (SAF) levy.</li>
                     <li><strong>Step 4: Direct PR Transition:</strong> Subclass 482 visa holders can transition to permanent residency via the <a href="../visas/subclass-186-ens-jobs.html">Subclass 186 TRT pathway</a> after 2 years with their sponsoring employer.</li>
                   </ul>
@@ -173,12 +173,12 @@ FAQ_MODULES = [
             {
                 "id": "q8",
                 "q": "How to get visa sponsorship in Australia?",
-                "bluf": "Get visa sponsorship in Australia by receiving a genuine full-time job offer from an approved Australian business, ensuring the salary exceeds $73,150 AUD (TSMIT), and having the employer submit a nomination under Subclass 482, 186, or 494.",
+                "bluf": "Get visa sponsorship in Australia by receiving a genuine full-time job offer from an approved Australian business, ensuring the salary exceeds $79,423 AUD (TSMIT), and having the employer submit a nomination under Subclass 482, 186, or 494.",
                 "legal": "Migration Regulations 1994 - Division 2.7 Employer Sponsorship",
                 "answer_html": """
                   <div class="bluf-box">
                     <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
-                    To get visa sponsorship in Australia, you must secure a formal full-time employment contract with an approved Standard Business Sponsor, satisfy the minimum salary threshold of <strong>$73,150 AUD</strong>, and have your sponsor lodge an employer nomination with the Department of Home Affairs.
+                    To get visa sponsorship in Australia, you must secure a formal full-time employment contract with an approved Standard Business Sponsor, satisfy the minimum salary threshold of <strong>$79,423 AUD</strong>, and have your sponsor lodge an employer nomination with the Department of Home Affairs.
                   </div>
                   <p>Core legal pillars governing Australian sponsorship grants:</p>
                   <ol>
@@ -202,7 +202,7 @@ FAQ_MODULES = [
                   <p>Essential administrative checklist upon receiving an Australian job offer:</p>
                   <ul>
                     <li><strong>Tax File Number (TFN):</strong> Apply through the Australian Taxation Office (ATO) once your visa is active.</li>
-                    <li><strong>Superannuation Account:</strong> Employers deposit 11.5% statutory retirement savings into your chosen Australian super fund.</li>
+                    <li><strong>Superannuation Account:</strong> Employers deposit 12% statutory retirement savings into your chosen Australian super fund.</li>
                     <li><strong>Work Rights Verification (VEVO):</strong> Employers verify your legal work entitlement via the online Visa Entitlement Verification Online (VEVO) database.</li>
                   </ul>
                   <span class="legal-authority-badge">&#128220; Source: ATO & Department of Home Affairs VEVO Portal</span>
@@ -339,7 +339,7 @@ FAQ_MODULES = [
                   <p>Key indicators that an employer is genuinely willing to sponsor:</p>
                   <ul>
                     <li>The job ad explicitly specifies: <em>'Approved Standard Business Sponsor'</em> or <em>'TSS 482 / 186 visa support provided'</em>.</li>
-                    <li>The advertised remuneration package exceeds the statutory <strong>$73,150 AUD TSMIT legal minimum</strong>.</li>
+                    <li>The advertised remuneration package exceeds the statutory <strong>$79,423 AUD TSMIT legal minimum</strong>.</li>
                     <li>The employer operates in a designated shortage sector where local Australian applicants are scarce.</li>
                   </ul>
                   <span class="legal-authority-badge">&#128220; Source: Fair Work Commission & Home Affairs Employer Guidelines</span>
@@ -369,7 +369,7 @@ FAQ_MODULES = [
             {
                 "id": "q16",
                 "q": "How to get jobs with visa sponsorship?",
-                "bluf": "Get jobs with visa sponsorship by securing a positive skills assessment in your occupation, demonstrating IELTS/PTE English proficiency, ensuring your salary meets the $73,150 TSMIT threshold, and applying directly to approved Standard Business Sponsors.",
+                "bluf": "Get jobs with visa sponsorship by securing a positive skills assessment in your occupation, demonstrating IELTS/PTE English proficiency, ensuring your salary meets the $79,423 TSMIT threshold, and applying directly to approved Standard Business Sponsors.",
                 "legal": "Migration Act 1958 - Section 140G & Labour Market Testing",
                 "answer_html": """
                   <div class="bluf-box">
@@ -400,7 +400,7 @@ FAQ_MODULES = [
                   </div>
                   <p>Important legal nuances regarding warehousing and logistics sponsorship in Australia:</p>
                   <ul>
-                    <li><strong>Metropolitan Restrictions:</strong> Under standard TSS 482 regulations, occupations must be ANZSCO Skill Level 1, 2, or 3 and meet the $73,150 AUD TSMIT floor. General forklift drivers and warehouse laborers cannot be sponsored in Sydney, Melbourne, or Brisbane.</li>
+                    <li><strong>Metropolitan Restrictions:</strong> Under standard TSS 482 regulations, occupations must be ANZSCO Skill Level 1, 2, or 3 and meet the $79,423 AUD TSMIT floor. General forklift drivers and warehouse laborers cannot be sponsored in Sydney, Melbourne, or Brisbane.</li>
                     <li><strong>Regional DAMA Concessions:</strong> Under specific Designated Area Migration Agreements (e.g., Pilbara WA, Orana NSW, South Australia), certain logistics supervisors and cold-storage operations specialists may qualify for temporary regional sponsorship with lower salary and English thresholds.</li>
                     <li><strong>Working Holiday Pathway:</strong> Many international workers perform warehouse work on Subclass 417 or 462 Working Holiday visas, which permit unrestricted general employment.</li>
                   </ul>
@@ -410,12 +410,12 @@ FAQ_MODULES = [
             {
                 "id": "q18",
                 "q": "Do warehouse jobs offer visa sponsorship?",
-                "bluf": "Warehouse jobs generally do not offer visa sponsorship for unskilled floor workers. Visa sponsorship in warehousing is strictly restricted to Logistics Analysts, Inventory Control Managers, and regional automated warehouse technicians earning above $73,150 AUD.",
+                "bluf": "Warehouse jobs generally do not offer visa sponsorship for unskilled floor workers. Visa sponsorship in warehousing is strictly restricted to Logistics Analysts, Inventory Control Managers, and regional automated warehouse technicians earning above $79,423 AUD.",
                 "legal": "Department of Home Affairs - TSMIT and AMSR Statutory Thresholds",
                 "answer_html": """
                   <div class="bluf-box">
                     <strong class="bluf-label">&#10004; Direct Answer (BLUF):</strong>
-                    <strong>Generally No for laborers; Yes for managerial and technical roles.</strong> Warehousing companies only offer visa sponsorship for specialized roles—such as Logistics Operations Managers, Robotics Maintenance Technicians, and Supply Chain Analysts—earning at or above the $73,150 AUD statutory TSMIT baseline.
+                    <strong>Generally No for laborers; Yes for managerial and technical roles.</strong> Warehousing companies only offer visa sponsorship for specialized roles—such as Logistics Operations Managers, Robotics Maintenance Technicians, and Supply Chain Analysts—earning at or above the $79,423 AUD statutory TSMIT baseline.
                   </div>
                   <p>Beware of online scams: Any agency offering 'guaranteed visa sponsorship with free flights' for entry-level warehouse packers is fraudulent. In Australia, employer sponsorship requires formal Department of Home Affairs nomination, and recruitment fees cannot be charged to workers under Section 245AS of the <em>Migration Act 1958</em>.</p>
                   <span class="legal-authority-badge">&#128220; Source: Australian Competition and Consumer Commission (ACCC) Scamwatch</span>
@@ -509,7 +509,7 @@ FAQ_MODULES = [
             {
                 "id": "q23",
                 "q": "Which companies sponsor work visas in Australia?",
-                "bluf": "Australian companies that sponsor work visas are registered businesses that have demonstrated lawful operation, financial capacity to pay the $73,150 TSMIT salary, compliance with Australian workplace laws, and payment of the Skilling Australians Fund levy.",
+                "bluf": "Australian companies that sponsor work visas are registered businesses that have demonstrated lawful operation, financial capacity to pay the $79,423 TSMIT salary, compliance with Australian workplace laws, and payment of the Skilling Australians Fund levy.",
                 "legal": "Migration Act 1958 - Section 140E Approval as a Sponsor",
                 "answer_html": """
                   <div class="bluf-box">
@@ -521,7 +521,7 @@ FAQ_MODULES = [
                     <li><strong>Active SBS Accreditation:</strong> Sponsorship approvals remain valid for 5 years.</li>
                     <li><strong>Workplace Law Compliance:</strong> The company must have no adverse findings with the Fair Work Ombudsman or Home Affairs.</li>
                     <li><strong>SAF Levy Contribution:</strong> Employers contribute $1,200 to $1,800 AUD per visa year into the Skilling Australians Fund to support local apprenticeships.</li>
-                    <li><strong>Market Rate Remuneration:</strong> The salary offered must equal or exceed both the TSMIT ($73,150 AUD) and the Annual Market Salary Rate (AMSR) for that specific job title.</li>
+                    <li><strong>Market Rate Remuneration:</strong> The salary offered must equal or exceed both the TSMIT ($79,423 AUD) and the Annual Market Salary Rate (AMSR) for that specific job title.</li>
                   </ol>
                   <span class="legal-authority-badge">&#128220; Source: Fair Work Ombudsman & Department of Home Affairs SBS Guidelines</span>
                 """
@@ -581,7 +581,7 @@ FAQ_MODULES = [
                       <tr>
                         <td><strong>Australia</strong></td>
                         <td><a href="../visas/subclass-482-tss-jobs.html">Subclass 482 (TSS)</a></td>
-                        <td>$73,150 AUD (TSMIT)</td>
+                        <td>$79,423 AUD (TSMIT)</td>
                         <td>Yes (Subclass 186 after 2 years)</td>
                       </tr>
                       <tr>
@@ -604,7 +604,7 @@ FAQ_MODULES = [
                       </tr>
                     </tbody>
                   </table>
-                  <p>Why Australia leads: Australian sponsored workers receive full family work rights, statutory 11.5% superannuation on top of base pay, and Medicare access upon permanent residency transition.</p>
+                  <p>Why Australia leads: Australian sponsored workers receive full family work rights, statutory 12% superannuation on top of base pay, and Medicare access upon permanent residency transition.</p>
                   <span class="legal-authority-badge">&#128220; Source: OECD International Migration Statistics</span>
                 """
             },
@@ -620,7 +620,7 @@ FAQ_MODULES = [
                   </div>
                   <p>UK vs. Australian Migration Benchmarks:</p>
                   <ul>
-                    <li><strong>Salary Floors:</strong> The UK baseline is £38,700 GBP (~$75,000 AUD), whereas Australia's baseline is $73,150 AUD (TSMIT).</li>
+                    <li><strong>Salary Floors:</strong> The UK baseline is £38,700 GBP (~$75,000 AUD), whereas Australia's baseline is $79,423 AUD (TSMIT).</li>
                     <li><strong>PR Timeline:</strong> Australia enables permanent residency transition in <strong>2 years</strong> via Subclass 186 TRT, compared to <strong>5 years</strong> for Indefinite Leave to Remain (ILR) in the UK.</li>
                     <li><strong>Australia's Climate & Remuneration:</strong> High base wages, low tax on superannuation, and strong outdoor lifestyle make Australia the premier alternative for skilled Commonwealth and global applicants.</li>
                   </ul>
@@ -1034,7 +1034,7 @@ def build_faq_html() -> str:
       <div style="background:linear-gradient(135deg, var(--color-primary-dark), var(--color-primary)); border-radius:var(--radius-lg); padding:2.5rem; color:#ffffff; text-align:center; margin-top:3.5rem; box-shadow:var(--shadow-md);">
         <h3 style="font-size:1.65rem; font-weight:800; margin-bottom:0.75rem; color:#ffffff;">Ready to Apply with an Australian Sponsor?</h3>
         <p style="color:#e2e8f0; font-size:1.05rem; max-width:680px; margin:0 auto 1.5rem; line-height:1.6;">
-          Browse Australian vacancies paying at or above the statutory TSMIT ($73,150+ AUD) baseline across technology, healthcare, and engineering.
+          Browse Australian vacancies paying at or above the statutory TSMIT ($79,423+ AUD) baseline across technology, healthcare, and engineering.
         </p>
         <a href="../" class="btn btn-navy" style="background:#ffffff; color:var(--color-primary); font-weight:700; padding:0.85rem 2rem;">
           Search 500+ Sponsor Jobs &rarr;
