@@ -107,7 +107,7 @@ def render_company_profile_html(
     # Meta tags
     roles_count = len(roles)
     title_tag = f"{company_name} Visa Sponsorship Jobs Australia (2026) | OZ Sponsor Jobs"
-    meta_desc = f"Explore {roles_count} Australian visa sponsorship jobs at {company_name}. Subclass 482 TSS and 186 ENS opportunities in {locations_str} with $73,150+ TSMIT compliance."
+    meta_desc = f"Explore {roles_count} Australian visa sponsorship jobs at {company_name}. Subclass 482 TSS and 186 ENS opportunities in {locations_str} with $79,423+ TSMIT compliance."
 
     # Job Cards Rendering
     job_cards_html = ""
@@ -224,7 +224,7 @@ def render_company_profile_html(
                         "name": f"What is the minimum salary for visa sponsorship at {company_name}?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": f"In accordance with Australian Fair Work and Department of Home Affairs regulations, all employer-sponsored positions at {company_name} meet or exceed the statutory Temporary Skilled Migration Income Threshold (TSMIT) of AUD $73,150 plus mandatory 11.5% superannuation."
+                            "text": f"In accordance with Australian Fair Work and Department of Home Affairs regulations, all employer-sponsored positions at {company_name} meet or exceed the statutory Temporary Skilled Migration Income Threshold (TSMIT) of AUD $79,423 plus mandatory 12% superannuation."
                         }
                     },
                     {
@@ -363,7 +363,7 @@ def render_company_profile_html(
           <div style="font-size:0.8rem; color:#94a3b8; text-transform:uppercase; font-weight:600;">SBS Status</div>
         </div>
         <div>
-          <div style="font-size:1.6rem; font-weight:800; color:#fbbf24;">$73,150+</div>
+          <div style="font-size:1.6rem; font-weight:800; color:#fbbf24;">$79,423+</div>
           <div style="font-size:0.8rem; color:#94a3b8; text-transform:uppercase; font-weight:600;">TSMIT Compliant</div>
         </div>
         <div>
@@ -385,7 +385,7 @@ def render_company_profile_html(
         <div class="bluf-box" style="margin-top:0; margin-bottom: 2rem;">
           <strong class="bluf-label">&#10004; Sponsor Verification Summary</strong>
           <p style="margin-top:0.35rem; color:#064e3b; font-size:1rem; line-height:1.6;">
-            <strong>{company_name}</strong> is an Australian organization operating in the <strong>{sector}</strong> industry, listing sponsored roles under <strong>{visas_display}</strong>. Sponsorship requires the employer to hold active Standard Business Sponsorship at the time of nomination, and sponsored roles must meet the statutory <strong>$73,150 AUD TSMIT floor</strong>.
+            <strong>{company_name}</strong> is an Australian organization operating in the <strong>{sector}</strong> industry, listing sponsored roles under <strong>{visas_display}</strong>. Sponsorship requires the employer to hold active Standard Business Sponsorship at the time of nomination, and sponsored roles must meet the statutory <strong>$79,423 AUD TSMIT floor</strong>.
           </p>
         </div>
 
@@ -466,7 +466,7 @@ def render_company_profile_html(
                 What is the salary requirement for {company_name} sponsorship?
               </h3>
               <p style="font-size:0.9rem; color:#334155; line-height:1.6; margin:0;">
-                All sponsored positions must meet Australia's statutory Temporary Skilled Migration Income Threshold (TSMIT) of AUD $73,150 plus 11.5% superannuation, ensuring fair Australian market wages.
+                All sponsored positions must meet Australia's statutory Temporary Skilled Migration Income Threshold (TSMIT) of AUD $79,423 plus 12% superannuation, ensuring fair Australian market wages.
               </p>
             </div>
 
