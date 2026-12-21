@@ -339,7 +339,7 @@ html_content = f"""<!DOCTYPE html>
             <tr>
               <td><strong>TSMIT Minimum Salary</strong></td>
               <td>Strict AUD $79,423 + Super</td>
-              <td><strong>Up to 10% TSMIT Concession</strong> (~a concession that varies by agreement AUD)</td>
+              <td><strong>TSMIT Concession</strong> (concession varies by agreement)</td>
               <td><span style="color:#047857; font-weight:700;">Realistic regional business wage</span></td>
             </tr>
             <tr>
