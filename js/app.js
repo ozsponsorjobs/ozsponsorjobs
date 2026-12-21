@@ -968,6 +968,32 @@ const JOBS_DATA = [
     "description": "About the Company Our client is a well-run, modern five-chair private practice in Hobart, known for being clinically progressive and genuinely supportive. An external call centre draws on a large patient base, so appoint..."
   },
   {
+    "id": "adzuna-5998928431",
+    "title": "Cost Engineer",
+    "company": "Bechtel",
+    "logoInitial": "B",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-11",
+    "slug": "perth-cost-engineer-482-494-sponsorship",
+    "url": "jobs/perth-cost-engineer-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5998928431?utm_medium=api&utm_source=13c876f1",
+    "description": "Requisition ID: 301899 Relocation Authorized: None Telework Type: Part-Time Telework Work Location: Perth, WA Extraordinary teams building inspiring projects: Since 1898, we have helped customers complete more than 25,00..."
+  },
+  {
     "id": "adzuna-5998839371",
     "title": "Physio",
     "company": "Healthcare Professionals Group",
@@ -1434,6 +1460,32 @@ const JOBS_DATA = [
     "url": "jobs/brisbane-diagnostic-radiographer-permanent-full-time-or-part-time-bundaberg-qld-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5993457223?utm_medium=api&utm_source=13c876f1",
     "description": "About the Role We are seeking a Diagnostic Radiographer to join our client's growing medical imaging team in Bundaberg, QLD. Our client is a modern, radiologist-owned imaging practice that puts patient care ahead of numb..."
+  },
+  {
+    "id": "adzuna-5993457215",
+    "title": "Sonographer - Permanent Full-Time or Part-Time - Bundaberg, QLD",
+    "company": "MediRecruit",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$125,000 - $145,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251211",
+    "posted": "2026-12-08",
+    "slug": "sydney-sonographer-permanent-full-time-or-part-time-bundaberg-qld-482-186-sponsorship",
+    "url": "jobs/sydney-sonographer-permanent-full-time-or-part-time-bundaberg-qld-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5993457215?utm_medium=api&utm_source=13c876f1",
+    "description": "We are seeking a Sonographer to join our client's growing medical imaging team in Bundaberg! ABOUT THE COMPANY Our client is a modern, radiologist-owned medical imaging practice in Bundaberg, focused on patient care rath..."
   },
   {
     "id": "adzuna-5993456441",
@@ -3098,6 +3150,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-visas-and-compliance-team-leader-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5981276040?utm_medium=api&utm_source=13c876f1",
     "description": "Team Leader – Visas & Compliance People & Culture | Talent & Optimisation Are you an experienced Australian immigration professional with strong employer-sponsored visa and migration expertise? Bring your expertise to a ..."
+  },
+  {
+    "id": "adzuna-5980898711",
+    "title": "Assistant General Manager",
+    "company": "Harbour Hospitality & Lifestyle",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$85,000 - $90,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "139999",
+    "posted": "2026-11-28",
+    "slug": "sydney-assistant-general-manager-482-186-sponsorship",
+    "url": "jobs/sydney-assistant-general-manager-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5980898711?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Venue: The Camelia Grove Hotel at 146 Henderson Rd, Alexandria is a much-loved local that is transitioning to more elevated services and offerings — a buzzing public bar, a full-service restaurant, a gaming roo..."
   },
   {
     "id": "jooble--2597799604064261301",
@@ -6740,6 +6818,32 @@ const JOBS_DATA = [
     "description": "Registered Nurse - Registered Nurse ED / Acute / Aged Care Join our close-knit team in Lockhart, where no two days are the same and your skills make a genuine difference to the lives of rural patients and communities. As..."
   },
   {
+    "id": "adzuna-5973098852",
+    "title": "Residential Aged Care - Physiotherapist - Barossa - Yorke - Mid North",
+    "company": "Zenitas",
+    "logoInitial": "Z",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "423111",
+    "posted": "2026-11-21",
+    "slug": "adelaide-residential-aged-care-physiotherapist-barossa-yorke-mid-north-482-494-sponsorship",
+    "url": "jobs/adelaide-residential-aged-care-physiotherapist-barossa-yorke-mid-north-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5973098852?utm_medium=api&utm_source=13c876f1",
+    "description": "Physiotherapist | Yorke Peninsula, SA | Coastal Lifestyle & Sponsorship Opportunities Ready for a sea change? Build a rewarding Physiotherapy career in one of South Australia's beautiful coastal regions! Imagine swapping..."
+  },
+  {
     "id": "adzuna-5970524310",
     "title": "Registered Nurse",
     "company": "Unite Recruitment",
@@ -9106,6 +9210,32 @@ const JOBS_DATA = [
     "description": "Occupational Therapist Location: Western & Northern Melbourne Employment Type: Full-Time (Part-Time Also Considered) Salary: Up to $115k  Super  bonuses  car options We’re partnering with one of our long-standing and mos..."
   },
   {
+    "id": "adzuna-5924092615",
+    "title": "Mig Welders",
+    "company": "Lorg Talent",
+    "logoInitial": "L",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "322313",
+    "posted": "2026-10-12",
+    "slug": "melbourne-mig-welders-482-186-sponsorship",
+    "url": "jobs/melbourne-mig-welders-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5924092615?utm_medium=api&utm_source=13c876f1",
+    "description": "MIG Welder | Melbourne, VIC Permanent Opportunity | Visa Sponsorship Available for Eligible Candidates LORG Talent is partnering with an established prefabrication business to recruit experienced MIG Welders for permanen..."
+  },
+  {
     "id": "adzuna-5923682822",
     "title": "Welder",
     "company": "2coms",
@@ -9312,6 +9442,32 @@ const JOBS_DATA = [
     "url": "jobs/brisbane-child-psychiatrist-regional-tertiary-hospital-north-queensland-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5873713158?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Psychiatrist – Child, Adolescent & Young Adult Services Regional Tertiary Public Health Service | North Queensland Total remuneration up to AUD $534,040 p.a. FTE (inclusive of incentives) We are partnering wit..."
+  },
+  {
+    "id": "adzuna-5873713160",
+    "title": "Forensic Psychiatrist",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-09-07",
+    "slug": "sydney-forensic-psychiatrist-482-186-sponsorship",
+    "url": "jobs/sydney-forensic-psychiatrist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5873713160?utm_medium=api&utm_source=13c876f1",
+    "description": "Consultant Forensic Psychiatrist Staff Specialist / Senior Staff Specialist Regional Tertiary Public Health Service | North Queensland Total remuneration up to AUD $534,040 p.a. FTE (inclusive of incentives) We are hirin..."
   }
 ];
 
