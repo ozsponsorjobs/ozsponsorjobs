@@ -86,7 +86,7 @@ FAQ_MODULES = [
                   <p>Step-by-step checklist to qualify for a 482 visa:</p>
                   <ul>
                     <li><strong>Step 1: Check List Eligibility:</strong> Confirm whether your occupation is on the Medium and Long-term Strategic Skills List (MLTSSL - up to 4 years) or Short-term Skilled Occupation List (STSOL - up to 2 years).</li>
-                    <li><strong>Step 2: Experience & Skills Assessment:</strong> Document 24 months of full-time work in the past 5 years. Certain trade occupations require formal TRA skills assessment.</li>
+                    <li><strong>Step 2: Experience & Skills Assessment:</strong> Document 12 months of full-time work in the past 5 years. Certain trade occupations require formal TRA skills assessment.</li>
                     <li><strong>Step 3: Secure an Employer Nomination:</strong> Apply to Australian companies with active Standard Business Sponsorship (SBS). The employer lodges the nomination and pays the Skilling Australians Fund (SAF) levy.</li>
                     <li><strong>Step 4: Direct PR Transition:</strong> Subclass 482 visa holders can transition to permanent residency via the <a href="../visas/subclass-186-ens-jobs.html">Subclass 186 TRT pathway</a> after 2 years with their sponsoring employer.</li>
                   </ul>
