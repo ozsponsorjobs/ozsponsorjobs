@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "jooble--6470056902581792841",
+    "title": "Content Marketing Manager",
+    "company": "Buildkite",
+    "logoInitial": "B",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "131112",
+    "posted": "2026-12-21",
+    "slug": "sydney-content-marketing-manager-482-186-sponsorship",
+    "url": "jobs/sydney-content-marketing-manager-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-6470056902581792841",
+    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
+  },
+  {
     "id": "adzuna-6011913976",
     "title": "Intern - Project Engineer",
     "company": "GE Vernova",
