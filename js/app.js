@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6015970615",
+    "title": "Retail Pharmacist / Pharmacist (Intern)",
+    "company": "Workforce Partners",
+    "logoInitial": "W",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251513",
+    "posted": "2026-12-22",
+    "slug": "sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship",
+    "url": "jobs/sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6015970615?utm_medium=api&utm_source=13c876f1",
+    "description": "Our client is seeking to employ a Pharmacist / Pharmacist Intern to join their team at their pharmacy located in Deception Bay, Queensland 4508. This is a full time position and not suitable for a locum pharmacist. As on..."
+  },
+  {
     "id": "jooble--6470056902581792841",
     "title": "Content Marketing Manager",
     "company": "Buildkite",
@@ -2736,6 +2762,32 @@ const JOBS_DATA = [
     "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
   },
   {
+    "id": "adzuna-5983398046",
+    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
+    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
+    "logoInitial": "H",
+    "location": "Newcastle, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-01",
+    "slug": "newcastle-speech-pathologists-australia-wide-482-186-sponsorship",
+    "url": "jobs/newcastle-speech-pathologists-australia-wide-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983398046?utm_medium=api&utm_source=13c876f1",
+    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
+  },
+  {
     "id": "adzuna-5983264983",
     "title": "fleet manager",
     "company": "Dhillon & gill pty ltd",
@@ -3228,6 +3280,32 @@ const JOBS_DATA = [
     "url": "jobs/brisbane-administrative-assistant-482-494-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-2597799604064261301",
     "description": "Bramble Tutors, a tutoring center in Brisbane, Australia, is hiring an Administrative Assistant. You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and answer calls\n-..."
+  },
+  {
+    "id": "adzuna-5980819636",
+    "title": "Occupational Therapist & Speech Pathologist | Busselton & Bunbury Regions",
+    "company": "National 360",
+    "logoInitial": "N",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$83,200 - $103,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-11-28",
+    "slug": "sydney-occupational-therapist-speech-pathologist-busselton-bunbury-regions-482-186-sponsorship",
+    "url": "jobs/sydney-occupational-therapist-speech-pathologist-busselton-bunbury-regions-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5980819636?utm_medium=api&utm_source=13c876f1",
+    "description": "Join National 360's growing team across Busselton and Bunbury ! We're looking for an Occupational Therapist and Speech Pathologist who are passionate about making a meaningful impact in their local community. Whether you..."
   },
   {
     "id": "adzuna-5980819092",
@@ -7026,6 +7104,32 @@ const JOBS_DATA = [
     "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
   },
   {
+    "id": "adzuna-5966093901",
+    "title": "Locum Radiographer",
+    "company": "I-Med Radiology Network",
+    "logoInitial": "I",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251211",
+    "posted": "2026-11-15",
+    "slug": "sydney-locum-radiographer-482-186-sponsorship",
+    "url": "jobs/sydney-locum-radiographer-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5966093901?utm_medium=api&utm_source=13c876f1",
+    "description": "Description If you're seeking the opportunity to gain new experiences whilst exploring the country and are passionate about the delivery of excellence in medical imaging services to patients, referrers and the community,..."
+  },
+  {
     "id": "adzuna-5965488619",
     "title": "Registered Mental Health Nurse",
     "company": "Sentio Recruit",
@@ -9236,6 +9340,32 @@ const JOBS_DATA = [
     "description": "Occupational Therapist Location: Western & Northern Melbourne Employment Type: Full-Time (Part-Time Also Considered) Salary: Up to $115k  Super  bonuses  car options We’re partnering with one of our long-standing and mos..."
   },
   {
+    "id": "adzuna-5925747708",
+    "title": "Radiologist Queensland - Mackay",
+    "company": "Hospital Staff",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-10-13",
+    "slug": "sydney-radiologist-queensland-mackay-482-186-sponsorship",
+    "url": "jobs/sydney-radiologist-queensland-mackay-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5925747708?utm_medium=api&utm_source=13c876f1",
+    "description": "Looking for your next radiology career move? Join a leading imaging group in Northern Queensland and enjoy the perfect balance of professional growth and lifestyle. This permanent position offers visa sponsorship , resid..."
+  },
+  {
     "id": "adzuna-5924092615",
     "title": "Mig Welders",
     "company": "Lorg Talent",
@@ -9338,6 +9468,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-general-medicine-registrar-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5920638119?utm_medium=api&utm_source=13c876f1",
     "description": "General Medicine Registrar | Multiple Locations Across NSW General Medicine Registrar | Multiple Locations Across NSW Multiple Hospital Opportunities | IMG Support | Visa Sponsorship for Eligible Candidates | Competitive..."
+  },
+  {
+    "id": "adzuna-5913083156",
+    "title": "Obstetric and Gynecologist",
+    "company": "ME Medical Recruitment",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-10-06",
+    "slug": "sydney-obstetric-and-gynecologist-482-186-sponsorship",
+    "url": "jobs/sydney-obstetric-and-gynecologist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5913083156?utm_medium=api&utm_source=13c876f1",
+    "description": "Obstetrics & Gynaecology Consultant – Australia - regional location in Queensland ME Medical Recruitment is seeking applications from qualified Obstetrics & Gynaecology Consultants for a permanent position within a busy ..."
   },
   {
     "id": "adzuna-5903366573",
