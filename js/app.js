@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "jooble--542720976015698562",
+    "title": "Senior Mechanical Design Engineer - Automotive, Machined Parts and GD&T",
+    "company": "micro1",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$197,600 AUD",
+    "type": "Temporary",
+    "verifiedSponsor": false,
+    "anzsco": "321212",
+    "posted": "2026-12-22",
+    "slug": "sydney-senior-mechanical-design-engineer-automotive-machined-parts-and-gdt-482-186-sponsorship",
+    "url": "jobs/sydney-senior-mechanical-design-engineer-automotive-machined-parts-and-gdt-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/-542720976015698562",
+    "description": " Automotive design leads with 8+ years at OEMs or Tier 1 suppliers create original CNC part packages for a client project, and no AI experience is required. What makes this version automotive is the background it asks fo..."
+  },
+  {
     "id": "adzuna-6015970615",
     "title": "Retail Pharmacist / Pharmacist (Intern)",
     "company": "Workforce Partners",
