@@ -53,7 +53,7 @@ jobs:
 
       - name: Execute Automated Job Generator
         run: |
-          python generate_jobs.py
+          python generate_jobs.py && python build_dama_hub.py
 
       # Tests are advisory only: a test failure is logged but must NOT block
       # the commit/deploy (the generator still produces a valid site).

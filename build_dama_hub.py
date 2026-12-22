@@ -40,7 +40,7 @@ html_content = f"""<!DOCTYPE html>
   <!-- Primary SEO Meta Tags -->
   <title>DAMA Visa Sponsorship Jobs Australia: 482 &amp; 494 Regional Guide (2026) | OZ Sponsor Jobs</title>
   <meta name="title" content="DAMA Visa Sponsorship Jobs Australia: 482 &amp; 494 Regional Guide (2026) | OZ Sponsor Jobs">
-  <meta name="description" content="Comprehensive 2026 guide to DAMA visa sponsorship jobs in Australia: Age concessions up to 55, lower English &amp; TSMIT salary thresholds, 12 regional agreements &amp; PR pathways.">
+  <meta name="description" content="Comprehensive 2026 guide to DAMA visa sponsorship jobs in Australia: Age concessions up to 55, lower English &amp; TSMIT salary thresholds, 13 regional agreements &amp; PR pathways.">
   <meta name="keywords" content="482 dama visa sponsorship jobs, dama australia jobs sponsorship, subclass 482 dama visa, dama australia visa sponsorship, sponsorship visa australia dama, south australia dama approved employers, regional australia sponsorship jobs, dama occupation list 2026">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   
