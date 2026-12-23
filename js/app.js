@@ -6,6 +6,136 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6018592670",
+    "title": "FY27 Sales Intern",
+    "company": "Cisco",
+    "logoInitial": "C",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "225113",
+    "posted": "2026-12-24",
+    "slug": "sydney-fy27-sales-intern-482-186-sponsorship",
+    "url": "jobs/sydney-fy27-sales-intern-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018592670?utm_medium=api&utm_source=13c876f1",
+    "description": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant..."
+  },
+  {
+    "id": "adzuna-6018579484",
+    "title": "FY27 Technical Sales Intern",
+    "company": "Cisco",
+    "logoInitial": "C",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "225113",
+    "posted": "2026-12-24",
+    "slug": "sydney-fy27-technical-sales-intern-482-186-sponsorship",
+    "url": "jobs/sydney-fy27-technical-sales-intern-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018579484?utm_medium=api&utm_source=13c876f1",
+    "description": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant..."
+  },
+  {
+    "id": "adzuna-6018479230",
+    "title": "Speech and Language Pathologist - Bundaberg",
+    "company": "konnecting",
+    "logoInitial": "K",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$85,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-24",
+    "slug": "sydney-speech-and-language-pathologist-bundaberg-482-186-sponsorship",
+    "url": "jobs/sydney-speech-and-language-pathologist-bundaberg-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018479230?utm_medium=api&utm_source=13c876f1",
+    "description": "We are partnering with a highly regarded and trusted provider of disability services and allied health services in Australia , known for delivering high-quality, person-centred healthcare to local communities. With conti..."
+  },
+  {
+    "id": "jooble-6834774798898818686",
+    "title": "Sales Director",
+    "company": "Foundry",
+    "logoInitial": "F",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "131112",
+    "posted": "2026-12-23",
+    "slug": "sydney-sales-director-482-186-sponsorship",
+    "url": "jobs/sydney-sales-director-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/6834774798898818686",
+    "description": "&nbsp;...new business opportunities. You will be responsible for identifying, pursuing, and closing complex, high-value advertising, media, <b>sponsorship,</b> and event marketing opportunities with technology vendors, s..."
+  },
+  {
+    "id": "jooble-5436444545297602807",
+    "title": "AUKUS Program Director, Nuclear Facilities",
+    "company": "HII (Huntington Ingalls Industries)",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$200,490 - $245,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-23",
+    "slug": "sydney-aukus-program-director-nuclear-facilities-482-186-sponsorship",
+    "url": "jobs/sydney-aukus-program-director-nuclear-facilities-482-186-sponsorship.html",
+    "apply_url": "https://jooble.org/jdp/5436444545297602807",
+    "description": " The AUKUS Program Director - Nuclear Facilities joins the Mission Technologies team to lead the planning, integration, delivery, and assurance of facilities programs supporting nuclear and defense operations. This role ..."
+  },
+  {
     "id": "adzuna-6017810125",
     "title": "Civil Engineering Technician",
     "company": "DIG IT CONTRACTING PTY LTD",
@@ -1252,6 +1382,32 @@ const JOBS_DATA = [
     "url": "jobs/gold-coast-chefs-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5996253827?utm_medium=api&utm_source=13c876f1",
     "description": "Full-time Chef Runaway Bay Gold Coast, QLD $30-34 p/h depending on experience 12% of superannuation The Benefits 7-day roster, 38 hour working week with a rotation of day and evening shifts Free carparking Uniform provid..."
+  },
+  {
+    "id": "adzuna-5996249343",
+    "title": "Emergency & Critical Care Vet Nurse (ER Nurse)",
+    "company": "Veterinary Emergency Care Australia Pty",
+    "logoInitial": "V",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-10",
+    "slug": "sydney-emergency-critical-care-vet-nurse-er-nurse-482-186-sponsorship",
+    "url": "jobs/sydney-emergency-critical-care-vet-nurse-er-nurse-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5996249343?utm_medium=api&utm_source=13c876f1",
+    "description": "EMERGENCY & CRITICAL CARE VETERINARY NURSE Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across..."
   },
   {
     "id": "adzuna-5996248949",
@@ -8638,32 +8794,6 @@ const JOBS_DATA = [
     "description": "Midwife – Hospital & Maternity Services | Metro Victoria – Expressions of Interest Location: Greater Melbourne and Geelong Employment type: Full-time, permanent Setting: Public and private hospitals – birth suites, anten..."
   },
   {
-    "id": "adzuna-5939917823",
-    "title": "GENERAL HANDS & LABOURERS",
-    "company": "Express Employment Professionals",
-    "logoInitial": "E",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-24",
-    "slug": "sydney-general-hands-labourers-482-186-sponsorship",
-    "url": "jobs/sydney-general-hands-labourers-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5939917823?utm_medium=api&utm_source=13c876f1",
-    "description": "NOW HIRING - GENERAL HANDS & LABOURES, LANDSCAPERS South-West Sydney | $33-$38 per hour | Monday-Friday We are currently seeking reliable and hardworking General Hands and Labourers for multiple ongoing work opportunitie..."
-  },
-  {
     "id": "adzuna-5939292483",
     "title": "Consultant Psychiatrist | Forensic Mental Health",
     "company": "CC Medical",
@@ -8740,58 +8870,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-assistant-restaurant-manager-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5938637651?utm_medium=api&utm_source=13c876f1",
     "description": "Assistant Restaurant Manager | Sydney | $80K-$85K  Super  Tips JRM Hospitality is partnering with one of Sydney's fastest-growing hospitality operators to recruit energetic and ambitious Assistant Restaurant Managers acr..."
-  },
-  {
-    "id": "jooble-2697025880374810385",
-    "title": "Lead BESS Commissioning Engineer Australia",
-    "company": "NHOA Group",
-    "logoInitial": "N",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-10-23",
-    "slug": "perth-lead-bess-commissioning-engineer-australia-482-494-sponsorship",
-    "url": "jobs/perth-lead-bess-commissioning-engineer-australia-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2697025880374810385",
-    "description": "&nbsp;...headquarters in Perth, NHOA Energy has a global presence: operating in more than 26 countries worldwide with 39 operational sites and <b>employing </b>experts from more than 26 nationalities. \r\n Position: \r\n Con..."
-  },
-  {
-    "id": "adzuna-5934277678",
-    "title": "Occupational Therapist - Tailored Caseload",
-    "company": "Brightside Recruitment",
-    "logoInitial": "B",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$80,000 - $115,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-20",
-    "slug": "melbourne-occupational-therapist-tailored-caseload-482-186-sponsorship",
-    "url": "jobs/melbourne-occupational-therapist-tailored-caseload-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5934277678?utm_medium=api&utm_source=13c876f1",
-    "description": "Occupational Therapist Location: Western & Northern Melbourne Employment Type: Full-Time (Part-Time Also Considered) Salary: Up to $115k  Super  bonuses  car options We’re partnering with one of our long-standing and mos..."
   },
   {
     "id": "adzuna-5925747708",
