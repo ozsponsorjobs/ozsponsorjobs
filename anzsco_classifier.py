@@ -631,7 +631,7 @@ def classify_job_anzsco(title: str, description: str = "") -> dict | None:
     # NOTE: plain "glazier" is building glazing (333111), not vehicle glazing.
     if any(k in t for k in ["spray painter", "panel beater", "autoglazier"]):
         return ANZSCO_CATALOG["panel_beater_spray_painter"]
-    if any(k in t for k in ["mechanic", "diesel", "heavy diesel", "hd mechanic", "motor vehicle"]):
+    if re.search(r"\bmechanics?\b", t) or any(k in t for k in ["diesel", "heavy diesel", "motor vehicle"]):  # word-boundary: "Mechanical Engineer" must not match "mechanic"
         return ANZSCO_CATALOG["diesel_motor_mechanic"]
 
     # 8. Skilled Trades - Construction, Electrical, Plumbing, Roofing
@@ -775,6 +775,13 @@ def classify_job_anzsco(title: str, description: str = "") -> dict | None:
     # architects are handled by the IT rules in section 16.
     if "architect" in t and not any(k in t for k in ["software", "cloud", "devops", "data", "solution", "enterprise", "technical", "systems"]):
         return ANZSCO_CATALOG["architect"]
+    # Technician titles first: "civil engineering technician" contains
+    # "civil" but is not a professional civil engineer (233211), and
+    # "mechanical engineering technician" contains "engineer" via
+    # "engineering". No technician entry exists in the catalog, so
+    # return None (omit the code) rather than stamp an engineer code.
+    if "technician" in t and any(k in t for k in ["civil", "structural", "mechanical", "electrical", "mining"]):
+        return None
     if "civil" in t or "structural" in t or "bridge" in t or "tunnel" in t:
         return ANZSCO_CATALOG["civil_engineer"]
     if "mining" in t or "resources" in t or "geologist" in t or "metallurgist" in t:
