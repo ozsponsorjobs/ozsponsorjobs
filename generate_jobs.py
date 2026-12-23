@@ -3126,7 +3126,10 @@ def generate_hubs(valid_jobs_with_slugs: list[tuple[dict, str]]):
     os.makedirs(OCCUPATIONS_DIR, exist_ok=True)
 
     # Only include active jobs in directory hubs
-    active_jobs = [item for item in valid_jobs_with_slugs if item[0].get("status") != "expired"]
+active_jobs = [item for item in valid_jobs_with_slugs if item[0].get("status") != "expired"]
+    # Newest first on every hub; input order is baseline-then-appended,
+    # so unsorted hubs render the newest job last. ISO dates sort as strings.
+    active_jobs.sort(key=lambda item: item[0].get("posted_date", ""), reverse=True)
 
     for v_hub in VISA_HUBS:
         visa_code = v_hub["visa_code"]
