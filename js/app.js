@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6017810125",
+    "title": "Civil Engineering Technician",
+    "company": "DIG IT CONTRACTING PTY LTD",
+    "logoInitial": "D",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "engineering",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "233211",
+    "posted": "2026-12-23",
+    "slug": "sydney-civil-engineering-technician-482-186-sponsorship",
+    "url": "jobs/sydney-civil-engineering-technician-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6017810125?utm_medium=api&utm_source=13c876f1",
+    "description": "Full-time Civil Engineer Technician positions available with competitive salary. Work in a dynamic team in Mascot NSW 2020, Australia. Full-Time Civil Engineer Technician $80,000 - $90,000 p.a. depending on skills and ex..."
+  },
+  {
     "id": "jooble--542720976015698562",
     "title": "Senior Mechanical Design Engineer - Automotive, Machined Parts and GD&T",
     "company": "micro1",
