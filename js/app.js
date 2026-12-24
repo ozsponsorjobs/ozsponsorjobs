@@ -1358,6 +1358,32 @@ const JOBS_DATA = [
     "description": "ECC SPECIALIST (EMERGENCY & CRITICAL CARE) Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across..."
   },
   {
+    "id": "adzuna-5996259772",
+    "title": "Emergency Veterinarian (ER Vet)",
+    "company": "Veterinary Emergency Care Australia Pty",
+    "logoInitial": "V",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "234711",
+    "posted": "2026-12-10",
+    "slug": "sydney-emergency-veterinarian-er-vet-482-186-sponsorship",
+    "url": "jobs/sydney-emergency-veterinarian-er-vet-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5996259772?utm_medium=api&utm_source=13c876f1",
+    "description": "EMERGENCY & CRITICAL CARE VETERINARIAN Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across New..."
+  },
+  {
     "id": "adzuna-5996253827",
     "title": "Chefs",
     "company": "Compass Group",
@@ -8638,32 +8664,6 @@ const JOBS_DATA = [
     "description": "Midwife – Hospital & Maternity Services | Western Australia – Expressions of Interest Location: Perth and regional and remote Western Australia (e.g. South West, Great Southern, Wheatbelt, Goldfields, Pilbara, Kimberley)..."
   },
   {
-    "id": "adzuna-5941268297",
-    "title": "Midwife – Hospital & Maternity | Regional & Remote NSW",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "sydney-midwife-hospital-maternity-regional-remote-nsw-482-186-sponsorship",
-    "url": "jobs/sydney-midwife-hospital-maternity-regional-remote-nsw-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941268297?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Regional & Remote NSW – Expressions of Interest Location: Regional, rural and remote New South Wales (e.g. Hunter, Northern Rivers, Mid North Coast, New England, Central West, Ri..."
-  },
-  {
     "id": "adzuna-5941266595",
     "title": "Midwife – Hospital & Maternity | South Australia & Northern Territory",
     "company": "SOLVi Recruitment",
@@ -8792,32 +8792,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-midwife-hospital-maternity-metro-victoria-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5941266391?utm_medium=api&utm_source=13c876f1",
     "description": "Midwife – Hospital & Maternity Services | Metro Victoria – Expressions of Interest Location: Greater Melbourne and Geelong Employment type: Full-time, permanent Setting: Public and private hospitals – birth suites, anten..."
-  },
-  {
-    "id": "adzuna-5939292483",
-    "title": "Consultant Psychiatrist | Forensic Mental Health",
-    "company": "CC Medical",
-    "logoInitial": "C",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-10-23",
-    "slug": "melbourne-consultant-psychiatrist-forensic-mental-health-482-186-sponsorship",
-    "url": "jobs/melbourne-consultant-psychiatrist-forensic-mental-health-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5939292483?utm_medium=api&utm_source=13c876f1",
-    "description": "Consultant Psychiatrist | Forensic Mental Health Melbourne, Victoria Shape the future of forensic psychiatry through rewarding clinical practice, leadership and service development. Employer visa sponsorship available — ..."
   },
   {
     "id": "adzuna-5938962530",
