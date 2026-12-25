@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6020375707",
+    "title": "Consultant Psychiatrist - Youth Mental Health | Perth, WA",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-25",
+    "slug": "perth-consultant-psychiatrist-youth-mental-health-perth-wa-482-494-sponsorship",
+    "url": "jobs/perth-consultant-psychiatrist-youth-mental-health-perth-wa-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6020375707?utm_medium=api&utm_source=13c876f1",
+    "description": "An immediate vacancy in youth mental health with the state's largest mental health service — sponsorship support available. The opportunity The state's largest mental health service is seeking a consultant psychiatrist f..."
+  },
+  {
     "id": "adzuna-6018592670",
     "title": "FY27 Sales Intern",
     "company": "Cisco",
