@@ -7052,6 +7052,58 @@ const JOBS_DATA = [
     "description": "Are you an experienced Chef looking for your next career move? Do you want to work with an employer who will sponsor you through to the 186 visa? Are you currently on a 485 Graduate Visa or a 482 Skills in Demand Visa? A..."
   },
   {
+    "id": "adzuna-5961428944",
+    "title": "Disability Support Worker",
+    "company": "Jobsnvisa Anz",
+    "logoInitial": "J",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "423111",
+    "posted": "2026-11-11",
+    "slug": "melbourne-disability-support-worker-482-186-sponsorship",
+    "url": "jobs/melbourne-disability-support-worker-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961428944?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Title: Disability Support Worker Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Disability Support Worker provides perso..."
+  },
+  {
+    "id": "adzuna-5961428489",
+    "title": "Support Coordinator",
+    "company": "Jobsnvisa Anz",
+    "logoInitial": "J",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$75,000 - $110,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-11",
+    "slug": "melbourne-support-coordinator-482-186-sponsorship",
+    "url": "jobs/melbourne-support-coordinator-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961428489?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Title: Support Coordinator Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Support Coordinator works with participants of..."
+  },
+  {
     "id": "adzuna-5961423434",
     "title": "Registered Nurses & Enrolled Nurses - Aged Care NT",
     "company": "National Health Recruitment",
@@ -7596,188 +7648,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-charging-business-development-manager-anz-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/1562607534498993093",
     "description": " Responsibilities: \r\n Develop partnerships with top local CPOs and eMSPs to ensure the brand network rollout plan is executed on schedule. \r\n Simultaneously drive V2G business development and deployment in both Australia..."
-  },
-  {
-    "id": "adzuna-5941516095",
-    "title": "Dental Assistants - Port Macquarie (Sponsorship available!)",
-    "company": "Gorilla Jobs",
-    "logoInitial": "G",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$55,000 - $78,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252312",
-    "posted": "2026-10-26",
-    "slug": "sydney-dental-assistants-port-macquarie-sponsorship-available-482-186-sponsorship",
-    "url": "jobs/sydney-dental-assistants-port-macquarie-sponsorship-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941516095?utm_medium=api&utm_source=13c876f1",
-    "description": "Dental Assistant Opportunities | Port Macquarie Key requirements: Minimum 1 year of dental assisting experience (essential) Reception experience (preferred) Certificate III in Dental Assisting (preferred) Full working ri..."
-  },
-  {
-    "id": "adzuna-5941430374",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "melbourne-midwife-hospital-maternity-482-186-sponsorship",
-    "url": "jobs/melbourne-midwife-hospital-maternity-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430374?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Metro Victoria – Expressions of Interest Location: Greater Melbourne and Geelong Employment type: Full-time, permanent Setting: Public and private hospitals – birth suites, anten..."
-  },
-  {
-    "id": "adzuna-5941430384",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Cairns, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "cairns-midwife-hospital-maternity-482-494-sponsorship",
-    "url": "jobs/cairns-midwife-hospital-maternity-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430384?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Regional & Remote Queensland – Expressions of Interest Location: Regional, rural and remote Queensland (e.g. Wide Bay, Bundaberg, Rockhampton, Mackay, Townsville, Cairns, Far Nor..."
-  },
-  {
-    "id": "adzuna-5941430347",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "sydney-midwife-hospital-maternity-482-186-sponsorship",
-    "url": "jobs/sydney-midwife-hospital-maternity-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430347?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Metro NSW & ACT – Expressions of Interest Location: Sydney, Newcastle, Wollongong, Central Coast and Canberra Employment type: Full-time, permanent Setting: Public and private ho..."
-  },
-  {
-    "id": "adzuna-5941430345",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "hobart-midwife-hospital-maternity-482-494-sponsorship",
-    "url": "jobs/hobart-midwife-hospital-maternity-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430345?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Regional Victoria & Tasmania – Expressions of Interest Location: Regional and rural Victoria (e.g. Ballarat, Bendigo, Gippsland, Shepparton, Mildura, Warrnambool) and Tasmania (H..."
-  },
-  {
-    "id": "adzuna-5941430334",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "adelaide-midwife-hospital-maternity-482-494-sponsorship",
-    "url": "jobs/adelaide-midwife-hospital-maternity-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430334?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | South Australia & Northern Territory – Expressions of Interest Location: Adelaide, regional South Australia (e.g. Riverland, Limestone Coast, Eyre Peninsula, Spencer Gulf), Darwi..."
-  },
-  {
-    "id": "adzuna-5941430366",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "perth-midwife-hospital-maternity-482-494-sponsorship",
-    "url": "jobs/perth-midwife-hospital-maternity-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430366?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Western Australia – Expressions of Interest Location: Perth and regional and remote Western Australia (e.g. South West, Great Southern, Wheatbelt, Goldfields, Pilbara, Kimberley)..."
   },
   {
     "id": "adzuna-5938962530",
