@@ -710,8 +710,13 @@ def deduplicate_jobs(jobs: list[dict]) -> list[dict]:
     unique = []
     for j in jobs:
         fp = compute_job_fingerprint(j.get("company", ""), j.get("title", ""), j.get("city", ""))
-        if fp not in seen:
+        _norm = lambda v: re.sub(r"[^a-z0-9]+", " ", str(v or "").lower()).strip()
+        _desc_start = _norm(j.get("description_raw") or j.get("description") or j.get("summary"))[:160]
+        _desc_key = (_norm(j.get("company")), _desc_start) if len(_desc_start) >= 40 else None
+        if fp not in seen and (_desc_key is None or _desc_key not in seen):
             seen.add(fp)
+            if _desc_key is not None:
+                seen.add(_desc_key)
             unique.append(j)
     return unique
 
@@ -1104,7 +1109,7 @@ def fetch_external_jobs(ledger: JobLedger) -> list[dict]:
                                 "apply_url": item.get("redirect_url") or f"https://www.adzuna.com.au/search?q={urllib.parse.quote(title + ' ' + company)}",
                                 # v10c: drop spaceless feed snippets (one unbroken 223-char string widened the homepage to ~1050px on phones).
                                 "summary": (desc[:220] + "...") if desc.count(" ") >= 3 else "",
-                                "description_raw": desc,
+                                "description_raw": desc, "location_raw": loc_name,
                                 "source": "adzuna"
                             }
 
@@ -1182,7 +1187,7 @@ def fetch_external_jobs(ledger: JobLedger) -> list[dict]:
                                 "apply_url": item.get("link") or f"https://jooble.org/jdp/{item.get('id')}",
                                 # v10c: drop spaceless feed snippets (see above).
                                 "summary": (snippet[:220] + "...") if snippet.count(" ") >= 3 else "",
-                                "description_raw": snippet,
+                                "description_raw": snippet, "location_raw": loc_str,
                                 "source": "jooble"
                             }
 
@@ -1228,6 +1233,28 @@ def validate_job(job: dict) -> tuple[bool, str]:
     if state not in AU_STATES:
         return False, f"Invalid state: {state}"
 
+    # Non-Australian / marketing-sponsorship / talent-pool / intern guards.
+    _title = title.lower()
+    _text = _title + " " + desc.lower()
+    _loc = str(job.get("location_raw") or "").lower()
+    _explicit_visa = "visa sponsorship" in _text or ("sponsor" in _text and any(v in _text for v in ("482", "186", "494", "tss visa", "work visa")))
+    _non_au = ("new zealand", "wellington", "brentwood, ca", "brentwood ca", "california", "hampshire", "united kingdom", "england")
+    _au_terms = [k.lower() for k in CITY_STATE_MAP] + ["townsville", "cairns", "toowoomba", "ballarat", "bendigo", "launceston", "alice springs", "new south wales", "victoria", "queensland", "south australia", "western australia", "tasmania", "northern territory", "australian capital territory", "nsw", "vic", "qld", "wa", "sa", "tas", "nt", "act"]
+    _au_pat = r"(?<![a-z])(?:" + "|".join(re.escape(t) for t in _au_terms) + r")(?![a-z])"
+    _au_in_loc = bool(re.search(_au_pat, _loc))
+    if any(s in _loc or s in _title for s in _non_au):
+        return False, "non-Australian location"
+    if any(s in _text for s in _non_au) and not _au_in_loc:
+        return False, "non-Australian location"
+    if not re.search(_au_pat, _loc + " " + _text):
+        return False, "no Australian state/city evidence"
+    _marketing = ("sponsorship and event", "event marketing", "sponsorship sales", "media sponsorship")
+    if not _explicit_visa and (any(s in _text for s in _marketing) or re.search(r"(event|media|marketing|brand|corporate)[^.]{0,30}sponsorship|sponsorship[^.]{0,30}(event|media|marketing|sales|activation|partnership)", _text)):
+        return False, "marketing/event sponsorship, not visa sponsorship"
+    if any(s in _text for s in ("potential job opportunities", "may not be open today", "exact role may not be open", "talent pool", "talent-pool")):
+        return False, "talent-pool/potential role, not an open vacancy"
+    if "intern" in _title and not _explicit_visa and max(job.get("salary_max") or 0, job.get("salary_min") or 0) < 79423:
+        return False, "intern without explicit visa sponsorship or salary >= 79423"
     # Sponsorship negation: fetched jobs are tagged 482/186/494 from the source
     # query, so reject any ad that rules sponsorship out before it is recorded
     # or reaches a sponsorship hub.
@@ -3855,6 +3882,7 @@ def main():
         raw_jobs = load_baseline_jobs(ledger)
     else:
         raw_jobs = fetch_external_jobs(ledger)
+    raw_jobs = deduplicate_jobs(raw_jobs)
     print(f"[*] Total unique approved jobs to process: {len(raw_jobs)}")
 
     valid_jobs_with_slugs = []
