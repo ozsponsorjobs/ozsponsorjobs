@@ -58,32 +58,6 @@ const JOBS_DATA = [
     "description": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant..."
   },
   {
-    "id": "adzuna-6018579484",
-    "title": "FY27 Technical Sales Intern",
-    "company": "Cisco",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-12-24",
-    "slug": "sydney-fy27-technical-sales-intern-482-186-sponsorship",
-    "url": "jobs/sydney-fy27-technical-sales-intern-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6018579484?utm_medium=api&utm_source=13c876f1",
-    "description": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant..."
-  },
-  {
     "id": "adzuna-6018479230",
     "title": "Speech and Language Pathologist - Bundaberg",
     "company": "konnecting",
@@ -318,32 +292,6 @@ const JOBS_DATA = [
     "description": " What To Expect \r\n Data is deeply embedded in the product, engineering, quality, and customer experience culture at Tesla. \r\n This role will collaborate across Demand Generation, Marketing, Web Development, Software, and..."
   },
   {
-    "id": "jooble-2192502334746196570",
-    "title": "Automotive Design Lead, Machined Parts and GD&T",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$197,600 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-12-20",
-    "slug": "sydney-automotive-design-lead-machined-parts-and-gdt-482-186-sponsorship",
-    "url": "jobs/sydney-automotive-design-lead-machined-parts-and-gdt-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2192502334746196570",
-    "description": " Automotive design leads with 8+ years at OEMs or Tier 1 suppliers create original CNC part packages for a client project, and no AI experience is required. What makes this version automotive is the background it asks fo..."
-  },
-  {
     "id": "jooble-2819153141451547399",
     "title": "Senior Mechanical Design Engineer - Consumer Electronics",
     "company": "micro1",
@@ -420,32 +368,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-aerospace-design-lead-machined-parts-and-gdt-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-6568826386166276825",
     "description": " Senior aerospace design engineers create original CNC part packages for micro1's AI client, with no AI background needed. Each package is a new, hard-to-machine part for airframe, engine or space hardware, drawn with fu..."
-  },
-  {
-    "id": "adzuna-6011406988",
-    "title": "Intern - Project Engineer",
-    "company": "GE Vernova",
-    "logoInitial": "G",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-12-20",
-    "slug": "sydney-intern-project-engineer-482-186-sponsorship",
-    "url": "jobs/sydney-intern-project-engineer-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6011406988?utm_medium=api&utm_source=13c876f1",
-    "description": "Job Description Summary The intern will mainly assist with Wind Farm project engineering coordination, support Civil and Electrical Balance of Plant (BoP) activities, and help with grid testing and commissioning coordina..."
   },
   {
     "id": "adzuna-6011402898",
@@ -1540,32 +1462,6 @@ const JOBS_DATA = [
     "description": "St John of God Murdoch Hospital St John of God Murdoch Hospital is one of the leading private health campuses in Western Australia, and major health care hub in the southern region. Offering 507-beds, services include an..."
   },
   {
-    "id": "adzuna-5994785891",
-    "title": "Associate, Migration Services",
-    "company": "BDO",
-    "logoInitial": "B",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-12-09",
-    "slug": "melbourne-associate-migration-services-482-186-sponsorship",
-    "url": "jobs/melbourne-associate-migration-services-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5994785891?utm_medium=api&utm_source=13c876f1",
-    "description": "We’re BDO, a global professional services firm connected to local markets. Our people work together to provide specialist expertise, helping businesses achieve their goals. We inspire others, to go further. We create tog..."
-  },
-  {
     "id": "adzuna-5994673066",
     "title": "Dentist | Full Books, Implants and Aligners to Grow Into | Hobart",
     "company": "Gorilla Jobs",
@@ -2006,84 +1902,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-architect-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/5531901451773799026",
     "description": " Architects with a degree and strong hands-on Revit and BIM experience review AI-generated architectural content for a customer's AI training project. They check Revit workflows, drawings, models, details and constructio..."
-  },
-  {
-    "id": "jooble--2589961546079964617",
-    "title": "Social Media Specialist",
-    "company": "Buildkite",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $136,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-05",
-    "slug": "sydney-social-media-specialist-482-186-sponsorship",
-    "url": "jobs/sydney-social-media-specialist-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-2589961546079964617",
-    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
-  },
-  {
-    "id": "jooble-2793744513526814693",
-    "title": "Director of Developer Marketing",
-    "company": "Buildkite",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$195,000 - $230,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-12-05",
-    "slug": "sydney-director-of-developer-marketing-482-186-sponsorship",
-    "url": "jobs/sydney-director-of-developer-marketing-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2793744513526814693",
-    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
-  },
-  {
-    "id": "jooble--2062558591399821400",
-    "title": "Customer Marketing Manager",
-    "company": "Buildkite",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$150,000 - $170,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "131112",
-    "posted": "2026-12-05",
-    "slug": "sydney-customer-marketing-manager-482-186-sponsorship",
-    "url": "jobs/sydney-customer-marketing-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-2062558591399821400",
-    "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
   },
   {
     "id": "adzuna-5990452282",
@@ -2736,58 +2554,6 @@ const JOBS_DATA = [
     "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
   },
   {
-    "id": "adzuna-5984800347",
-    "title": "Dentist | Northern Suburbs",
-    "company": "Gorilla Jobs",
-    "logoInitial": "G",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$250,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-12-02",
-    "slug": "brisbane-dentist-northern-suburbs-482-494-sponsorship",
-    "url": "jobs/brisbane-dentist-northern-suburbs-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5984800347?utm_medium=api&utm_source=13c876f1",
-    "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
-  },
-  {
-    "id": "adzuna-5984800331",
-    "title": "Dentist | Clayton",
-    "company": "Gorilla Jobs",
-    "logoInitial": "G",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$250,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252312",
-    "posted": "2026-12-02",
-    "slug": "brisbane-dentist-clayton-482-494-sponsorship",
-    "url": "jobs/brisbane-dentist-clayton-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5984800331?utm_medium=api&utm_source=13c876f1",
-    "description": "About the Company Our client runs a growing group of integrated medical centres across Australia, where dental sits beside GPs, pathology, imaging and allied health in the one building. For a dentist, that means a steady..."
-  },
-  {
     "id": "adzuna-5984800336",
     "title": "Dentist | Western Suburbs",
     "company": "Gorilla Jobs",
@@ -2967,84 +2733,6 @@ const JOBS_DATA = [
     "slug": "brisbane-speech-pathologists-australia-wide-482-494-sponsorship",
     "url": "jobs/brisbane-speech-pathologists-australia-wide-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5983398090?utm_medium=api&utm_source=13c876f1",
-    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
-  },
-  {
-    "id": "adzuna-5983398020",
-    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$80,000 - $110,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-01",
-    "slug": "sydney-speech-pathologists-australia-wide-482-186-sponsorship",
-    "url": "jobs/sydney-speech-pathologists-australia-wide-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5983398020?utm_medium=api&utm_source=13c876f1",
-    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
-  },
-  {
-    "id": "adzuna-5983397996",
-    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$80,000 - $110,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-01",
-    "slug": "perth-speech-pathologists-australia-wide-482-494-sponsorship",
-    "url": "jobs/perth-speech-pathologists-australia-wide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5983397996?utm_medium=api&utm_source=13c876f1",
-    "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
-  },
-  {
-    "id": "adzuna-5983398046",
-    "title": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Newcastle, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$80,000 - $110,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-01",
-    "slug": "newcastle-speech-pathologists-australia-wide-482-186-sponsorship",
-    "url": "jobs/newcastle-speech-pathologists-australia-wide-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5983398046?utm_medium=api&utm_source=13c876f1",
     "description": "SPEECH PATHOLOGISTS | AUSTRALIA-WIDE New Graduates & Experienced Clinicians Welcome We are partnered with two highly regarded community-based Allied Health providers, seeking Speech Pathologists to join their growing tea..."
   },
   {
@@ -3384,32 +3072,6 @@ const JOBS_DATA = [
     "url": "jobs/adelaide-store-manager-482-494-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/5825397267933586050",
     "description": "Bramble Market, a neighborhood supermarket in Adelaide, Australia, is hiring a Store Manager. You will lead the store team, keep shelves full and make every visit a good one.\n\nWhat you will do:\n- Open and close the store..."
-  },
-  {
-    "id": "jooble--3353207312457169215",
-    "title": "Product Marketing Manager",
-    "company": "Buildkite",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$200,000 - $220,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "131112",
-    "posted": "2026-11-29",
-    "slug": "sydney-product-marketing-manager-482-186-sponsorship",
-    "url": "jobs/sydney-product-marketing-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-3353207312457169215",
-    "description": " About Buildkite  Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA r..."
   },
   {
     "id": "jooble-5352472856448935443",
@@ -4296,58 +3958,6 @@ const JOBS_DATA = [
     "description": "Position Highlights Flexible, family-friendly working arrangements Diverse clinical scope across general practice, occupational health and skin cancer medicine Fellowship mentoring and professional guidance available Gua..."
   },
   {
-    "id": "adzuna-5955016822",
-    "title": "General Practitioner | Bundaberg QLD (10004302)",
-    "company": "HEALTH WORKFORCE QUEENSLAND",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253111",
-    "posted": "2026-11-27",
-    "slug": "sydney-general-practitioner-bundaberg-qld-10004302-482-186-sponsorship",
-    "url": "jobs/sydney-general-practitioner-bundaberg-qld-10004302-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5955016822?utm_medium=api&utm_source=13c876f1",
-    "description": "Position Highlights Flexible, family-friendly working arrangements Diverse clinical scope across general practice, occupational health and skin cancer medicine Fellowship mentoring and professional guidance available Gua..."
-  },
-  {
-    "id": "adzuna-5955016811",
-    "title": "General Practitioner | Hervey Bay QLD (10004303)",
-    "company": "HEALTH WORKFORCE QUEENSLAND",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253111",
-    "posted": "2026-11-27",
-    "slug": "sydney-general-practitioner-hervey-bay-qld-10004303-482-186-sponsorship",
-    "url": "jobs/sydney-general-practitioner-hervey-bay-qld-10004303-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5955016811?utm_medium=api&utm_source=13c876f1",
-    "description": "Position Highlights Flexible, family-friendly working arrangements Diverse clinical scope across general practice, occupational health and skin cancer medicine Fellowship mentoring and professional guidance available Gua..."
-  },
-  {
     "id": "adzuna-5955426943",
     "title": "VR GP Opportunity | DPA | Lake Macquarie, NSW",
     "company": "Ozhealth Australasia",
@@ -4736,32 +4346,6 @@ const JOBS_DATA = [
     "url": "jobs/cairns-registered-nurse-aged-care-regional-remote-queensland-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5962562995?utm_medium=api&utm_source=13c876f1",
     "description": "Registered Nurse – Aged Care | Regional & Remote Queensland – Expressions of Interest Location: Regional, rural and remote Queensland (e.g. Wide Bay, Bundaberg, Rockhampton, Mackay, Townsville, Cairns, Far North and Outb..."
-  },
-  {
-    "id": "adzuna-5962567199",
-    "title": "Butcher - Australia Onshore (Manpower Pooling)",
-    "company": "Jobx",
-    "logoInitial": "J",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351211",
-    "posted": "2026-11-27",
-    "slug": "brisbane-butcher-australia-onshore-manpower-pooling-482-494-sponsorship",
-    "url": "jobs/brisbane-butcher-australia-onshore-manpower-pooling-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5962567199?utm_medium=api&utm_source=13c876f1",
-    "description": "We are seeking an experienced and qualified Butcher (ANZSCO 351211) to join our team in Queensland. The successful applicant will be responsible for preparing, trimming, and cutting meat to the highest standards, maintai..."
   },
   {
     "id": "adzuna-5962567476",
@@ -5310,32 +4894,6 @@ const JOBS_DATA = [
     "description": "Pharmacist – Relocation & Sponsorship Available | Toowoomba | Permanent Full-Time Looking for a rewarding pharmacy career in regional Queensland? We are seeking a dedicated Pharmacist to join a well-established community..."
   },
   {
-    "id": "adzuna-5969935265",
-    "title": "Pharmacist | Relocation Assistance & Sponsorship Available | Toowoomba",
-    "company": "Green Life Clinics",
-    "logoInitial": "G",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "251513",
-    "posted": "2026-11-27",
-    "slug": "brisbane-pharmacist-relocation-assistance-sponsorship-available-toowoomba-482-494-sponsorship",
-    "url": "jobs/brisbane-pharmacist-relocation-assistance-sponsorship-available-toowoomba-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5969935265?utm_medium=api&utm_source=13c876f1",
-    "description": "Pharmacist – Relocation & Sponsorship Available | Toowoomba | Permanent Full-Time Looking for a rewarding pharmacy career in regional Queensland? We are seeking a dedicated Pharmacist to join a well-established community..."
-  },
-  {
     "id": "adzuna-5969936549",
     "title": "LAME B1 Q400 or Cat 5",
     "company": "Sigma Aerospace",
@@ -5438,32 +4996,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-vr-general-practitioner-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5971511230?utm_medium=api&utm_source=13c876f1",
     "description": "About the Business Nunawading Medical Centre is a GP-owned, high-traffic medical centre located off Springvale Road. We bulk-bill to all valid Medicare card holders. This job opening is suitable for practitioner(s) who a..."
-  },
-  {
-    "id": "adzuna-5973065421",
-    "title": "Automotive Mechanic / Technician (Orange NSW)",
-    "company": "konnecting",
-    "logoInitial": "K",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "trades",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $85,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "321212",
-    "posted": "2026-11-27",
-    "slug": "sydney-automotive-mechanic-technician-orange-nsw-482-186-sponsorship",
-    "url": "jobs/sydney-automotive-mechanic-technician-orange-nsw-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5973065421?utm_medium=api&utm_source=13c876f1",
-    "description": "We are currently seeking trade qualified and experienced Light Vehicle Motor Mechanics to join our client's multiple workshops in Australia. This is for a well-established national company, recognised as one of the leadi..."
   },
   {
     "id": "adzuna-5973089679",
@@ -6010,32 +5542,6 @@ const JOBS_DATA = [
     "url": "jobs/hobart-caregiver-482-494-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-9144725602643530958",
     "description": "Dawn Home Care, a home care agency in Hobart, Australia, is hiring a Caregiver (3 openings). You will help older people stay safe, comfortable and independent in their own homes.\n\nWhat you will do:\n- Keep clients company..."
-  },
-  {
-    "id": "jooble--9131807199203909175",
-    "title": "Assistant Project Manager/Project Coordinator - Data Center",
-    "company": "Turner & Townsend",
-    "logoInitial": "T",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "511112",
-    "posted": "2026-11-27",
-    "slug": "sydney-assistant-project-managerproject-coordinator-data-center-482-186-sponsorship",
-    "url": "jobs/sydney-assistant-project-managerproject-coordinator-data-center-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-9131807199203909175",
-    "description": " Company Description \r\n Who is Turner & Townsend?\r\n All over the world people are using buildings, infrastructure, and assets we helped to deliver. It could be the hospital they work in, the railway they travel on every ..."
   },
   {
     "id": "jooble--6994881783455246129",
@@ -7416,110 +6922,6 @@ const JOBS_DATA = [
     "description": "Registered Mental Health Nurse (RPN2/3) - Melbourne, Victoria About the Opportunity Are you a values-driven Registered Mental Health Nurse ready to build upon your post-registration nursing experience? With several oppor..."
   },
   {
-    "id": "adzuna-5964771981",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-14",
-    "slug": "hobart-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
-    "url": "jobs/hobart-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964771981?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
-  },
-  {
-    "id": "adzuna-5964770330",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-14",
-    "slug": "perth-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
-    "url": "jobs/perth-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964770330?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
-  },
-  {
-    "id": "adzuna-5964767175",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-14",
-    "slug": "canberra-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship",
-    "url": "jobs/canberra-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964767175?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
-  },
-  {
-    "id": "adzuna-5964763229",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-14",
-    "slug": "adelaide-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
-    "url": "jobs/adelaide-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964763229?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
-  },
-  {
     "id": "adzuna-5964763053",
     "title": "Technical Leader",
     "company": "Electrolux",
@@ -7544,32 +6946,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-technical-leader-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5964763053?utm_medium=api&utm_source=13c876f1",
     "description": "Job Description At the Electrolux Group, a leading global appliance company, we strive every day to shape living for the better for our consumers, our people, and our planet. We share ideas and collaborate so that togeth..."
-  },
-  {
-    "id": "adzuna-5964752718",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Darwin, NT",
-    "state": "NT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-14",
-    "slug": "darwin-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship",
-    "url": "jobs/darwin-associate-nurse-unit-manager-rn3-mental-health-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964752718?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
   },
   {
     "id": "adzuna-5964159637",
@@ -7962,32 +7338,6 @@ const JOBS_DATA = [
     "description": "Location Profile Nganboo Borron School is located at 2 Frome Cr, Werribee, and supports students with mild to profound intellectual disabilities in the Wyndham area. Students access specialised education services and hig..."
   },
   {
-    "id": "adzuna-5945873202",
-    "title": "Associate Nurse Unit Manager (RN3) Mental Health",
-    "company": "Sentio Recruit",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $125,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-30",
-    "slug": "sydney-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship",
-    "url": "jobs/sydney-associate-nurse-unit-manager-rn3-mental-health-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945873202?utm_medium=api&utm_source=13c876f1",
-    "description": "Associate Nurse Unit Manager - Mental Health About the Opportunity Are you a values‑driven Registered Psychiatric Nurse looking to deepen your expertise and contribute to a service undergoing significant growth? With mul..."
-  },
-  {
     "id": "jooble-6602566445014611949",
     "title": "Electrical Engineer",
     "company": "Entura",
@@ -8063,188 +7413,6 @@ const JOBS_DATA = [
     "slug": "melbourne-occupational-therapists-australia-wide-482-186-sponsorship",
     "url": "jobs/melbourne-occupational-therapists-australia-wide-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5945811511?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811509",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Gold Coast, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "gold-coast-occupational-therapists-australia-wide-482-494-sponsorship",
-    "url": "jobs/gold-coast-occupational-therapists-australia-wide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811509?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811477",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "sydney-occupational-therapists-australia-wide-482-186-sponsorship",
-    "url": "jobs/sydney-occupational-therapists-australia-wide-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811477?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811479",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "perth-occupational-therapists-australia-wide-482-494-sponsorship",
-    "url": "jobs/perth-occupational-therapists-australia-wide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811479?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811497",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Wollongong, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "wollongong-occupational-therapists-australia-wide-482-186-sponsorship",
-    "url": "jobs/wollongong-occupational-therapists-australia-wide-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811497?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811504",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "brisbane-occupational-therapists-australia-wide-482-494-sponsorship",
-    "url": "jobs/brisbane-occupational-therapists-australia-wide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811504?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811494",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Newcastle, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "newcastle-occupational-therapists-australia-wide-482-186-sponsorship",
-    "url": "jobs/newcastle-occupational-therapists-australia-wide-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811494?utm_medium=api&utm_source=13c876f1",
-    "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
-  },
-  {
-    "id": "adzuna-5945811498",
-    "title": "OCCUPATIONAL THERAPISTS | AUSTRALIA-WIDE",
-    "company": "Henderson Recruitment Pty Ltd t/a Henderson Healthcare",
-    "logoInitial": "H",
-    "location": "Burnie, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$100,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252411",
-    "posted": "2026-10-30",
-    "slug": "burnie-occupational-therapists-australia-wide-482-494-sponsorship",
-    "url": "jobs/burnie-occupational-therapists-australia-wide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5945811498?utm_medium=api&utm_source=13c876f1",
     "description": "We are partnered with two highly regarded community-based Allied Health providers and are seeking Occupational Therapists to join their teams. These organisations are dedicated to helping individuals of all ages achieve ..."
   },
   {
@@ -8404,32 +7572,6 @@ const JOBS_DATA = [
     "description": "Southern Adelaide Local Health Network – Bedford Park – Marjorie Tripp Ward Salary $70,477.00 - $79,381.00 p.a. (Pro Rata) ENDP, $67,883 - $76,413 p.a. ( Pro Rata ) ENC Ongoing Full-Time Contract Available Enrolled Nurse..."
   },
   {
-    "id": "adzuna-5944206302",
-    "title": "Registered Nurse - PACU/Recovery",
-    "company": "St John of God Health Care",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$112,320 - $147,680 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-10-28",
-    "slug": "sydney-registered-nurse-pacurecovery-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-pacurecovery-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5944206302?utm_medium=api&utm_source=13c876f1",
-    "description": "St John of God Murdoch Hospital St John of God Murdoch Hospital is one of the leading private health campuses in Western Australia, and major health care hub in the southern region. Offering 507-beds, services include an..."
-  },
-  {
     "id": "jooble-1562607534498993093",
     "title": "Charging Business Development Manager - ANZ",
     "company": "XPENG",
@@ -8534,32 +7676,6 @@ const JOBS_DATA = [
     "description": "Midwife – Hospital & Maternity Services | Regional & Remote Queensland – Expressions of Interest Location: Regional, rural and remote Queensland (e.g. Wide Bay, Bundaberg, Rockhampton, Mackay, Townsville, Cairns, Far Nor..."
   },
   {
-    "id": "adzuna-5941430340",
-    "title": "Midwife – Hospital & Maternity",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "brisbane-midwife-hospital-maternity-482-494-sponsorship",
-    "url": "jobs/brisbane-midwife-hospital-maternity-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941430340?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | South East Queensland – Expressions of Interest Location: Brisbane, Gold Coast, Sunshine Coast, Ipswich and Toowoomba Employment type: Full-time, permanent Setting: Public and pr..."
-  },
-  {
     "id": "adzuna-5941430347",
     "title": "Midwife – Hospital & Maternity",
     "company": "SOLVi Recruitment",
@@ -8662,162 +7778,6 @@ const JOBS_DATA = [
     "url": "jobs/perth-midwife-hospital-maternity-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5941430366?utm_medium=api&utm_source=13c876f1",
     "description": "Midwife – Hospital & Maternity Services | Western Australia – Expressions of Interest Location: Perth and regional and remote Western Australia (e.g. South West, Great Southern, Wheatbelt, Goldfields, Pilbara, Kimberley)..."
-  },
-  {
-    "id": "adzuna-5941268366",
-    "title": "Midwife – Hospital & Maternity | Western Australia",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "perth-midwife-hospital-maternity-western-australia-482-494-sponsorship",
-    "url": "jobs/perth-midwife-hospital-maternity-western-australia-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941268366?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Western Australia – Expressions of Interest Location: Perth and regional and remote Western Australia (e.g. South West, Great Southern, Wheatbelt, Goldfields, Pilbara, Kimberley)..."
-  },
-  {
-    "id": "adzuna-5941266595",
-    "title": "Midwife – Hospital & Maternity | South Australia & Northern Territory",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "adelaide-midwife-hospital-maternity-south-australia-northern-territory-482-494-sponsorship",
-    "url": "jobs/adelaide-midwife-hospital-maternity-south-australia-northern-territory-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941266595?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | South Australia & Northern Territory – Expressions of Interest Location: Adelaide, regional South Australia (e.g. Riverland, Limestone Coast, Eyre Peninsula, Spencer Gulf), Darwi..."
-  },
-  {
-    "id": "adzuna-5941266519",
-    "title": "Midwife – Hospital & Maternity | Regional & Remote Queensland",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Cairns, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "cairns-midwife-hospital-maternity-regional-remote-queensland-482-494-sponsorship",
-    "url": "jobs/cairns-midwife-hospital-maternity-regional-remote-queensland-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941266519?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Regional & Remote Queensland – Expressions of Interest Location: Regional, rural and remote Queensland (e.g. Wide Bay, Bundaberg, Rockhampton, Mackay, Townsville, Cairns, Far Nor..."
-  },
-  {
-    "id": "adzuna-5941266422",
-    "title": "Midwife – Hospital & Maternity | Regional Victoria & Tasmania",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "hobart-midwife-hospital-maternity-regional-victoria-tasmania-482-494-sponsorship",
-    "url": "jobs/hobart-midwife-hospital-maternity-regional-victoria-tasmania-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941266422?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Regional Victoria & Tasmania – Expressions of Interest Location: Regional and rural Victoria (e.g. Ballarat, Bendigo, Gippsland, Shepparton, Mildura, Warrnambool) and Tasmania (H..."
-  },
-  {
-    "id": "adzuna-5941266393",
-    "title": "Midwife – Hospital & Maternity | Metro NSW & ACT",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "sydney-midwife-hospital-maternity-metro-nsw-act-482-186-sponsorship",
-    "url": "jobs/sydney-midwife-hospital-maternity-metro-nsw-act-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941266393?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Metro NSW & ACT – Expressions of Interest Location: Sydney, Newcastle, Wollongong, Central Coast and Canberra Employment type: Full-time, permanent Setting: Public and private ho..."
-  },
-  {
-    "id": "adzuna-5941266391",
-    "title": "Midwife – Hospital & Maternity | Metro Victoria",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254111",
-    "posted": "2026-10-25",
-    "slug": "melbourne-midwife-hospital-maternity-metro-victoria-482-186-sponsorship",
-    "url": "jobs/melbourne-midwife-hospital-maternity-metro-victoria-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5941266391?utm_medium=api&utm_source=13c876f1",
-    "description": "Midwife – Hospital & Maternity Services | Metro Victoria – Expressions of Interest Location: Greater Melbourne and Geelong Employment type: Full-time, permanent Setting: Public and private hospitals – birth suites, anten..."
   },
   {
     "id": "adzuna-5938962530",
