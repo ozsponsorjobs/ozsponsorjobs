@@ -7390,6 +7390,32 @@ const JOBS_DATA = [
     "description": "Sales Executive – B2B Events | Progression to Event Director Location: Sydney CBD | Office-Based Hours: Monday – Friday, 8:30am – 5:30pm Salary: $60,000 AUD Basic  Super  Uncapped Commission Realistic Year 1 OTE: $140,00..."
   },
   {
+    "id": "adzuna-5952519930",
+    "title": "Package Cost Eng - Camp, BEW",
+    "company": "Bechtel Corporation",
+    "logoInitial": "B",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-04",
+    "slug": "brisbane-package-cost-eng-camp-bew-482-494-sponsorship",
+    "url": "jobs/brisbane-package-cost-eng-camp-bew-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5952519930?utm_medium=api&utm_source=13c876f1",
+    "description": "Requisition ID: 300457  Relocation Authorized: None  Telework Type: Part-Time Telework  Work Location: Brisbane, QLD  Extraordinary teams building inspiring projects: Since 1898, we have helped customers complete more th..."
+  },
+  {
     "id": "adzuna-5947070228",
     "title": "Mining Consultant",
     "company": "Weir",
