@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6020963133",
+    "title": "General Practitioner (Non-VR Welcome) | MMM3 DPA",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-26",
+    "slug": "sydney-general-practitioner-non-vr-welcome-mmm3-dpa-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-non-vr-welcome-mmm3-dpa-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6020963133?utm_medium=api&utm_source=13c876f1",
+    "description": "A coastal city practice that will employ a non-VR GP — and consider visa sponsorship. The opportunity We're seeking a dedicated and motivated General Practitioner to join a well-established, accredited medical practice i..."
+  },
+  {
+    "id": "adzuna-6020673767",
+    "title": "General Practitioner | MMM4 DPA",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-25",
+    "slug": "adelaide-general-practitioner-mmm4-dpa-482-494-sponsorship",
+    "url": "jobs/adelaide-general-practitioner-mmm4-dpa-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6020673767?utm_medium=api&utm_source=13c876f1",
+    "description": "A DPA practice in a Spencer Gulf city — 60% of billings, a three-month guarantee and sponsorship available. The opportunity We're seeking a General Practitioner for a permanent full-time role (eight to ten sessions per w..."
+  },
+  {
     "id": "adzuna-6020375707",
     "title": "Consultant Psychiatrist - Youth Mental Health | Perth, WA",
     "company": "Mediix",
@@ -7102,6 +7154,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-support-coordinator-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5961428489?utm_medium=api&utm_source=13c876f1",
     "description": "Job Title: Support Coordinator Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Support Coordinator works with participants of..."
+  },
+  {
+    "id": "adzuna-5961428260",
+    "title": "Behaviour Support Practitioner",
+    "company": "Jobsnvisa Anz",
+    "logoInitial": "J",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$85,000 - $130,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-11",
+    "slug": "melbourne-behaviour-support-practitioner-482-186-sponsorship",
+    "url": "jobs/melbourne-behaviour-support-practitioner-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5961428260?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Title: Behaviour Support Practitioner Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Behaviour Support Practitioner work..."
   },
   {
     "id": "adzuna-5961423434",
