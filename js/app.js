@@ -84,6 +84,32 @@ const JOBS_DATA = [
     "description": "An immediate vacancy in youth mental health with the state's largest mental health service — sponsorship support available. The opportunity The state's largest mental health service is seeking a consultant psychiatrist f..."
   },
   {
+    "id": "adzuna-6018597364",
+    "title": "Indonesian Medical Information Specialist",
+    "company": "ProPharma Group",
+    "logoInitial": "P",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-24",
+    "slug": "melbourne-indonesian-medical-information-specialist-482-186-sponsorship",
+    "url": "jobs/melbourne-indonesian-medical-information-specialist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018597364?utm_medium=api&utm_source=13c876f1",
+    "description": "For the past 25 years, ProPharma has improved the health and wellness of patients by providing advice and expertise that empowers biotech, med device, and pharmaceutical organizations of all sizes to confidently advance ..."
+  },
+  {
     "id": "adzuna-6018592670",
     "title": "FY27 Sales Intern",
     "company": "Cisco",
