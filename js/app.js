@@ -7442,6 +7442,32 @@ const JOBS_DATA = [
     "description": "Sales Executive – B2B Events | Progression to Event Director Location: Sydney CBD | Office-Based Hours: Monday – Friday, 8:30am – 5:30pm Salary: $60,000 AUD Basic  Super  Uncapped Commission Realistic Year 1 OTE: $140,00..."
   },
   {
+    "id": "adzuna-5952678673",
+    "title": "Obstetric and Gynecologist",
+    "company": "ME Medical Recruitment",
+    "logoInitial": "M",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-11-04",
+    "slug": "melbourne-obstetric-and-gynecologist-482-186-sponsorship",
+    "url": "jobs/melbourne-obstetric-and-gynecologist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5952678673?utm_medium=api&utm_source=13c876f1",
+    "description": "Obstetrics & Gynaecology Consultant – Australia - regional location in Victoira ME Medical Recruitment is seeking applications from qualified Obstetrics & Gynaecology Consultants for a permanent position within a busy re..."
+  },
+  {
     "id": "adzuna-5952519930",
     "title": "Package Cost Eng - Camp, BEW",
     "company": "Bechtel Corporation",
