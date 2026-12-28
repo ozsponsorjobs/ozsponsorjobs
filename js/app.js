@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6022980569",
+    "title": "Chef | Applecross | WA| Sponsorship Available",
+    "company": "Roshana Care Group",
+    "logoInitial": "R",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$75,000 - $85,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351311",
+    "posted": "2026-12-28",
+    "slug": "sydney-chef-applecross-wa-sponsorship-available-482-186-sponsorship",
+    "url": "jobs/sydney-chef-applecross-wa-sponsorship-available-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6022980569?utm_medium=api&utm_source=13c876f1",
+    "description": "Join Roshana Care Group – Turn Your Passion into a Career Are you ready for a role where you can walk out the door knowing you have changed someone’s day for the better? At Roshana Care Group, we have been proudly caring..."
+  },
+  {
     "id": "adzuna-6020963133",
     "title": "General Practitioner (Non-VR Welcome) | MMM3 DPA",
     "company": "Mediix",
