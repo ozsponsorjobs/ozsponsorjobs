@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6023673353",
+    "title": "AI Engineer",
+    "company": "Photosentinel Pty Ltd",
+    "logoInitial": "P",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-29",
+    "slug": "melbourne-ai-engineer-482-186-sponsorship",
+    "url": "jobs/melbourne-ai-engineer-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6023673353?utm_medium=api&utm_source=13c876f1",
+    "description": "PhotoSentinel is a Melbourne company that designs and builds solar-powered time-lapse and livestream cameras for construction sites. Since 2004 we have deployed more than 5,600 camera systems across 55 countries, for mor..."
+  },
+  {
+    "id": "adzuna-6023673274",
+    "title": "Registered Migration Agent",
+    "company": "Agri Migration",
+    "logoInitial": "A",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-29",
+    "slug": "melbourne-registered-migration-agent-482-186-sponsorship",
+    "url": "jobs/melbourne-registered-migration-agent-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6023673274?utm_medium=api&utm_source=13c876f1",
+    "description": "About Us Flexibility: Work from home arrangements available by negotiation AgriMigration, formerly GES Migration, is the specialist migration division of AgriBusiness Recruitment, an established national recruitment busi..."
+  },
+  {
     "id": "adzuna-6022980569",
     "title": "Chef | Applecross | WA| Sponsorship Available",
     "company": "Roshana Care Group",
