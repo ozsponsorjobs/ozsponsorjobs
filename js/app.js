@@ -188,6 +188,32 @@ const JOBS_DATA = [
     "description": "An immediate vacancy in youth mental health with the state's largest mental health service — sponsorship support available. The opportunity The state's largest mental health service is seeking a consultant psychiatrist f..."
   },
   {
+    "id": "adzuna-6018631722",
+    "title": "QC Technician II, Australia",
+    "company": "Sensient",
+    "logoInitial": "S",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-24",
+    "slug": "melbourne-qc-technician-ii-australia-482-186-sponsorship",
+    "url": "jobs/melbourne-qc-technician-ii-australia-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018631722?utm_medium=api&utm_source=13c876f1",
+    "description": "Description QC Technician II, Australia Description At Sensient Technologies , we are experts in the science, art and innovation of color and flavor . We are market-savvy and visionary. We are problem solvers. And we wil..."
+  },
+  {
     "id": "adzuna-6018597364",
     "title": "Indonesian Medical Information Specialist",
     "company": "ProPharma Group",
@@ -682,6 +708,32 @@ const JOBS_DATA = [
     "description": "Personal Care Worker Churches of Christ | Warwick Aged Care Service Permanent Part-Time | Minimum 30 hrs per/fn | Additional shifts available About the Opportunity As a Personal Care Worker at Warwick Aged Care Service, ..."
   },
   {
+    "id": "adzuna-6008791609",
+    "title": "Paediatric Occuptational Ther",
+    "company": "Javiera Ski",
+    "logoInitial": "J",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $120,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-18",
+    "slug": "melbourne-paediatric-occuptational-ther-482-186-sponsorship",
+    "url": "jobs/melbourne-paediatric-occuptational-ther-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008791609?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Description Paediatric Occupational Therapists | Junior and Senior Roles | North Melbourne | $80,000 – $120,000  super Love working with kids and want a role that backs your development as well as theirs? We are work..."
+  },
+  {
     "id": "adzuna-6008770670",
     "title": "Speech Pathologist Melbourne, Sydney, Perth, Regional QLD, Regional NSW",
     "company": "Rhian Long",
@@ -708,6 +760,32 @@ const JOBS_DATA = [
     "description": "We are partnering with multiple growing NDIS allied health providers with clinics across Australia. As a Speech Pathologist, you will support NDIS participants across paediatric and adult populations to improve their com..."
   },
   {
+    "id": "adzuna-6008442090",
+    "title": "Temp Chefs/Cooks - Townsville",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351311",
+    "posted": "2026-12-18",
+    "slug": "sydney-temp-chefscooks-townsville-482-186-sponsorship",
+    "url": "jobs/sydney-temp-chefscooks-townsville-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442090?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $36.76 - $50.61/hr  penalties Location: Townsville & Surrounding Areas Start: Immediate | Duration: Ongoing / 1 month Signature Staff has ongoing temporary assignments for experienced Chefs and Cooks of all levels ..."
+  },
+  {
     "id": "adzuna-6008442076",
     "title": "Labourers - Townsville",
     "company": "Signature Staff",
@@ -732,6 +810,136 @@ const JOBS_DATA = [
     "url": "jobs/sydney-labourers-townsville-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6008442076?utm_medium=api&utm_source=13c876f1",
     "description": "Signature Staff is looking for reliable Labourers, Trade Assistants, and skilled workers for ongoing temporary and casual shifts across Townsville & Surrounding Regions. Work types include: Construction and civil labouri..."
+  },
+  {
+    "id": "adzuna-6008442086",
+    "title": "Labourers - Cairns",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-18",
+    "slug": "cairns-labourers-cairns-482-494-sponsorship",
+    "url": "jobs/cairns-labourers-cairns-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442086?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $33.80-$35.30/hr (Industry/Award dependent)  penalties Location: Cairns & Regional FNQ Start: Immediate | Duration: Ongoing / 1 month Signature Staff is looking for reliable Labourers, Trade Assistants, and skilled..."
+  },
+  {
+    "id": "adzuna-6008442082",
+    "title": "Temp Chefs/Cooks - Cairns",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "hospitality",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "351311",
+    "posted": "2026-12-18",
+    "slug": "cairns-temp-chefscooks-cairns-482-494-sponsorship",
+    "url": "jobs/cairns-temp-chefscooks-cairns-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442082?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $36.76 - $50.61/hr  penalties Location: Cairns & Regional FNQ Start: Immediate | Duration: Ongoing / 1 month Signature Staff has ongoing temporary assignments for experienced Chefs and Cooks of all levels across Ca..."
+  },
+  {
+    "id": "adzuna-6008442081",
+    "title": "Hospitality All Rounders - Port Douglas",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-18",
+    "slug": "cairns-hospitality-all-rounders-port-douglas-482-494-sponsorship",
+    "url": "jobs/cairns-hospitality-all-rounders-port-douglas-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442081?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $35.30/hr  penalties Location: Port Douglas, Mossman & Daintree Start: Immediate | Duration: Ongoing / 1 month Join Signature Staff's busy temporary hospitality team! We have ongoing casual shifts across hotels, re..."
+  },
+  {
+    "id": "adzuna-6008442087",
+    "title": "Hospitality All Rounders - Townsville",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-18",
+    "slug": "sydney-hospitality-all-rounders-townsville-482-186-sponsorship",
+    "url": "jobs/sydney-hospitality-all-rounders-townsville-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442087?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $35.30/hr  penalties Location: Townsville, Ingham, Burdekin, Ayr & Charters Towers Start: Immediate | Duration: Ongoing / 1 month Join Signature Staff's busy temporary hospitality team! We have ongoing casual shift..."
+  },
+  {
+    "id": "adzuna-6008442084",
+    "title": "Hospitality All Rounders - Cairns",
+    "company": "Signature Staff",
+    "logoInitial": "S",
+    "location": "Cairns, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-18",
+    "slug": "cairns-hospitality-all-rounders-cairns-482-494-sponsorship",
+    "url": "jobs/cairns-hospitality-all-rounders-cairns-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6008442084?utm_medium=api&utm_source=13c876f1",
+    "description": "Rate: $35.30/hr  penalties Location: Cairns, Tablelands & Cassowary Coast Start: Immediate | Duration: Ongoing / 1 month Join Signature Staff's busy temporary hospitality team! We have ongoing casual shifts across hotels..."
   },
   {
     "id": "adzuna-6008440792",
@@ -1332,6 +1540,58 @@ const JOBS_DATA = [
     "description": "About the Company Our client is a well-run, modern five-chair private practice in Hobart, known for being clinically progressive and genuinely supportive. An external call centre draws on a large patient base, so appoint..."
   },
   {
+    "id": "adzuna-5999819399",
+    "title": "General Practitioner (VR) | 70% $1,300/day Guarantee | Southern Downs",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-12",
+    "slug": "sydney-general-practitioner-vr-70-1300day-guarantee-southern-downs-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-vr-70-1300day-guarantee-southern-downs-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5999819399?utm_medium=api&utm_source=13c876f1",
+    "description": "Our client, a privately owned mixed billing clinic on Queensland's Southern Downs, is seeking a Vocational Registered General Practitioner. About the Company The clinic is purpose-built and co-located with a pharmacy in ..."
+  },
+  {
+    "id": "adzuna-5999819416",
+    "title": "General Practitioner (VR) | Mixed Billing, 65%, Doctor Owned | Perth Hills",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-12",
+    "slug": "perth-general-practitioner-vr-mixed-billing-65-doctor-owned-perth-hills-482-494-sponsorship",
+    "url": "jobs/perth-general-practitioner-vr-mixed-billing-65-doctor-owned-perth-hills-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5999819416?utm_medium=api&utm_source=13c876f1",
+    "description": "Our client, a doctor-owned and operated mixed billing practice in the Perth Hills, is seeking a General Practitioner. The practice is turning patients away and the current doctors are booked out in advance. About the Com..."
+  },
+  {
     "id": "adzuna-5998928431",
     "title": "Cost Engineer",
     "company": "Bechtel",
@@ -1382,6 +1642,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-physio-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5998839371?utm_medium=api&utm_source=13c876f1",
     "description": "Physiotherapist | Private Practice | Regional Victoria Regional VIC Diverse caseload with opportunities to develop specialist clinical interests. Established private practice with a broad range of patient presentations. ..."
+  },
+  {
+    "id": "adzuna-5997957733",
+    "title": "Recruiting 5-6 Pit and Pipe Layers, Data Centre in Brisbane",
+    "company": "ri-kroot",
+    "logoInitial": "R",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$98,800 - $108,680 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-11",
+    "slug": "brisbane-recruiting-5-6-pit-and-pipe-layers-data-centre-in-brisbane-482-494-sponsorship",
+    "url": "jobs/brisbane-recruiting-5-6-pit-and-pipe-layers-data-centre-in-brisbane-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5997957733?utm_medium=api&utm_source=13c876f1",
+    "description": "Daniel Yelkovan from ri-kroot is recruiting 5-6 Pit and Pipe Layers for a conduit laying package on a major data centre in Darra, Brisbane's south-west. Casual at $50-$55/hr. Starting Monday 4 January 2027. You can stay ..."
   },
   {
     "id": "adzuna-5997268038",
@@ -1592,6 +1878,32 @@ const JOBS_DATA = [
     "description": "SPECIALIST SMALL ANIMAL SURGEON Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across New South ..."
   },
   {
+    "id": "adzuna-5995405127",
+    "title": "Private Dentist",
+    "company": "Zest Business Group",
+    "logoInitial": "Z",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$100,000 - $200,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-09",
+    "slug": "perth-private-dentist-482-494-sponsorship",
+    "url": "jobs/perth-private-dentist-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5995405127?utm_medium=api&utm_source=13c876f1",
+    "description": "Private Dentist Jobs in Perth, Western Australia. Independent private practice offering excellent earning potential, advanced technology and the opportunity to provide comprehensive dentistry with a focus on periodontics..."
+  },
+  {
     "id": "adzuna-5995336462",
     "title": "General Practitioner | Gympie QLD (10004358)",
     "company": "HEALTH WORKFORCE QUEENSLAND",
@@ -1668,6 +1980,32 @@ const JOBS_DATA = [
     "url": "jobs/hobart-dentist-full-books-implants-and-aligners-to-grow-into-hobart-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5994673066?utm_medium=api&utm_source=13c876f1",
     "description": "About the Company Our client is a thriving, modern five-chair private practice in Hobart with a reputation for being well run, clinically progressive and genuinely supportive. An external call centre draws on a large pat..."
+  },
+  {
+    "id": "adzuna-5994673062",
+    "title": "General Practitioner (VR) Private Billing | North Hobart",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Hobart, TAS",
+    "state": "TAS",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$300,000 - $500,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-09",
+    "slug": "hobart-general-practitioner-vr-private-billing-north-hobart-482-494-sponsorship",
+    "url": "jobs/hobart-general-practitioner-vr-private-billing-north-hobart-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5994673062?utm_medium=api&utm_source=13c876f1",
+    "description": "Looking for a General Practitioner (VR) for a fantastic GP-owned clinic located in Hobart, Tasmania Benefits: Private billing medical clinic Lucrative earning potential Flexible days and hours and working arrangements on..."
   },
   {
     "id": "adzuna-5994671933",
@@ -2864,6 +3202,32 @@ const JOBS_DATA = [
     "url": "jobs/perth-business-support-recruitment-consultant-perth-sponsorship-available-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5984361819?utm_medium=api&utm_source=13c876f1",
     "description": "Got a year or more of recruitment behind you and ready for your next step, maybe in a new city? Our client is a respected national recruitment agency with a strong reputation across several specialist areas. Their Perth ..."
+  },
+  {
+    "id": "adzuna-5983681934",
+    "title": "Heavy Diesel Mechanics, Auto Electricians & Parts Interpreters Wanted",
+    "company": "Mechanics Recruitment",
+    "logoInitial": "M",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "trades",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "321212",
+    "posted": "2026-12-01",
+    "slug": "perth-heavy-diesel-mechanics-auto-electricians-parts-interpreters-wanted-482-494-sponsorship",
+    "url": "jobs/perth-heavy-diesel-mechanics-auto-electricians-parts-interpreters-wanted-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5983681934?utm_medium=api&utm_source=13c876f1",
+    "description": "Multiple Permanent Positions in Kwinana & Kalgoorlie, WA Sponsorship Available | Relocation Support for Kalgoorlie Roles Are you a skilled Heavy Diesel Mechanic, Auto Electrician, or Parts Interpreter looking for your ne..."
   },
   {
     "id": "adzuna-5983549124",
