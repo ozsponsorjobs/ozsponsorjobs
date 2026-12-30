@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6024172722",
+    "title": "Marketing Specialist",
+    "company": "Alto Homes Pty Ltd",
+    "logoInitial": "A",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$80,000 - $85,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-29",
+    "slug": "brisbane-marketing-specialist-482-494-sponsorship",
+    "url": "jobs/brisbane-marketing-specialist-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6024172722?utm_medium=api&utm_source=13c876f1",
+    "description": "Marketing Specialist Alto Homes Pty Ltd Location: Brisbane City, QLD 4000 Employment Type: Full-time, Permanent Salary: $80,000 – $85,000 per annum  superannuation About Us Alto Homes Pty Ltd is a Brisbane-based resident..."
+  },
+  {
     "id": "adzuna-6023673353",
     "title": "AI Engineer",
     "company": "Photosentinel Pty Ltd",
