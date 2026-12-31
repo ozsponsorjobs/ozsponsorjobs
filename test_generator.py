@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import re
 import json
 import xml.etree.ElementTree as ET
-from generate_jobs import validate_job, generate_job_slug, deduplicate_jobs
+from generate_jobs import validate_job, generate_job_slug, deduplicate_jobs, detect_location
 
 def test_validation_anti_spam():
     # 1. Informational / How-To title must be rejected
@@ -292,6 +292,21 @@ def test_sponsor_profiles():
     assert "https://www.visamigrate.com/sitemap-sponsors.xml" in idx_content
 
     print(f"[PASS] All {len(company_files)} Sponsor Profiles and sitemap-sponsors.xml validated successfully with Organization, CollectionPage, and FAQPage schemas.")
+
+
+def test_detect_location_no_capital_default():
+    # Regional source locations keep their place name, not the capital.
+    assert detect_location("Limestone Coast SA", "") == ("Limestone Coast", "SA")
+    assert detect_location("Central West NSW", "") == ("Central West", "NSW")
+    assert detect_location("Limestone Coast, South Australia", "") == ("Limestone Coast", "SA")
+    # A capital named only in the snippet must not override the source.
+    assert detect_location("Applecross WA", "head office in Sydney") == ("Applecross", "WA")
+    # Known cities in the source location still map normally.
+    assert detect_location("Sydney, New South Wales", "") == ("Sydney", "NSW")
+    # No Australian evidence: no invented Sydney/NSW (validate_job rejects).
+    assert detect_location("Brentwood, CA", "") == ("Australia", "")
+    assert detect_location("North Island, New Zealand", "") == ("Australia", "")
+    print("[PASS] detect_location: no state-capital/Sydney default.")
 
 
 if __name__ == "__main__":
