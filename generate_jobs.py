@@ -738,14 +738,46 @@ def generate_job_slug(job: dict) -> str:
 
 
 def detect_location(loc_text: str, snippet: str = "") -> tuple[str, str]:
-    combined = f"{loc_text} {snippet}".lower()
+    loc = (loc_text or "").strip()
+    loc_low = loc.lower()
+    # 1) A known city named in the source location itself wins. The snippet
+    # must not override it (a Sydney mention in ad copy previously
+    # relocated e.g. Applecross WA jobs to Sydney).
     for city_key, (city_name, state_code) in CITY_STATE_MAP.items():
-        if re.search(r"\b" + re.escape(city_key) + r"\b", combined):
+        if re.search(r"\b" + re.escape(city_key) + r"\b", loc_low):
             return city_name, state_code
-    for state_code in AU_STATES:
-        if re.search(r"\b" + state_code.lower() + r"\b", combined):
-            return STATE_CAPITALS.get(state_code, "Sydney"), state_code
-    return "Sydney", "NSW"
+    # 2) Regional/unknown place + state: keep the source place name
+    # (e.g. "Limestone Coast SA", "Central West NSW") instead of
+    # substituting the state capital (Adelaide/Sydney).
+    state_names = {"new south wales": "NSW", "victoria": "VIC", "queensland": "QLD", "western australia": "WA", "south australia": "SA", "tasmania": "TAS", "australian capital territory": "ACT", "northern territory": "NT"}
+    state_code = ""
+    place = loc
+    for state_name, code in state_names.items():
+        if re.search(r"\b" + state_name + r"\b", loc_low):
+            state_code = code
+            place = re.sub(r"\b" + state_name + r"\b", "", place, flags=re.I)
+            break
+    if not state_code:
+        m = re.search(r"\b(NSW|VIC|QLD|TAS|ACT|NT)\b", loc, re.I) or re.search(r"\b(WA|SA)\b", loc)
+        if m:
+            state_code = m.group(1).upper()
+            place = loc[:m.start()] + loc[m.end():]
+    if state_code:
+        place = re.split(r"[,/|]", place)[0].strip(" -")
+        place = re.sub(r"\s+", " ", place)
+        if place and place.lower() not in ("australia", "au"):
+            if place.islower() or place.isupper():
+                place = place.title()
+            return place, state_code
+        return "Australia", state_code
+    # 3) No usable source location: a known city in the snippet is the
+    # only remaining evidence.
+    snippet_low = (snippet or "").lower()
+    for city_key, (city_name, state_code) in CITY_STATE_MAP.items():
+        if re.search(r"\b" + re.escape(city_key) + r"\b", snippet_low):
+            return city_name, state_code
+    # No Australian location evidence: do not invent Sydney/NSW.
+    return "Australia", ""
 
 
 # ---------------------------------------------------------------------------
