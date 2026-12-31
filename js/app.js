@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6025712528",
+    "title": "Sonographer | Permanent | Limestone Coast, SA",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251211",
+    "posted": "2026-12-31",
+    "slug": "adelaide-sonographer-permanent-limestone-coast-sa-482-494-sponsorship",
+    "url": "jobs/adelaide-sonographer-permanent-limestone-coast-sa-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6025712528?utm_medium=api&utm_source=13c876f1",
+    "description": "The Limestone Coast is south-east of Adelaide - you can enjoy the vibrant lifestyle of a big city whilst feeling the comfort of a small town. A leader in diagnostic imaging is now looking for an experienced general sonog..."
+  },
+  {
+    "id": "adzuna-6025711906",
+    "title": "Sonographer | Central West NSW | Relocation Sponsorship | Excellent Pay",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "251211",
+    "posted": "2026-12-31",
+    "slug": "sydney-sonographer-central-west-nsw-relocation-sponsorship-excellent-pay-482-186-sponsorship",
+    "url": "jobs/sydney-sonographer-central-west-nsw-relocation-sponsorship-excellent-pay-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6025711906?utm_medium=api&utm_source=13c876f1",
+    "description": "Join a well-established medical imaging provider delivering high-quality diagnostic services across regional New South Wales. This Central West-based clinic offers a perfect mix of professional growth and lifestyle , sup..."
+  },
+  {
     "id": "adzuna-6024172722",
     "title": "Marketing Specialist",
     "company": "Alto Homes Pty Ltd",
@@ -8038,6 +8090,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-mig-welders-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5924092615?utm_medium=api&utm_source=13c876f1",
     "description": "MIG Welder | Melbourne, VIC Permanent Opportunity | Visa Sponsorship Available for Eligible Candidates LORG Talent is partnering with an established prefabrication business to recruit experienced MIG Welders for permanen..."
+  },
+  {
+    "id": "adzuna-5921675450",
+    "title": "Clinical Support Specialist",
+    "company": "Solventum",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-10-10",
+    "slug": "sydney-clinical-support-specialist-482-186-sponsorship",
+    "url": "jobs/sydney-clinical-support-specialist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5921675450?utm_medium=api&utm_source=13c876f1",
+    "description": "At Solventum, we improve lives by helping healthcare professionals do their best work. Join a team using innovation and insight to make a real impact on the future of healthcare. All roles listed are with Solventum, and ..."
   },
   {
     "id": "adzuna-5913083156",
