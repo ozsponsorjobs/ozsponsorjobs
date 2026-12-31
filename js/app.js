@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6025781316",
+    "title": "Physiotherapist | MSK",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Hobart, TAS",
+    "state": "TAS",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252511",
+    "posted": "2026-12-31",
+    "slug": "hobart-physiotherapist-msk-482-494-sponsorship",
+    "url": "jobs/hobart-physiotherapist-msk-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6025781316?utm_medium=api&utm_source=13c876f1",
+    "description": "An established and well-respected allied health clinic in Hobart is seeking a full-time Physiotherapist to join their supportive and collaborative clinic. You will be joining a team of six experienced physiotherapists , ..."
+  },
+  {
     "id": "adzuna-6025712528",
     "title": "Sonographer | Permanent | Limestone Coast, SA",
     "company": "Gorilla Jobs",
@@ -136,6 +162,32 @@ const JOBS_DATA = [
     "description": "About Us Flexibility: Work from home arrangements available by negotiation AgriMigration, formerly GES Migration, is the specialist migration division of AgriBusiness Recruitment, an established national recruitment busi..."
   },
   {
+    "id": "adzuna-6023281059",
+    "title": "General Practitioner (VR GP) – Central Coast, Just North of Sydney NSW (DPA)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-28",
+    "slug": "sydney-general-practitioner-vr-gp-central-coast-just-north-of-sydney-nsw-dpa-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-vr-gp-central-coast-just-north-of-sydney-nsw-dpa-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6023281059?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Join a thriving mixed billing practice on the beautiful Central Coast, offering strong earning potential, visa sponsorship, relocation support and a smooth pathway into Australian general practice. With an e..."
+  },
+  {
     "id": "adzuna-6022980569",
     "title": "Chef | Applecross | WA| Sponsorship Available",
     "company": "Roshana Care Group",
@@ -186,6 +238,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-general-practitioner-non-vr-welcome-mmm3-dpa-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6020963133?utm_medium=api&utm_source=13c876f1",
     "description": "A coastal city practice that will employ a non-VR GP — and consider visa sponsorship. The opportunity We're seeking a dedicated and motivated General Practitioner to join a well-established, accredited medical practice i..."
+  },
+  {
+    "id": "adzuna-6020673782",
+    "title": "VR General Practitioner - PEP Specialist Pathway | MMM1 DPA",
+    "company": "Mediix",
+    "logoInitial": "M",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-25",
+    "slug": "adelaide-vr-general-practitioner-pep-specialist-pathway-mmm1-dpa-482-494-sponsorship",
+    "url": "jobs/adelaide-vr-general-practitioner-pep-specialist-pathway-mmm1-dpa-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6020673782?utm_medium=api&utm_source=13c876f1",
+    "description": "$150k–$250k with a relocation grant, rent assistance and a sign-on bonus — DPA, with PEP for UK, Irish and Canadian GPs. The opportunity We're seeking a vocationally registered GP to join a practice in Adelaide's norther..."
   },
   {
     "id": "adzuna-6020673767",
@@ -344,6 +422,32 @@ const JOBS_DATA = [
     "description": "We are partnering with a highly regarded and trusted provider of disability services and allied health services in Australia , known for delivering high-quality, person-centred healthcare to local communities. With conti..."
   },
   {
+    "id": "adzuna-6018479235",
+    "title": "Speech Pathologist - Ipswich",
+    "company": "konnecting",
+    "logoInitial": "K",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$95,000 - $120,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253399",
+    "posted": "2026-12-24",
+    "slug": "sydney-speech-pathologist-ipswich-482-186-sponsorship",
+    "url": "jobs/sydney-speech-pathologist-ipswich-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6018479235?utm_medium=api&utm_source=13c876f1",
+    "description": "Our client is one of the trusted providers of disability and allied health services, committed to providing exceptional healthcare services to the local community. Takes pride in a patient-centered approach and dedicatio..."
+  },
+  {
     "id": "jooble-6834774798898818686",
     "title": "Sales Director",
     "company": "Foundry",
@@ -472,6 +576,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6015970615?utm_medium=api&utm_source=13c876f1",
     "description": "Our client is seeking to employ a Pharmacist / Pharmacist Intern to join their team at their pharmacy located in Deception Bay, Queensland 4508. This is a full time position and not suitable for a locum pharmacist. As on..."
+  },
+  {
+    "id": "adzuna-6015967266",
+    "title": "HOSPITALITY WORKERS | Bowen Basin Roadshow | Mackay",
+    "company": "Techforce Personnel",
+    "logoInitial": "T",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-22",
+    "slug": "sydney-hospitality-workers-bowen-basin-roadshow-mackay-482-186-sponsorship",
+    "url": "jobs/sydney-hospitality-workers-bowen-basin-roadshow-mackay-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6015967266?utm_medium=api&utm_source=13c876f1",
+    "description": "Techforce Personnel is gearing up for a major Bowen Basin recruitment drive, with 300 casual opportunities across multiple sites. ROLES AVAILABLE Chefs Utility Workers Bus Drivers Site Administrators Storepersons Handype..."
   },
   {
     "id": "jooble--6470056902581792841",
@@ -706,6 +836,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-senior-associate-migration-services-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6009993628?utm_medium=api&utm_source=13c876f1",
     "description": "We’re BDO, a global professional services firm connected to local markets. Our people work together to provide specialist expertise, helping businesses achieve their goals. We inspire others, to go further. We create tog..."
+  },
+  {
+    "id": "adzuna-6009837716",
+    "title": "Consultant Emergency Medicine - Australia (NSW,Vic,Qld & Other)",
+    "company": "Sante Recruitment",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$520,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-19",
+    "slug": "sydney-consultant-emergency-medicine-australia-nswvicqld-other-482-186-sponsorship",
+    "url": "jobs/sydney-consultant-emergency-medicine-australia-nswvicqld-other-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6009837716?utm_medium=api&utm_source=13c876f1",
+    "description": "Consultant Emergency Medicine PhysicianMultiple Opportunities Across NSW, Victoria, Queensland & AustraliaShape the Future of Emergency Care While Enjoying the Australian Lifestyle Are you a skilled Emergency Medicine Sp..."
   },
   {
     "id": "adzuna-6009484916",
@@ -1434,6 +1590,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-mental-health-acute-care-team-clinician-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6003969994?utm_medium=api&utm_source=13c876f1",
     "description": "Mental Health Acute Care Team Clinician Join Murrumbidgee Local Health District's Acute Care Team and play a vital role in supporting people experiencing mental health crises. This is an exciting opportunity to use your ..."
+  },
+  {
+    "id": "adzuna-6003831726",
+    "title": "Registered Nurse (RN) | Wingham & Forster NSW (Casual Role)",
+    "company": "Austcorp Executive",
+    "logoInitial": "A",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$145,600 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-15",
+    "slug": "sydney-registered-nurse-rn-wingham-forster-nsw-casual-role-482-186-sponsorship",
+    "url": "jobs/sydney-registered-nurse-rn-wingham-forster-nsw-casual-role-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6003831726?utm_medium=api&utm_source=13c876f1",
+    "description": "Registered Nurses – Casual Shifts in Wingham & Forster Looking for flexibility without the long-term commitment? AustCorp Healthcare is currently seeking Registered Nurses (RNs) in Wingham & Forster, NSW area to pick up ..."
   },
   {
     "id": "adzuna-6003831357",
@@ -2294,6 +2476,32 @@ const JOBS_DATA = [
     "description": "An excellent opportunity awaits PEP General Practitioners seeking a supportive pathway towards Fellowship in Thirlmere NSW This established practice offers DPA/MM2 eligibility, experienced Level 3 off-site supervision an..."
   },
   {
+    "id": "adzuna-5993384451",
+    "title": "Clinical Nurse Manager - Juninga Aged Care",
+    "company": "Australian Regional and Remote Community Services",
+    "logoInitial": "A",
+    "location": "Darwin, NT",
+    "state": "NT",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-12-08",
+    "slug": "darwin-clinical-nurse-manager-juninga-aged-care-482-494-sponsorship",
+    "url": "jobs/darwin-clinical-nurse-manager-juninga-aged-care-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5993384451?utm_medium=api&utm_source=13c876f1",
+    "description": "Lead with Purpose. Make a Meaningful Difference with ARRCS! Are you an experienced Clinical Nurse Manager or Lead ready to take the next step in your clinical leadership career? Australian Regional and Remote Community S..."
+  },
+  {
     "id": "adzuna-5992552204",
     "title": "Bondi Junction - Retail Flagship Store Manager (Head Coach)",
     "company": "LSKD People Portal",
@@ -2708,6 +2916,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-aged-care-open-day-registered-nurses-nursing-assistants-housekeeping-cleveland-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5988276979?utm_medium=api&utm_source=13c876f1",
     "description": "At Estia Health, we’re more than just a workplace: we’re a community dedicated to enriching lives and making a difference. If you’re passionate about aged care and want to be part of something meaningful, then we want to..."
+  },
+  {
+    "id": "adzuna-5988175836",
+    "title": "Construction Electrical Supervisors",
+    "company": "DRD Group",
+    "logoInitial": "D",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "trades",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "341111",
+    "posted": "2026-12-04",
+    "slug": "perth-construction-electrical-supervisors-482-494-sponsorship",
+    "url": "jobs/perth-construction-electrical-supervisors-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5988175836?utm_medium=api&utm_source=13c876f1",
+    "description": "Electrical Supervisors - now is the time to set yourself up for 2027 Looking for your next Electrical Supervising opportunity? DRD Group have multiple roles for Electricial Supervisors NOW and into the new year! We are p..."
   },
   {
     "id": "adzuna-5988174791",
@@ -3878,6 +4112,58 @@ const JOBS_DATA = [
     "url": "jobs/sydney-general-dentist-northern-beaches-nsw-40-commission-long-term-role-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5980817862?utm_medium=api&utm_source=13c876f1",
     "description": "About the Company Our client is a national group of 16 multidisciplinary medical centres with dental practices on site. About the Position Our client is seeking a General Dentist for a 4-chair practice inside a multidisc..."
+  },
+  {
+    "id": "adzuna-5980612277",
+    "title": "General Practitioner (VR) – Northern Brisbane, QLD (DPA Position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-27",
+    "slug": "brisbane-general-practitioner-vr-northern-brisbane-qld-dpa-position-482-494-sponsorship",
+    "url": "jobs/brisbane-general-practitioner-vr-northern-brisbane-qld-dpa-position-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5980612277?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Join a dynamic and multicultural team in one Queensland's most prestigious boutique clinic groups, offering ultra-modern facilities, flexible schedules and a scenic coastal lifestyle only 40 minutes from cen..."
+  },
+  {
+    "id": "adzuna-5980612275",
+    "title": "General Practitioner (VR GP) – Rockhampton, QLD (DPA position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-27",
+    "slug": "sydney-general-practitioner-vr-gp-rockhampton-qld-dpa-position-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-vr-gp-rockhampton-qld-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5980612275?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Step into a supportive environment equipped with cutting-edge technology and a dedicated team. DPA and visa sponsorship available as well as relocation assistance and excellent earning potential. High patien..."
   },
   {
     "id": "adzuna-5980594432",
@@ -7234,6 +7520,32 @@ const JOBS_DATA = [
     "description": "Senior Corporate Tax Accountant | Tax & CFO Advisory Perth CBD | $120,000–$150,000 Package Including Super | Listed & Corporate Clients Are you an experienced Corporate Tax Accountant who enjoys complex technical work, r..."
   },
   {
+    "id": "adzuna-5977038393",
+    "title": "General Practitioner (VR GP) – Mornington Peninsula, VIC (DPA Position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-24",
+    "slug": "melbourne-general-practitioner-vr-gp-mornington-peninsula-vic-dpa-position-482-186-sponsorship",
+    "url": "jobs/melbourne-general-practitioner-vr-gp-mornington-peninsula-vic-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5977038393?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview DPA position with visa sponsorship and relocation assistance available Established bulk billing practice with immediate patient demand and excellent earning potential Modern facilities with comprehensive nur..."
+  },
+  {
     "id": "adzuna-5976050220",
     "title": "MLHD - Staff Specialist Paediatrician - Griffith (Apply via eCredential)",
     "company": "Murrumbidgee Local Health District",
@@ -7286,6 +7598,32 @@ const JOBS_DATA = [
     "description": "Registered Nurse - Registered Nurse ED / Acute / Aged Care Join our close-knit team in Lockhart, where no two days are the same and your skills make a genuine difference to the lives of rural patients and communities. As..."
   },
   {
+    "id": "adzuna-5974691790",
+    "title": "Desktop Support Analyst",
+    "company": "Stantec TalentHub",
+    "logoInitial": "S",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-22",
+    "slug": "sydney-desktop-support-analyst-482-186-sponsorship",
+    "url": "jobs/sydney-desktop-support-analyst-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5974691790?utm_medium=api&utm_source=13c876f1",
+    "description": "Communities are fundamental. Whether around the corner or across the globe, they provide a foundation, a sense of place and of belonging. That's why at Stantec, we always design with community in mind. We care about the ..."
+  },
+  {
     "id": "adzuna-5973098852",
     "title": "Residential Aged Care - Physiotherapist - Barossa - Yorke - Mid North",
     "company": "Zenitas",
@@ -7336,6 +7674,32 @@ const JOBS_DATA = [
     "url": "jobs/perth-registered-nurse-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5970524310?utm_medium=api&utm_source=13c876f1",
     "description": "REGISTERED NURSE: JOIN A CARING TEAM SUPPORTING AGED CARE RESIDENTS IN SOUTH WEST WA Our client, a well-regarded aged care provider, is seeking a compassionate and dedicated Registered Nurse to join their team in South W..."
+  },
+  {
+    "id": "adzuna-5969683904",
+    "title": "General practitioner - 1.5 hrs to Campbelltown- DPA - take over patients",
+    "company": "HealthcareLink",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-18",
+    "slug": "sydney-general-practitioner-15-hrs-to-campbelltown-dpa-take-over-patients-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-15-hrs-to-campbelltown-dpa-take-over-patients-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5969683904?utm_medium=api&utm_source=13c876f1",
+    "description": "Our client is seeking an experienced General Practitioner to join them on a full-time and part-time basis for their well-established and bulk billing. You will be replacing an outgoing GP who is returning to Sydney. Duti..."
   },
   {
     "id": "adzuna-5968895621",
@@ -7936,6 +8300,32 @@ const JOBS_DATA = [
     "description": "Sales Executive – B2B Events | Progression to Event Director Location: Sydney CBD | Office-Based Hours: Monday – Friday, 8:30am – 5:30pm Salary: $60,000 AUD Basic  Super  Uncapped Commission Realistic Year 1 OTE: $140,00..."
   },
   {
+    "id": "adzuna-5955978979",
+    "title": "Associate Consultant — Workplace Advisory",
+    "company": "Gallup",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-11-07",
+    "slug": "sydney-associate-consultant-workplace-advisory-482-186-sponsorship",
+    "url": "jobs/sydney-associate-consultant-workplace-advisory-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5955978979?utm_medium=api&utm_source=13c876f1",
+    "description": "Be the catalyst for meaningful change. As a client-facing associate consultant at Gallup, you’ll transform organizations’ complicated challenges into positive business outcomes. Collaborating with exceptionally talented ..."
+  },
+  {
     "id": "adzuna-5952678673",
     "title": "Obstetric and Gynecologist",
     "company": "ME Medical Recruitment",
@@ -8014,6 +8404,84 @@ const JOBS_DATA = [
     "description": "Division: Software Solutions Role: Mining Consultant Location: Perth, Western Australia Work Arrangement: Hybrid Visa Sponsorship: Available for exceptional international candidates Job Summary Kick-start or accelerate y..."
   },
   {
+    "id": "adzuna-5946615070",
+    "title": "General Practitioner - Supervision available - DPA - MDRAP - PEP - Rockhampton",
+    "company": "HealthcareLink",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-30",
+    "slug": "sydney-general-practitioner-supervision-available-dpa-mdrap-pep-rockhampton-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-supervision-available-dpa-mdrap-pep-rockhampton-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5946615070?utm_medium=api&utm_source=13c876f1",
+    "description": "Position Summary The medical centre is a mixed billing practice and urgently seeks an additional GP to join the team. Support can be provided for IMG doctors who are already registered with AHPRA Visa sponsorship availab..."
+  },
+  {
+    "id": "adzuna-5944925654",
+    "title": "General Practitioner - DPA location - Coastal location MMM2",
+    "company": "Healthcarelink",
+    "logoInitial": "H",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-29",
+    "slug": "brisbane-general-practitioner-dpa-location-coastal-location-mmm2-482-494-sponsorship",
+    "url": "jobs/brisbane-general-practitioner-dpa-location-coastal-location-mmm2-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5944925654?utm_medium=api&utm_source=13c876f1",
+    "description": "A well-established mixed billing practice in a beautiful coastal location, popular with tourists and locals alike in QLD is seeking an additional VR or Non VR GP to join the practice. Level 3 supervision and above is ava..."
+  },
+  {
+    "id": "adzuna-5943184758",
+    "title": "VR GP - DPA - Melbourne west - 70% of Billings - take over patient base",
+    "company": "HealthcareLink",
+    "logoInitial": "H",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-27",
+    "slug": "melbourne-vr-gp-dpa-melbourne-west-70-of-billings-take-over-patient-base-482-186-sponsorship",
+    "url": "jobs/melbourne-vr-gp-dpa-melbourne-west-70-of-billings-take-over-patient-base-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5943184758?utm_medium=api&utm_source=13c876f1",
+    "description": "VR GP – DPA – Melbourne west - 70% of Billings - flexible hours Location: Melbourne , VIC Position Summary A doctor owned practice west of Melbourne is seeking an additional full time or part time GP as one of the GPs ha..."
+  },
+  {
     "id": "adzuna-5938962530",
     "title": "Registered Nurse/Midwife",
     "company": "Bairnsdale Regional Health Service",
@@ -8038,6 +8506,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-registered-nursemidwife-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5938962530?utm_medium=api&utm_source=13c876f1",
     "description": "Calling Dual Registered Nurse/Midwives - Create Your New Life in Beautiful East Gippsland Exciting Relocation opportunity Choose a contract that fits your lifestyle Generous Relocation Benefits Package Ready for a career..."
+  },
+  {
+    "id": "adzuna-5937521169",
+    "title": "GP Opportunity – Coastal WA (MM5) | Level 3 Supervision",
+    "company": "Ozhealth Australasia",
+    "logoInitial": "O",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-22",
+    "slug": "sydney-gp-opportunity-coastal-wa-mm5-level-3-supervision-482-186-sponsorship",
+    "url": "jobs/sydney-gp-opportunity-coastal-wa-mm5-level-3-supervision-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5937521169?utm_medium=api&utm_source=13c876f1",
+    "description": "⭐ The Opportunity: We're working with a well-established medical group seeking a GP requiring Level 3 supervision to join a busy coastal practice in Western Australia. This is an excellent opportunity to step into an est..."
   },
   {
     "id": "adzuna-5925747708",
@@ -8298,6 +8792,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-forensic-psychiatrist-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5873713160?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Forensic Psychiatrist Staff Specialist / Senior Staff Specialist Regional Tertiary Public Health Service | North Queensland Total remuneration up to AUD $534,040 p.a. FTE (inclusive of incentives) We are hirin..."
+  },
+  {
+    "id": "adzuna-5812610513",
+    "title": "GP role - Bathurst - FSP - DPA- MMM3- high visibility practice",
+    "company": "HealthcareLink Support",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-07-24",
+    "slug": "sydney-gp-role-bathurst-fsp-dpa-mmm3-high-visibility-practice-482-186-sponsorship",
+    "url": "jobs/sydney-gp-role-bathurst-fsp-dpa-mmm3-high-visibility-practice-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5812610513?utm_medium=api&utm_source=13c876f1",
+    "description": "Job title : GP role - Bathurst - PEP - DPA- MMM3- high visibility practice Salary: Rates Negotiable Hours: Full time and part time roles available. Location: Bathurst, NSW Practice Bathurst is the oldest inland settlemen..."
   }
 ];
 
