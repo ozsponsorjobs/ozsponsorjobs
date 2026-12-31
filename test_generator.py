@@ -318,4 +318,5 @@ if __name__ == "__main__":
     test_calculator_page()
     test_sponsor_profiles()
     test_sitemap_xml()
+    test_detect_location_no_capital_default()
     print("\nALL VERIFICATION TESTS PASSED SUCCESSFULLY!")
