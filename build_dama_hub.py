@@ -164,7 +164,7 @@ html_content = f"""<!DOCTYPE html>
             "name": "Which regions in Australia have active DAMA agreements?",
             "acceptedAnswer": {{
               "@type": "Answer",
-              "text": "There are 13 Active DAMA regions across Australia: 1. South Australia (Adelaide City & Regional SA). 2. Northern Territory (entire territory). 3. Western Australia (Pilbara, Goldfields, Kimberley, South West). 4. New South Wales (Orana Region). 5. Victoria (Great South Coast / Warrnambool). 6. Queensland (Far North Queensland / Cairns, Townsville). 7. Tasmania (statewide)."
+              "text": "There are 13 active DAMA agreements across Australia (verified 21 December 2026 on Home Affairs): 1. Adelaide City Technology and Innovation Advancement, SA; 2. East Kimberley, WA; 3. Far North Queensland, QLD; 4. Goulburn Valley, VIC; 5. Great South Coast, VIC; 6. Northern Territory, NT; 7. Orana, NSW; 8. Pilbara, WA; 9. South Australia Regional, SA; 10. South West, WA; 11. The Goldfields, WA; 12. Townsville, QLD; 13. Western Australia (statewide)."
             }}
           }},
           {{
@@ -365,55 +365,7 @@ html_content = f"""<!DOCTYPE html>
         3. The 13 Active DAMA Regional Agreements in Australia
       </h2>
 
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem;">
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">🍷 South Australia (SA DAMA)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Covers Greater Adelaide and Regional South Australia. Over 200 eligible occupations in advanced manufacturing, aged care, healthcare, agriculture, and hospitality.
-          </p>
-          <a href="/locations/adelaide-sa-visa-sponsorship-jobs.html" style="font-size:0.85rem; font-weight:700; color:#004575;">View Adelaide &amp; SA Roles &rarr;</a>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">🐊 Northern Territory (NT DAMA)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Covers Darwin, Alice Springs, and regional NT. Huge concessions for healthcare workers, mechanical fitters, early childhood educators, and tourism operators.
-          </p>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">⛏️ Western Australia (Pilbara &amp; Goldfields)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Covers Karratha, Port Hedland, Kalgoorlie, and South West WA. Massive demand for diesel mechanics, boilermakers, mining technicians, and crane operators.
-          </p>
-          <a href="/locations/perth-wa-visa-sponsorship-jobs.html" style="font-size:0.85rem; font-weight:700; color:#004575;">View WA &amp; Perth Roles &rarr;</a>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">🌾 New South Wales (Orana DAMA)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Covers Dubbo, Cobar, Mudgee, and central-west NSW. Extensive shortages in civil engineering, trades, automotive repair, and healthcare.
-          </p>
-          <a href="/locations/sydney-nsw-visa-sponsorship-jobs.html" style="font-size:0.85rem; font-weight:700; color:#004575;">View NSW Jobs &rarr;</a>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">🐠 Queensland (Far North QLD / Cairns)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Encompasses Cairns, Port Douglas, and the Cassowary Coast. Strong focus on marine engineering, hospitality management, commercial cookery, and health.
-          </p>
-          <a href="/locations/brisbane-qld-visa-sponsorship-jobs.html" style="font-size:0.85rem; font-weight:700; color:#004575;">View QLD Vacancies &rarr;</a>
-        </div>
-
-        <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;">
-          <h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">🌊 Victoria (Great South Coast)</h3>
-          <p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">
-            Centering on Warrnambool and the Great Ocean Road corridor. High demand across agriculture, dairy processing, trades, and nursing.
-          </p>
-          <a href="/locations/melbourne-vic-visa-sponsorship-jobs.html" style="font-size:0.85rem; font-weight:700; color:#004575;">View Victoria Jobs &rarr;</a>
-        </div>
-      </div>
-    </section>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem;"> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">1. Adelaide City Technology and Innovation Advancement, SA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">2. East Kimberley, WA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">3. Far North Queensland, QLD</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">4. Goulburn Valley, VIC</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">5. Great South Coast, VIC</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">6. Northern Territory, NT</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">7. Orana, NSW</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">8. Pilbara, WA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">9. South Australia Regional, SA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">10. South West, WA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">11. The Goldfields, WA</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">12. Townsville, QLD</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:1.25rem;"><h3 style="font-size:1.15rem; font-weight:800; color:#002b49; margin-bottom:0.4rem;">13. Western Australia (statewide)</h3><p style="font-size:0.88rem; color:#475569; line-height:1.6; margin-bottom:0.5rem;">DAMA agreement verified 21 December 2026 on Home Affairs. Concession varies by agreement.</p></div> </div> </section>
 
     <!-- SECTION 4: Live Regional Jobs Injection -->
     <section class="pagerank-injection-box" style="margin-bottom: 3.5rem;">
