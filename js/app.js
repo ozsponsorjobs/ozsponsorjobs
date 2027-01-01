@@ -12,7 +12,7 @@ const JOBS_DATA = [
     "logoInitial": "E",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -24,7 +24,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2027-01-01",
     "slug": "sydney-mechanical-engineer-482-186-sponsorship",
     "url": "jobs/sydney-mechanical-engineer-482-186-sponsorship.html",
@@ -142,7 +142,7 @@ const JOBS_DATA = [
     "logoInitial": "A",
     "location": "Brisbane, QLD",
     "state": "QLD",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "494"
@@ -154,7 +154,7 @@ const JOBS_DATA = [
     "salary": "$80,000 - $85,000 AUD",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "225113",
     "posted": "2026-12-29",
     "slug": "brisbane-marketing-specialist-482-494-sponsorship",
     "url": "jobs/brisbane-marketing-specialist-482-494-sponsorship.html",
@@ -240,32 +240,6 @@ const JOBS_DATA = [
     "description": "Job Overview Join a thriving mixed billing practice on the beautiful Central Coast, offering strong earning potential, visa sponsorship, relocation support and a smooth pathway into Australian general practice. With an e..."
   },
   {
-    "id": "adzuna-6022980569",
-    "title": "Chef | Applecross | WA| Sponsorship Available",
-    "company": "Roshana Care Group",
-    "logoInitial": "R",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $85,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351311",
-    "posted": "2026-12-28",
-    "slug": "sydney-chef-applecross-wa-sponsorship-available-482-186-sponsorship",
-    "url": "jobs/sydney-chef-applecross-wa-sponsorship-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6022980569?utm_medium=api&utm_source=13c876f1",
-    "description": "Join Roshana Care Group – Turn Your Passion into a Career Are you ready for a role where you can walk out the door knowing you have changed someone’s day for the better? At Roshana Care Group, we have been proudly caring..."
-  },
-  {
     "id": "adzuna-6020963133",
     "title": "General Practitioner (Non-VR Welcome) | MMM3 DPA",
     "company": "Mediix",
@@ -310,7 +284,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "253111",
     "posted": "2026-12-25",
     "slug": "adelaide-vr-general-practitioner-pep-specialist-pathway-mmm1-dpa-482-494-sponsorship",
     "url": "jobs/adelaide-vr-general-practitioner-pep-specialist-pathway-mmm1-dpa-482-494-sponsorship.html",
@@ -370,6 +344,32 @@ const JOBS_DATA = [
     "description": "An immediate vacancy in youth mental health with the state's largest mental health service — sponsorship support available. The opportunity The state's largest mental health service is seeking a consultant psychiatrist f..."
   },
   {
+    "id": "adzuna-6019978541",
+    "title": "Agricultural Diesel Fitter/Mechanic - Regional NSW (Multiple locations)",
+    "company": "konnecting",
+    "logoInitial": "K",
+    "location": "Tamworth Region, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$80,000 - $95,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "323212",
+    "posted": "2026-12-25",
+    "slug": "tamworth-region-agricultural-diesel-fittermechanic-regional-nsw-multiple-locations-482-186-sponsorship",
+    "url": "jobs/tamworth-region-agricultural-diesel-fittermechanic-regional-nsw-multiple-locations-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6019978541?utm_medium=api&utm_source=13c876f1",
+    "description": "Heavy Diesel Mechanic / Ag Equipment Technician | Regional NSW Are you an experienced Agricultural, Plant, or Heavy Diesel Mechanic located in Australia and looking for a rewarding career move? A progressive Ag Equipment..."
+  },
+  {
     "id": "adzuna-6018631722",
     "title": "QC Technician II, Australia",
     "company": "Sensient",
@@ -402,7 +402,7 @@ const JOBS_DATA = [
     "logoInitial": "P",
     "location": "Melbourne, VIC",
     "state": "VIC",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -414,7 +414,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-24",
     "slug": "melbourne-indonesian-medical-information-specialist-482-186-sponsorship",
     "url": "jobs/melbourne-indonesian-medical-information-specialist-482-186-sponsorship.html",
@@ -558,7 +558,7 @@ const JOBS_DATA = [
     "logoInitial": "D",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "engineering",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -570,7 +570,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "233211",
+    "anzsco": "",
     "posted": "2026-12-23",
     "slug": "sydney-civil-engineering-technician-482-186-sponsorship",
     "url": "jobs/sydney-civil-engineering-technician-482-186-sponsorship.html",
@@ -584,7 +584,7 @@ const JOBS_DATA = [
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -596,38 +596,12 @@ const JOBS_DATA = [
     "salary": "$197,600 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2026-12-22",
     "slug": "sydney-senior-mechanical-design-engineer-automotive-machined-parts-and-gdt-482-186-sponsorship",
     "url": "jobs/sydney-senior-mechanical-design-engineer-automotive-machined-parts-and-gdt-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-542720976015698562",
     "description": " Automotive design leads with 8+ years at OEMs or Tier 1 suppliers create original CNC part packages for a client project, and no AI experience is required. What makes this version automotive is the background it asks fo..."
-  },
-  {
-    "id": "adzuna-6015970615",
-    "title": "Retail Pharmacist / Pharmacist (Intern)",
-    "company": "Workforce Partners",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "251513",
-    "posted": "2026-12-22",
-    "slug": "sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship",
-    "url": "jobs/sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6015970615?utm_medium=api&utm_source=13c876f1",
-    "description": "Our client is seeking to employ a Pharmacist / Pharmacist Intern to join their team at their pharmacy located in Deception Bay, Queensland 4508. This is a full time position and not suitable for a locum pharmacist. As on..."
   },
   {
     "id": "adzuna-6015968013",
@@ -766,7 +740,7 @@ const JOBS_DATA = [
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -778,7 +752,7 @@ const JOBS_DATA = [
     "salary": "$197,600 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2026-12-20",
     "slug": "sydney-senior-mechanical-design-engineer-consumer-electronics-482-186-sponsorship",
     "url": "jobs/sydney-senior-mechanical-design-engineer-consumer-electronics-482-186-sponsorship.html",
@@ -792,7 +766,7 @@ const JOBS_DATA = [
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -804,7 +778,7 @@ const JOBS_DATA = [
     "salary": "$197,600 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2026-12-20",
     "slug": "sydney-senior-mechanical-design-engineer-robotics-machined-components-482-186-sponsorship",
     "url": "jobs/sydney-senior-mechanical-design-engineer-robotics-machined-components-482-186-sponsorship.html",
@@ -940,32 +914,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-consultant-emergency-medicine-australia-nswvicqld-other-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6009837716?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Emergency Medicine PhysicianMultiple Opportunities Across NSW, Victoria, Queensland & AustraliaShape the Future of Emergency Care While Enjoying the Australian Lifestyle Are you a skilled Emergency Medicine Sp..."
-  },
-  {
-    "id": "adzuna-6009484916",
-    "title": "Urgent Care Registrar - New Zealand North Island",
-    "company": "Skilled Medical",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-18",
-    "slug": "sydney-urgent-care-registrar-new-zealand-north-island-482-186-sponsorship",
-    "url": "jobs/sydney-urgent-care-registrar-new-zealand-north-island-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/land/ad/6009484916?se=qvKLnlL88RGfLuwQO5t2CQ&utm_medium=api&utm_source=13c876f1&v=3F3F0050F210691A2F49FA8AF73A53B58ECAE2F4",
-    "description": "The Position We are looking for doctors at PGY3 level on commencement to work in an Urgent Care Clinic on the north island of New Zealand. This exciting role in based in a UCC that operates 24/7 in the Greater Wellington..."
   },
   {
     "id": "adzuna-6009085099",
@@ -1332,32 +1280,6 @@ const JOBS_DATA = [
     "description": "Senior CT Radiographer – Cardiac CT / CTCA | Brisbane $98,800–$128,440 per annum  superannuation| Permanent Full-Time or Part-Time | Visa Sponsorship Available Specialise in advanced cardiac imaging and CT coronary angio..."
   },
   {
-    "id": "adzuna-6006591994",
-    "title": "Project Manager - Electrical Contractor",
-    "company": "Powerstaff",
-    "logoInitial": "P",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "trades",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $160,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "341111",
-    "posted": "2026-12-17",
-    "slug": "sydney-project-manager-electrical-contractor-482-186-sponsorship",
-    "url": "jobs/sydney-project-manager-electrical-contractor-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6006591994?utm_medium=api&utm_source=13c876f1",
-    "description": "Role is office based in Brentwood, CA ABOUT THE COMPANY Powerstaff is partnering with an established commercial electrical contractor that is adding a Project Manager to its Brentwood office. They deliver high-quality el..."
-  },
-  {
     "id": "adzuna-6006591081",
     "title": "Junior Technical Engineer",
     "company": "Allan Hall HR",
@@ -1722,32 +1644,6 @@ const JOBS_DATA = [
     "description": "About the Company Bringing a family to a new city takes planning, and real help with the move counts. Our client is a modern five-chair private practice in Hobart with a reputation for being well run, progressive and gen..."
   },
   {
-    "id": "adzuna-6003369562",
-    "title": "Estate Wine Director | Build English Sparkling Excellence",
-    "company": "Wine Network Consulting",
-    "logoInitial": "W",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-12-14",
-    "slug": "sydney-estate-wine-director-build-english-sparkling-excellence-482-186-sponsorship",
-    "url": "jobs/sydney-estate-wine-director-build-english-sparkling-excellence-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6003369562?utm_medium=api&utm_source=13c876f1",
-    "description": "Hambledon Estate is seeking an Estate Wine Director to lead its viticulture, winemaking and production operations in Hampshire. Reporting to the CEO, the role joins the senior leadership team and shapes the wine portfoli..."
-  },
-  {
     "id": "adzuna-6002245997",
     "title": "Townsville GP | 70% Billings Relocation & Visa Sponsorship",
     "company": "Alecto Australia",
@@ -1844,7 +1740,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "252312",
     "posted": "2026-12-12",
     "slug": "hobart-dentist-mentorship-visiting-specialists-room-to-grow-hobart-482-494-sponsorship",
     "url": "jobs/hobart-dentist-mentorship-visiting-specialists-room-to-grow-hobart-482-494-sponsorship.html",
@@ -2092,7 +1988,7 @@ const JOBS_DATA = [
     "logoInitial": "V",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -2104,7 +2000,7 @@ const JOBS_DATA = [
     "salary": "$200,000 - $350,000 AUD",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-10",
     "slug": "sydney-ecc-specialist-emergency-critical-care-482-186-sponsorship",
     "url": "jobs/sydney-ecc-specialist-emergency-critical-care-482-186-sponsorship.html",
@@ -2136,32 +2032,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-emergency-veterinarian-er-vet-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5996259772?utm_medium=api&utm_source=13c876f1",
     "description": "EMERGENCY & CRITICAL CARE VETERINARIAN Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across New..."
-  },
-  {
-    "id": "adzuna-5996253827",
-    "title": "Chefs",
-    "company": "Compass Group",
-    "logoInitial": "C",
-    "location": "Gold Coast, QLD",
-    "state": "QLD",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$62,400 - $70,720 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351311",
-    "posted": "2026-12-10",
-    "slug": "gold-coast-chefs-482-494-sponsorship",
-    "url": "jobs/gold-coast-chefs-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5996253827?utm_medium=api&utm_source=13c876f1",
-    "description": "Full-time Chef Runaway Bay Gold Coast, QLD $30-34 p/h depending on experience 12% of superannuation The Benefits 7-day roster, 38 hour working week with a rotation of day and evening shifts Free carparking Uniform provid..."
   },
   {
     "id": "adzuna-5996249343",
@@ -2268,6 +2138,32 @@ const JOBS_DATA = [
     "description": "Private Dentist Jobs in Perth, Western Australia. Independent private practice offering excellent earning potential, advanced technology and the opportunity to provide comprehensive dentistry with a focus on periodontics..."
   },
   {
+    "id": "adzuna-5995405122",
+    "title": "Private Dentist",
+    "company": "Zest Business Group",
+    "logoInitial": "Z",
+    "location": "Coffs Harbour Region, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$100,000 - $140,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-09",
+    "slug": "coffs-harbour-region-private-dentist-482-186-sponsorship",
+    "url": "jobs/coffs-harbour-region-private-dentist-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5995405122?utm_medium=api&utm_source=13c876f1",
+    "description": "Private Dentist Jobs in Coffs Harbour, NSW, Australia. Ocean view surgery, earnings from $200k, high-specification practice, visa sponsorship, a beautiful coastal town on the Pacific Highway between Sydney and Brisbane /..."
+  },
+  {
     "id": "adzuna-5995336462",
     "title": "General Practitioner | Gympie QLD (10004358)",
     "company": "HEALTH WORKFORCE QUEENSLAND",
@@ -2344,6 +2240,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-anaesthetic-registered-nurse-anaesthetic-technician-main-theatre-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5994789356?utm_medium=api&utm_source=13c876f1",
     "description": "St John of God Murdoch Hospital St John of God Murdoch Hospital is one of the leading private health campuses in Western Australia, and major health care hub in the southern region. Offering 507-beds, services include an..."
+  },
+  {
+    "id": "adzuna-5994673469",
+    "title": "VR General Practitioner",
+    "company": "MediRecruit",
+    "logoInitial": "M",
+    "location": "Wagga Wagga Region, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-09",
+    "slug": "wagga-wagga-region-vr-general-practitioner-482-186-sponsorship",
+    "url": "jobs/wagga-wagga-region-vr-general-practitioner-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5994673469?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Role: We are seeking a VR or non-VR General Practitioner for a permanent role in Wagga Wagga, NSW a DPA/MMM3 location eligible for the More Doctors for Rural Australia Program (PFP) and RACGP's Fellowship Suppo..."
   },
   {
     "id": "adzuna-5994673066",
@@ -2560,7 +2482,7 @@ const JOBS_DATA = [
     "logoInitial": "T",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -2572,7 +2494,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-08",
     "slug": "sydney-sr-ehs-specialist-commercial-energy-aunz-482-186-sponsorship",
     "url": "jobs/sydney-sr-ehs-specialist-commercial-energy-aunz-482-186-sponsorship.html",
@@ -2710,39 +2632,13 @@ const JOBS_DATA = [
     "description": "Introduction WHAT’S ON OFFER \"1% Better Everyday\" isn't just a slogan; it's how we invest in our people. Premium Reward: A competitive base salary above the standard retail gig, plus a generous bonus program. Unrivalled ..."
   },
   {
-    "id": "adzuna-5992473937",
-    "title": "Pharmacy Intern",
-    "company": "Direct Chemist Outlet",
-    "logoInitial": "D",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "251513",
-    "posted": "2026-12-07",
-    "slug": "brisbane-pharmacy-intern-482-494-sponsorship",
-    "url": "jobs/brisbane-pharmacy-intern-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5992473937?utm_medium=api&utm_source=13c876f1",
-    "description": "2027 Intern Pharmacist – Emerald | 12 Months Accommodation  Scholarship Emerald Pharmacy Services | Emerald, QLD Graduating pharmacy in 2026? We’re looking for an Intern Pharmacist to join our Emerald team in 2027. You’l..."
-  },
-  {
     "id": "adzuna-5992173772",
     "title": "Senior Specialist Mine Engineering",
     "company": "AngloGold Ashanti Australia Limited",
     "logoInitial": "A",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -2754,7 +2650,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-06",
     "slug": "sydney-senior-specialist-mine-engineering-482-186-sponsorship",
     "url": "jobs/sydney-senior-specialist-mine-engineering-482-186-sponsorship.html",
@@ -2820,7 +2716,7 @@ const JOBS_DATA = [
     "logoInitial": "A",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -2832,7 +2728,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-05",
     "slug": "sydney-senior-specialist-mine-engineering-full-time-482-186-sponsorship",
     "url": "jobs/sydney-senior-specialist-mine-engineering-full-time-482-186-sponsorship.html",
@@ -2890,32 +2786,6 @@ const JOBS_DATA = [
     "url": "jobs/gold-coast-orthodontist-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5990452282?utm_medium=api&utm_source=13c876f1",
     "description": "Specialist Orthodontist Jobs in Gold Coast, Queensland, Australia. Established patient base, excellent earning potential, clinical autonomy and future equity opportunity. Visa sponsorship and relocation support available..."
-  },
-  {
-    "id": "adzuna-5989689578",
-    "title": "Speech Pathologist | Relocation & VISA Support Available",
-    "company": "National 360",
-    "logoInitial": "N",
-    "location": "Cairns, QLD",
-    "state": "QLD",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$83,200 - $103,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-12-05",
-    "slug": "cairns-speech-pathologist-relocation-visa-support-available-482-494-sponsorship",
-    "url": "jobs/cairns-speech-pathologist-relocation-visa-support-available-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5989689578?utm_medium=api&utm_source=13c876f1",
-    "description": "Looking for a fresh start in 2027? National 360 welcomes Speech Pathologist to join our Cairns team, with relocation support available! Whether you're an Australian / New Zealander Speech Pathologist looking for a change..."
   },
   {
     "id": "adzuna-5989688802",
@@ -3236,7 +3106,7 @@ const JOBS_DATA = [
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -3248,7 +3118,7 @@ const JOBS_DATA = [
     "salary": "$118,560 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-12-03",
     "slug": "sydney-industrial-parts-and-quoting-specialist-482-186-sponsorship",
     "url": "jobs/sydney-industrial-parts-and-quoting-specialist-482-186-sponsorship.html",
@@ -3514,32 +3384,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-registered-migration-agent-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5984813983?utm_medium=api&utm_source=13c876f1",
     "description": "SAMFORD INTERNATIONAL PTY LTD - Sydney CBD NSW We are seeking a qualified Registered Migration Agent to join our team in Sydney NSW 2000. This role offers a unique opportunity to provide specialist migration law services..."
-  },
-  {
-    "id": "adzuna-5984800932",
-    "title": "Electrical Estimator x 2 Positions",
-    "company": "Powerstaff",
-    "logoInitial": "P",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "trades",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$120,000 - $160,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "341111",
-    "posted": "2026-12-02",
-    "slug": "sydney-electrical-estimator-x-2-positions-482-186-sponsorship",
-    "url": "jobs/sydney-electrical-estimator-x-2-positions-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5984800932?utm_medium=api&utm_source=13c876f1",
-    "description": "Sacramento, CA & Brentwood, CA Powerstaff is recruiting for experienced Electrical Estimators on behalf of two well-established electrical contractors located in Northern California - Sacramento and Brentwood. These role..."
   },
   {
     "id": "adzuna-5984800332",
@@ -3880,117 +3724,13 @@ const JOBS_DATA = [
     "description": "Up to $60.30/hr  penalty rates  super  up to $18,550 in tax-free salary packaging Permanent full time, Jemalong Residential Village, Forbes NSW Employer visa sponsorship for experienced RNs already living in Australia Ar..."
   },
   {
-    "id": "jooble-3362760908874373276",
-    "title": "Front Desk Agent",
-    "company": "Anchor Hotel",
-    "logoInitial": "A",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$55,328 - $59,280 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-29",
-    "slug": "adelaide-front-desk-agent-482-494-sponsorship",
-    "url": "jobs/adelaide-front-desk-agent-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3362760908874373276",
-    "description": "Anchor Hotel, a city hotel in Adelaide, Australia, is hiring a Front Desk Agent (2 openings). You will be the first face our guests see and the person they come to with questions.\n\nWhat you will do:\n- Check guests in and..."
-  },
-  {
-    "id": "jooble-5443890728783683027",
-    "title": "Medical Assistant",
-    "company": "Clover Medical Center",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $66,196 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-29",
-    "slug": "sydney-medical-assistant-482-186-sponsorship",
-    "url": "jobs/sydney-medical-assistant-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5443890728783683027",
-    "description": "Clover Medical Center, a family medical clinic in Sydney, Australia, is hiring a Medical Assistant (2 openings). You will help our doctors give great care and keep the clinic running smoothly.\n\nWhat you will do:\n- Prepar..."
-  },
-  {
-    "id": "jooble--521136828627386888",
-    "title": "Waiter",
-    "company": "Aspen Kitchen & Grill",
-    "logoInitial": "A",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$58,292 - $61,256 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-29",
-    "slug": "perth-waiter-482-494-sponsorship",
-    "url": "jobs/perth-waiter-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-521136828627386888",
-    "description": "Aspen Kitchen & Grill, a casual dining restaurant in Perth, Australia, is hiring a Waiter. You will look after our guests from the first hello to the last coffee.\n\nWhat you will do:\n- Greet guests, explain the menu and t..."
-  },
-  {
-    "id": "jooble--6507377884823238225",
-    "title": "Receptionist",
-    "company": "Copper Contact Center",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$56,316 - $62,244 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "542111",
-    "posted": "2026-11-29",
-    "slug": "sydney-receptionist-482-186-sponsorship",
-    "url": "jobs/sydney-receptionist-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-6507377884823238225",
-    "description": "Copper Contact Center, a customer contact center in Sydney, Australia, is hiring a Receptionist (3 openings). You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and a..."
-  },
-  {
     "id": "jooble-3506629167056569095",
     "title": "Mechanical Design Engineer - Semiconductor & Vacuum Hardware",
     "company": "micro1",
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -4002,7 +3742,7 @@ const JOBS_DATA = [
     "salary": "$177,840 - $306,280 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2026-11-29",
     "slug": "sydney-mechanical-design-engineer-semiconductor-vacuum-hardware-482-186-sponsorship",
     "url": "jobs/sydney-mechanical-design-engineer-semiconductor-vacuum-hardware-482-186-sponsorship.html",
@@ -4088,84 +3828,6 @@ const JOBS_DATA = [
     "description": " Senior mechanical engineers from the robotics industry design original CNC parts for a client project in robotics, with no AI experience needed. Each package is a new, difficult machined robotics part with a GD&T drawin..."
   },
   {
-    "id": "jooble-5825397267933586050",
-    "title": "Store Manager",
-    "company": "Bramble Market",
-    "logoInitial": "B",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$61,256 - $75,088 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-29",
-    "slug": "adelaide-store-manager-482-494-sponsorship",
-    "url": "jobs/adelaide-store-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5825397267933586050",
-    "description": "Bramble Market, a neighborhood supermarket in Adelaide, Australia, is hiring a Store Manager. You will lead the store team, keep shelves full and make every visit a good one.\n\nWhat you will do:\n- Open and close the store..."
-  },
-  {
-    "id": "jooble-5352472856448935443",
-    "title": "Assistant Restaurant Manager",
-    "company": "Delta Restaurant Group",
-    "logoInitial": "D",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$65,208 - $78,052 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "141111",
-    "posted": "2026-11-29",
-    "slug": "hobart-assistant-restaurant-manager-482-494-sponsorship",
-    "url": "jobs/hobart-assistant-restaurant-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5352472856448935443",
-    "description": "Delta Restaurant Group, a restaurant group in Hobart, Australia, is hiring an Assistant Restaurant Manager (3 openings). You will lead the front-of-house team and make sure every guest leaves happy.\n\nWhat you will do:\n- ..."
-  },
-  {
-    "id": "jooble--3086171165989535424",
-    "title": "Customer Service Advisor",
-    "company": "Arbor Motors",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $64,220 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-29",
-    "slug": "sydney-customer-service-advisor-482-186-sponsorship",
-    "url": "jobs/sydney-customer-service-advisor-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-3086171165989535424",
-    "description": "Arbor Motors, a car repair workshop in Sydney, Australia, is hiring a Customer Service Advisor (2 openings). You will help customers by phone, chat and email in a friendly, supportive team.\n\nWhat you will do:\n- Answer ca..."
-  },
-  {
     "id": "adzuna-5981276040",
     "title": "Visas and Compliance Team Leader",
     "company": "Australian Sponsor",
@@ -4216,32 +3878,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-assistant-general-manager-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5980898711?utm_medium=api&utm_source=13c876f1",
     "description": "About the Venue: The Camelia Grove Hotel at 146 Henderson Rd, Alexandria is a much-loved local that is transitioning to more elevated services and offerings — a buzzing public bar, a full-service restaurant, a gaming roo..."
-  },
-  {
-    "id": "jooble--2597799604064261301",
-    "title": "Administrative Assistant",
-    "company": "Bramble Tutors",
-    "logoInitial": "B",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$58,292 - $64,220 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-28",
-    "slug": "brisbane-administrative-assistant-482-494-sponsorship",
-    "url": "jobs/brisbane-administrative-assistant-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-2597799604064261301",
-    "description": "Bramble Tutors, a tutoring center in Brisbane, Australia, is hiring an Administrative Assistant. You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and answer calls\n-..."
   },
   {
     "id": "adzuna-5980819636",
@@ -4398,110 +4034,6 @@ const JOBS_DATA = [
     "url": "jobs/darwin-secondary-mathssciencehpe-teacher-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5980594432?utm_medium=api&utm_source=13c876f1",
     "description": "Maths, Science and Health & Physical Education Teacher - Years 9-12 | NT Full-Time | 12-Month Contract | January 2027 Salary increasing to $100,000–$142,000  super from March 2027 $3,000 relocation assistance plus three ..."
-  },
-  {
-    "id": "jooble-3182709845410820494",
-    "title": "Waiter",
-    "company": "Bluebell Café & Bakery",
-    "logoInitial": "B",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$56,316 - $59,280 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-waiter-482-186-sponsorship",
-    "url": "jobs/canberra-waiter-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3182709845410820494",
-    "description": "Bluebell Café & Bakery, a café and bakery in Canberra, Australia, is hiring a Waiter. You will look after our guests from the first hello to the last coffee.\n\nWhat you will do:\n- Greet guests, explain the menu and take o..."
-  },
-  {
-    "id": "jooble-4516853103089370139",
-    "title": "Home Care Worker",
-    "company": "Saltire Home Care",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$57,304 - $63,232 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "423111",
-    "posted": "2026-11-27",
-    "slug": "canberra-home-care-worker-482-186-sponsorship",
-    "url": "jobs/canberra-home-care-worker-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/4516853103089370139",
-    "description": "Saltire Home Care, a home care agency in Canberra, Australia, is hiring a Home Care Worker (3 openings). You will give hands-on personal care to clients at home and work closely with our nurses.\n\nWhat you will do:\n- Help..."
-  },
-  {
-    "id": "jooble-3154425264040626171",
-    "title": "Assistant Restaurant Manager",
-    "company": "Copper Restaurant Group",
-    "logoInitial": "C",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$63,232 - $75,088 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "141111",
-    "posted": "2026-11-27",
-    "slug": "perth-assistant-restaurant-manager-482-494-sponsorship",
-    "url": "jobs/perth-assistant-restaurant-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3154425264040626171",
-    "description": "Copper Restaurant Group, a restaurant group in Perth, Australia, is hiring an Assistant Restaurant Manager (2 openings). You will lead the front-of-house team and make sure every guest leaves happy.\n\nWhat you will do:\n- ..."
-  },
-  {
-    "id": "jooble-8983529371368426474",
-    "title": "Waiter",
-    "company": "Kingsmere Café & Bakery",
-    "logoInitial": "K",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$53,352 - $56,316 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "brisbane-waiter-482-494-sponsorship",
-    "url": "jobs/brisbane-waiter-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/8983529371368426474",
-    "description": "Kingsmere Café & Bakery, a café and bakery in Brisbane, Australia, is hiring a Waiter (2 openings). You will look after our guests from the first hello to the last coffee.\n\nWhat you will do:\n- Greet guests, explain the m..."
   },
   {
     "id": "adzuna-5705560286",
@@ -5154,58 +4686,6 @@ const JOBS_DATA = [
     "description": "Looking for a fresh start in 2027? National 360 welcomes Speech Pathologists to join our Perth team, with relocation support available! Whether you're an Australian Speech Pathologist looking for a change of scenery or a..."
   },
   {
-    "id": "adzuna-5956234690",
-    "title": "Sales Development Representative – B2B Events | Sponsorship Opportunities Available",
-    "company": "Business Show Media Ltd",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-11-27",
-    "slug": "sydney-sales-development-representative-b2b-events-sponsorship-opportunities-available-482-186-sponsorship",
-    "url": "jobs/sydney-sales-development-representative-b2b-events-sponsorship-opportunities-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5956234690?utm_medium=api&utm_source=13c876f1",
-    "description": "Sales Development Representative – B2B Events | Sponsorship Opportunities Available Location: Sydney | Office-Based Hours: Monday – Friday, 8:30am – 5:30pm Salary: $60,000 AUD Basic  Super  Uncapped Commission Realistic ..."
-  },
-  {
-    "id": "adzuna-5956234691",
-    "title": "Business Development Executive – B2B Events | Sponsorship Opportunities Available",
-    "company": "Business Show Media Ltd",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-11-27",
-    "slug": "sydney-business-development-executive-b2b-events-sponsorship-opportunities-available-482-186-sponsorship",
-    "url": "jobs/sydney-business-development-executive-b2b-events-sponsorship-opportunities-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5956234691?utm_medium=api&utm_source=13c876f1",
-    "description": "Business Development Executive – B2B Events | Sponsorship Opportunities Available Location: Sydney CBD | Office-Based Hours: Monday – Friday, 8:30am – 5:30pm Salary: $60,000 AUD Basic  Super  Uncapped Commission Realisti..."
-  },
-  {
     "id": "adzuna-5956300368",
     "title": "MR / HR Truck Drivers",
     "company": "Express Employment Professionals Canberra ACT North",
@@ -5492,32 +4972,6 @@ const JOBS_DATA = [
     "description": "Registered Nurse – Aged Care | South Australia & Northern Territory – Expressions of Interest Location: Adelaide, regional South Australia (e.g. Riverland, Limestone Coast, Eyre Peninsula, Spencer Gulf), Darwin, Alice Sp..."
   },
   {
-    "id": "adzuna-5962568559",
-    "title": "Registered Nurse – Hospital | Regional & Remote NSW",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-27",
-    "slug": "sydney-registered-nurse-hospital-regional-remote-nsw-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-hospital-regional-remote-nsw-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5962568559?utm_medium=api&utm_source=13c876f1",
-    "description": "Registered Nurse – Hospital | Regional & Remote NSW – Expressions of Interest Location: Regional, rural and remote New South Wales (e.g. Hunter, Northern Rivers, Mid North Coast, New England, Central West, Riverina, Far ..."
-  },
-  {
     "id": "adzuna-5962568743",
     "title": "Registered Nurse – Aged Care | Regional Victoria & Tasmania",
     "company": "SOLVi Recruitment",
@@ -5672,32 +5126,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-registered-nurse-hospital-metro-victoria-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5964154094?utm_medium=api&utm_source=13c876f1",
     "description": "Registered Nurse – Hospital | Metro Victoria – Expressions of Interest Location: Greater Melbourne and Geelong Employment type: Full-time, permanent Setting: Public and private hospitals – medical, surgical, ICU and crit..."
-  },
-  {
-    "id": "adzuna-5964159421",
-    "title": "Registered Nurse – Aged Care | Regional & Remote NSW",
-    "company": "SOLVi Recruitment",
-    "logoInitial": "S",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-11-27",
-    "slug": "sydney-registered-nurse-aged-care-regional-remote-nsw-482-186-sponsorship",
-    "url": "jobs/sydney-registered-nurse-aged-care-regional-remote-nsw-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5964159421?utm_medium=api&utm_source=13c876f1",
-    "description": "Registered Nurse – Aged Care | Regional & Remote NSW – Expressions of Interest Location: Regional, rural and remote New South Wales (e.g. Hunter, Northern Rivers, Mid North Coast, New England, Central West, Riverina, Far..."
   },
   {
     "id": "adzuna-5964159512",
@@ -6298,32 +5726,6 @@ const JOBS_DATA = [
     "description": "Job Overview Make world-famous Byron Bay your new home - Take advantage of a DPA position & visa sponsorship available at wo well-established private-billing clinics with a high-quality approach to care in Byron Bay! Abo..."
   },
   {
-    "id": "adzuna-5978947509",
-    "title": "Legal Secretary (Migration)",
-    "company": "Aurelia Legal Pty Ltd",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $85,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "521211",
-    "posted": "2026-11-27",
-    "slug": "sydney-legal-secretary-migration-482-186-sponsorship",
-    "url": "jobs/sydney-legal-secretary-migration-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5978947509?utm_medium=api&utm_source=13c876f1",
-    "description": "Company: Aurelia Legal Pty Ltd Position: Legal Secretary (Migration) Salary: $70,000 – $80,000 plus Superannuation Term: Permanent, Full-time Location: Victoria About Us We are a boutique migration law firm based in Vict..."
-  },
-  {
     "id": "adzuna-5979759057",
     "title": "Audit and Assurance Analyst",
     "company": "konnecting",
@@ -6350,91 +5752,13 @@ const JOBS_DATA = [
     "description": "Primary Role Statement An Audit Analyst is primarily responsible for coordinating staff members below them to coordinate the audit and deliver an audit file that addresses all key risks identified in conjunction with the..."
   },
   {
-    "id": "jooble-4174104429517019557",
-    "title": "Pet Care Assistant",
-    "company": "Beacon Pet Spa",
-    "logoInitial": "B",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$56,316 - $58,292 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "hobart-pet-care-assistant-482-494-sponsorship",
-    "url": "jobs/hobart-pet-care-assistant-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/4174104429517019557",
-    "description": "Beacon Pet Spa, a pet grooming salon in Hobart, Australia, is hiring a Pet Care Assistant (3 openings). You will care for pets while their families are away.\n\nWhat you will do:\n- Feed pets and give medicines as directed\n..."
-  },
-  {
-    "id": "jooble--7119880552054051432",
-    "title": "Customer Service Advisor",
-    "company": "Clover Plumbing & Heating",
-    "logoInitial": "C",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$56,316 - $61,256 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "adelaide-customer-service-advisor-482-494-sponsorship",
-    "url": "jobs/adelaide-customer-service-advisor-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-7119880552054051432",
-    "description": "Clover Plumbing & Heating, a plumbing and heating company in Adelaide, Australia, is hiring a Customer Service Advisor (2 openings). You will help customers by phone, chat and email in a friendly, supportive team.\n\nWhat ..."
-  },
-  {
-    "id": "jooble-2533488580333537778",
-    "title": "Warehouse Operative",
-    "company": "Birch Logistics",
-    "logoInitial": "B",
-    "location": "Gold Coast, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$54,340 - $59,280 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "gold-coast-warehouse-operative-482-494-sponsorship",
-    "url": "jobs/gold-coast-warehouse-operative-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2533488580333537778",
-    "description": "Birch Logistics, a logistics and warehousing company in Gold Coast, Australia, is hiring a Warehouse Operative. No experience needed. We train you from day one.\n\nWhat you will do:\n- Pick, pack and dispatch orders accurat..."
-  },
-  {
     "id": "jooble--599246196931369342",
     "title": "Senior Advanced NDT and Imaging Specialist",
     "company": "micro1",
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -6446,7 +5770,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-11-27",
     "slug": "sydney-senior-advanced-ndt-and-imaging-specialist-482-186-sponsorship",
     "url": "jobs/sydney-senior-advanced-ndt-and-imaging-specialist-482-186-sponsorship.html",
@@ -6558,32 +5882,6 @@ const JOBS_DATA = [
     "description": " Company Description \r\n Who is Turner & Townsend?\r\n All over the world people are using buildings, infrastructure, and assets we helped to deliver. It could be the hospital they work in, the railway they travel on every ..."
   },
   {
-    "id": "jooble--3819733934910291935",
-    "title": "Store Manager",
-    "company": "Anchor Fashion",
-    "logoInitial": "A",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$58,292 - $72,124 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "perth-store-manager-482-494-sponsorship",
-    "url": "jobs/perth-store-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-3819733934910291935",
-    "description": "Anchor Fashion, a clothing store in Perth, Australia, is hiring a Store Manager. You will lead the store team, keep shelves full and make every visit a good one.\n\nWhat you will do:\n- Open and close the store and manage c..."
-  },
-  {
     "id": "jooble--1914673060308957286",
     "title": "Technical Program Manager, Residential Energy Service Engineering APAC",
     "company": "Tesla",
@@ -6608,32 +5906,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-technical-program-manager-residential-energy-service-engineering-apac-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-1914673060308957286",
     "description": " What To Expect \r\n The Service Engineering team is responsible for the health and performance of every residential energy storage product deployed in the field. We ensure our new energy products are serviceable before th..."
-  },
-  {
-    "id": "jooble--9144725602643530958",
-    "title": "Caregiver",
-    "company": "Dawn Home Care",
-    "logoInitial": "D",
-    "location": "Hobart, TAS",
-    "state": "TAS",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$55,328 - $60,268 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "423111",
-    "posted": "2026-11-27",
-    "slug": "hobart-caregiver-482-494-sponsorship",
-    "url": "jobs/hobart-caregiver-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-9144725602643530958",
-    "description": "Dawn Home Care, a home care agency in Hobart, Australia, is hiring a Caregiver (3 openings). You will help older people stay safe, comfortable and independent in their own homes.\n\nWhat you will do:\n- Keep clients company..."
   },
   {
     "id": "jooble--6994881783455246129",
@@ -6662,32 +5934,6 @@ const JOBS_DATA = [
     "description": " About BYD \r\n BYD is a high-tech company devoted to technological innovations for a better life. BYD is dedicated to providing zero-emission energy solutions. \r\n As a leading battery-electric zero-emission vehicle (ZEV) ..."
   },
   {
-    "id": "jooble-5157743466844943286",
-    "title": "Clinic Assistant",
-    "company": "Saltire Medical Center",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$58,292 - $65,208 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-clinic-assistant-482-186-sponsorship",
-    "url": "jobs/canberra-clinic-assistant-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5157743466844943286",
-    "description": "Saltire Medical Center, a family medical clinic in Canberra, Australia, is hiring a Clinic Assistant (2 openings). You will help our doctors give great care and keep the clinic running smoothly.\n\nWhat you will do:\n- Prep..."
-  },
-  {
     "id": "jooble--1231112863261655923",
     "title": "Senior Electronics Quality Engineer",
     "company": "micro1",
@@ -6714,39 +5960,13 @@ const JOBS_DATA = [
     "description": " Electronics quality engineers share inspection know-how for a project on advanced assembly and inspection. You review PCB CAM and Gerber data for manufacturability, carry out IPC 610 and 620 visual inspections, analyze ..."
   },
   {
-    "id": "jooble-1434293682542887327",
-    "title": "Home Support Worker",
-    "company": "Bramble Home Care",
-    "logoInitial": "B",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $65,208 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "423111",
-    "posted": "2026-11-27",
-    "slug": "canberra-home-support-worker-482-186-sponsorship",
-    "url": "jobs/canberra-home-support-worker-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/1434293682542887327",
-    "description": "Bramble Home Care, a home care agency in Canberra, Australia, is hiring a Home Support Worker (3 openings). You will give hands-on personal care to clients at home and work closely with our nurses.\n\nWhat you will do:\n- H..."
-  },
-  {
     "id": "jooble-2243966420575310298",
     "title": "Research Evaluation Specialist (PhD or Masters / Researcher / Professor)",
     "company": "micro1",
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -6758,7 +5978,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-11-27",
     "slug": "sydney-research-evaluation-specialist-phd-or-masters-researcher-professor-482-186-sponsorship",
     "url": "jobs/sydney-research-evaluation-specialist-phd-or-masters-researcher-professor-482-186-sponsorship.html",
@@ -6772,7 +5992,7 @@ const JOBS_DATA = [
     "logoInitial": "M",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "trades",
+    "category": "engineering",
     "visas": [
       "482",
       "186"
@@ -6784,7 +6004,7 @@ const JOBS_DATA = [
     "salary": "$118,560 - $237,120 AUD",
     "type": "Temporary",
     "verifiedSponsor": false,
-    "anzsco": "321212",
+    "anzsco": "233512",
     "posted": "2026-11-27",
     "slug": "sydney-mechanical-engineering-expert-482-186-sponsorship",
     "url": "jobs/sydney-mechanical-engineering-expert-482-186-sponsorship.html",
@@ -6870,110 +6090,6 @@ const JOBS_DATA = [
     "description": " About the Role:  We are looking for a commercially minded, analytical and proactive  Assistant Manager, Go-To-Market (GTM) to join our growing Business Operations team. \r\n\r\n This role plays a key part in supporting the ..."
   },
   {
-    "id": "jooble-2415524315314435769",
-    "title": "Care Assistant",
-    "company": "Saltire Care Home",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$55,328 - $60,268 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-care-assistant-482-186-sponsorship",
-    "url": "jobs/canberra-care-assistant-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2415524315314435769",
-    "description": "Saltire Care Home, a residential care home in Canberra, Australia, is hiring a Care Assistant (2 openings). You will help our residents with daily care and make each day a little brighter. We train you.\n\nWhat you will do..."
-  },
-  {
-    "id": "jooble--6994797363589410215",
-    "title": "Pet Care Assistant",
-    "company": "Arbor Pet Care",
-    "logoInitial": "A",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$55,328 - $57,304 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "brisbane-pet-care-assistant-482-494-sponsorship",
-    "url": "jobs/brisbane-pet-care-assistant-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-6994797363589410215",
-    "description": "Arbor Pet Care, a dog daycare and boarding center in Brisbane, Australia, is hiring a Pet Care Assistant (3 openings). You will care for pets while their families are away.\n\nWhat you will do:\n- Feed pets and give medicin..."
-  },
-  {
-    "id": "jooble--914472131655928550",
-    "title": "Early Years Educator",
-    "company": "Bramble Early Learning",
-    "logoInitial": "B",
-    "location": "Perth, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$57,304 - $61,256 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "241411",
-    "posted": "2026-11-27",
-    "slug": "perth-early-years-educator-482-494-sponsorship",
-    "url": "jobs/perth-early-years-educator-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-914472131655928550",
-    "description": "Bramble Early Learning, a childcare center in Perth, Australia, is hiring an Early Years Educator (3 openings). You will lead fun, hands-on learning for toddlers and preschoolers in a warm, caring setting.\n\nWhat you will..."
-  },
-  {
-    "id": "jooble-5200375090507926070",
-    "title": "Grill Cook",
-    "company": "Kingsmere Bar & Kitchen",
-    "logoInitial": "K",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$59,280 - $67,184 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351411",
-    "posted": "2026-11-27",
-    "slug": "brisbane-grill-cook-482-494-sponsorship",
-    "url": "jobs/brisbane-grill-cook-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5200375090507926070",
-    "description": "Kingsmere Bar & Kitchen, a bar and restaurant in Brisbane, Australia, is hiring a Grill Cook (2 openings). You will cook fresh food to a high standard on a busy line with a supportive team.\n\nWhat you will do:\n- Prepare a..."
-  },
-  {
     "id": "jooble--5803760823313581369",
     "title": "Rust Architect / Backend Developer",
     "company": "micro1",
@@ -6998,58 +6114,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-rust-architect-backend-developer-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-5803760823313581369",
     "description": " Contract work on an AI-training project that draws on production Rust. The expert solves and checks backend problems covering APIs, persistence, concurrency, and reliability, then judges whether systems are correct and ..."
-  },
-  {
-    "id": "jooble-3937822254272588467",
-    "title": "Waiter",
-    "company": "Delta Café & Bakery",
-    "logoInitial": "D",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$56,316 - $59,280 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "sydney-waiter-482-186-sponsorship",
-    "url": "jobs/sydney-waiter-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3937822254272588467",
-    "description": "Delta Café & Bakery, a café and bakery in Sydney, Australia, is hiring a Waiter (2 openings). You will look after our guests from the first hello to the last coffee.\n\nWhat you will do:\n- Greet guests, explain the menu an..."
-  },
-  {
-    "id": "jooble-8107185981753166290",
-    "title": "Warehouse Operative",
-    "company": "Saltire Fulfillment",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $64,220 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-warehouse-operative-482-186-sponsorship",
-    "url": "jobs/canberra-warehouse-operative-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/8107185981753166290",
-    "description": "Saltire Fulfillment, an online order fulfillment center in Canberra, Australia, is hiring a Warehouse Operative. No experience needed. We train you from day one.\n\nWhat you will do:\n- Pick, pack and dispatch orders accura..."
   },
   {
     "id": "jooble-5054748076190338640",
@@ -7078,110 +6142,6 @@ const JOBS_DATA = [
     "description": " Quality Manager  Invictus People is proud to be partnering with Century Engineering in the search for an experienced Quality Manager to join their business in Adelaide. \r\n With a strong focus on Defence and mining proje..."
   },
   {
-    "id": "jooble-5561780832783882069",
-    "title": "Assistant Restaurant Manager",
-    "company": "Kingsmere Restaurant Group",
-    "logoInitial": "K",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$65,208 - $78,052 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "141111",
-    "posted": "2026-11-27",
-    "slug": "brisbane-assistant-restaurant-manager-482-494-sponsorship",
-    "url": "jobs/brisbane-assistant-restaurant-manager-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5561780832783882069",
-    "description": "Kingsmere Restaurant Group, a restaurant group in Brisbane, Australia, is hiring an Assistant Restaurant Manager. You will lead the front-of-house team and make sure every guest leaves happy.\n\nWhat you will do:\n- Run shi..."
-  },
-  {
-    "id": "jooble--3343375295908327080",
-    "title": "Housekeeper",
-    "company": "Private household, Adelaide",
-    "logoInitial": "P",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "trades",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$64,220 - $72,124 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "811211",
-    "posted": "2026-11-27",
-    "slug": "adelaide-housekeeper-482-494-sponsorship",
-    "url": "jobs/adelaide-housekeeper-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-3343375295908327080",
-    "description": "We are a family in Adelaide, Australia, hiring a Housekeeper. We are looking for a trustworthy, careful housekeeper to come every week.\n\nWhat you will do:\n- Clean the kitchen and bathrooms top to bottom\n- Dust, vacuum an..."
-  },
-  {
-    "id": "jooble-3783662077497603452",
-    "title": "Medical Assistant",
-    "company": "Cedar Medical Center",
-    "logoInitial": "C",
-    "location": "Gold Coast, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$58,292 - $65,208 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "gold-coast-medical-assistant-482-494-sponsorship",
-    "url": "jobs/gold-coast-medical-assistant-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3783662077497603452",
-    "description": "Cedar Medical Center, a family medical clinic in Gold Coast, Australia, is hiring a Medical Assistant (2 openings). You will help our doctors give great care and keep the clinic running smoothly.\n\nWhat you will do:\n- Pre..."
-  },
-  {
-    "id": "jooble--7077826902607309904",
-    "title": "Customer Service Advisor",
-    "company": "Bluebell Motors",
-    "logoInitial": "B",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$54,340 - $59,280 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-customer-service-advisor-482-186-sponsorship",
-    "url": "jobs/canberra-customer-service-advisor-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-7077826902607309904",
-    "description": "Bluebell Motors, a car repair workshop in Canberra, Australia, is hiring a Customer Service Advisor (3 openings). You will help customers by phone, chat and email in a friendly, supportive team.\n\nWhat you will do:\n- Answ..."
-  },
-  {
     "id": "jooble--7523698635005045944",
     "title": "Senior Industrial Trades and Maintenance Expert",
     "company": "micro1",
@@ -7208,84 +6168,6 @@ const JOBS_DATA = [
     "description": " Seasoned tradespeople review project documents from their specialty, such as mechanical installation drawings, millwright records, field diagrams, pest control layouts, textile schematics and stage lighting plots. They ..."
   },
   {
-    "id": "jooble-6214121330267526258",
-    "title": "Companion Carer",
-    "company": "Saltire Home Care",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$57,304 - $62,244 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "423111",
-    "posted": "2026-11-27",
-    "slug": "canberra-companion-carer-482-186-sponsorship",
-    "url": "jobs/canberra-companion-carer-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/6214121330267526258",
-    "description": "Saltire Home Care, a home care agency in Canberra, Australia, is hiring a Companion Carer (2 openings). You will help older people stay safe, comfortable and independent in their own homes.\n\nWhat you will do:\n- Keep clie..."
-  },
-  {
-    "id": "jooble-3032181500216126030",
-    "title": "Home Tutor",
-    "company": "Private household, Sydney",
-    "logoInitial": "P",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$66,196 - $78,052 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "241411",
-    "posted": "2026-11-27",
-    "slug": "sydney-home-tutor-482-186-sponsorship",
-    "url": "jobs/sydney-home-tutor-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/3032181500216126030",
-    "description": "We are a family in Sydney, Australia, hiring a Home Tutor. We are looking for a patient tutor to help our children with maths and reading at home.\n\nWhat you will do:\n- Help with homework and review what was taught at sch..."
-  },
-  {
-    "id": "jooble--6375687248214231767",
-    "title": "Tutor",
-    "company": "Saltire Tutors",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$60,268 - $75,088 AUD",
-    "type": "Part-time",
-    "verifiedSponsor": false,
-    "anzsco": "241411",
-    "posted": "2026-11-27",
-    "slug": "canberra-tutor-482-186-sponsorship",
-    "url": "jobs/canberra-tutor-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-6375687248214231767",
-    "description": "Saltire Tutors, a tutoring center in Canberra, Australia, is hiring a Tutor (3 openings). You will help students catch up, keep up and get ahead in small groups and one-to-one.\n\nWhat you will do:\n- Tutor students one-to-..."
-  },
-  {
     "id": "jooble--4037379439224379314",
     "title": "Senior Account Executive - ANZ",
     "company": "Dropbox",
@@ -7310,110 +6192,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-senior-account-executive-anz-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-4037379439224379314",
     "description": " Role Description As an Senior Account Executive in A NZ , you will grow customer relationships and revenue with Dropbox Core as your primary product. You will be developing existing accounts, and also creating and closi..."
-  },
-  {
-    "id": "jooble--5572479416143564040",
-    "title": "Front Desk Agent",
-    "company": "Copper Hotel",
-    "logoInitial": "C",
-    "location": "Brisbane, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$57,304 - $61,256 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "brisbane-front-desk-agent-482-494-sponsorship",
-    "url": "jobs/brisbane-front-desk-agent-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-5572479416143564040",
-    "description": "Copper Hotel, a city hotel in Brisbane, Australia, is hiring a Front Desk Agent (2 openings). You will be the first face our guests see and the person they come to with questions.\n\nWhat you will do:\n- Check guests in and..."
-  },
-  {
-    "id": "jooble--5810061321241004735",
-    "title": "Administrative Assistant",
-    "company": "Beacon Tutors",
-    "logoInitial": "B",
-    "location": "Gold Coast, QLD",
-    "state": "QLD",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$54,340 - $60,268 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "gold-coast-administrative-assistant-482-494-sponsorship",
-    "url": "jobs/gold-coast-administrative-assistant-482-494-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-5810061321241004735",
-    "description": "Beacon Tutors, a tutoring center in Gold Coast, Australia, is hiring an Administrative Assistant. You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and answer calls\n..."
-  },
-  {
-    "id": "jooble-2969398887756210708",
-    "title": "Administrative Assistant",
-    "company": "Saltire Medical Center",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $65,208 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "canberra-administrative-assistant-482-186-sponsorship",
-    "url": "jobs/canberra-administrative-assistant-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/2969398887756210708",
-    "description": "Saltire Medical Center, a family medical clinic in Canberra, Australia, is hiring an Administrative Assistant. You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and ..."
-  },
-  {
-    "id": "jooble--559895640415503822",
-    "title": "Receptionist",
-    "company": "Saltire Tutors",
-    "logoInitial": "S",
-    "location": "Canberra, ACT",
-    "state": "ACT",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$57,304 - $63,232 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "542111",
-    "posted": "2026-11-27",
-    "slug": "canberra-receptionist-482-186-sponsorship",
-    "url": "jobs/canberra-receptionist-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-559895640415503822",
-    "description": "Saltire Tutors, a tutoring center in Canberra, Australia, is hiring a Receptionist (3 openings). You will keep our office running smoothly and welcome every visitor.\n\nWhat you will do:\n- Greet visitors and answer calls\n-..."
   },
   {
     "id": "adzuna-5980440494",
@@ -7648,6 +6426,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-advanced-child-protection-practitioner-after-hours-service-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5978985334?utm_medium=api&utm_source=13c876f1",
     "description": "The Department of Families, Fairness and Housing are seeking dedicated and qualified professionals to join their Child Protection After Hours Program as Advanced (CPP4 level) Practitioners. If you are passionate about ma..."
+  },
+  {
+    "id": "adzuna-5978242244",
+    "title": "Community-Based Occupational Therapist",
+    "company": "HealthcareLink",
+    "logoInitial": "H",
+    "location": "Adelaide, SA",
+    "state": "SA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252411",
+    "posted": "2026-11-25",
+    "slug": "adelaide-community-based-occupational-therapist-482-494-sponsorship",
+    "url": "jobs/adelaide-community-based-occupational-therapist-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5978242244?utm_medium=api&utm_source=13c876f1",
+    "description": "Job title: Community-Based Occupational Therapist - Visa Sponsorship Available Work Hours: Full Time, 38hrs/week Salary: $75K to $92K per annum plus super Location: West Melbourne Roles & Responsibilities: Our Client is ..."
   },
   {
     "id": "adzuna-5978119128",
@@ -8378,32 +7182,6 @@ const JOBS_DATA = [
     "description": "Description Position Summary At Emirates Wolgan Valley, a Ritz-Carlton Lodge , the Learning & Development Manager is responsible for fostering a culture of continuous learning, leadership excellence, and service distinct..."
   },
   {
-    "id": "adzuna-5960406383",
-    "title": "Roofers & Roofing Trade Assistants | WHV Welcome | Adelaide",
-    "company": "IM Partners",
-    "logoInitial": "I",
-    "location": "Adelaide, SA",
-    "state": "SA",
-    "category": "trades",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "$79,040 - $89,440 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "333311",
-    "posted": "2026-11-11",
-    "slug": "adelaide-roofers-roofing-trade-assistants-whv-welcome-adelaide-482-494-sponsorship",
-    "url": "jobs/adelaide-roofers-roofing-trade-assistants-whv-welcome-adelaide-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5960406383?utm_medium=api&utm_source=13c876f1",
-    "description": "IM Partners is recruiting on behalf of Roofers of Adelaide for experienced Roofers and Roofing Trade Assistants to join its growing residential roofing teams. We've got plenty of work happening across Adelaide and are lo..."
-  },
-  {
     "id": "adzuna-5960175121",
     "title": "Learning & Development Manager _ Emirates Wolgan Valley, a Ritz-Carlton Lodge",
     "company": "Marriott International",
@@ -8428,6 +7206,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-learning-development-manager-emirates-wolgan-valley-a-ritz-carlton-lodge-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5960175121?utm_medium=api&utm_source=13c876f1",
     "description": "Description Position Summary At Emirates Wolgan Valley, a Ritz-Carlton Lodge , the Learning & Development Manager is responsible for fostering a culture of continuous learning, leadership excellence, and service distinct..."
+  },
+  {
+    "id": "adzuna-5957958426",
+    "title": "Permanent Position - Nurse Practitioner (Emergency Department) - Launceston, Tasmania - Sponsorship Available!",
+    "company": "Skilled Nursing",
+    "logoInitial": "S",
+    "location": "Launceston Region, TAS",
+    "state": "TAS",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "254415",
+    "posted": "2026-11-08",
+    "slug": "launceston-region-permanent-position-nurse-practitioner-emergency-department-launceston-tasmania-sponsorship-available-482-494-sponsorship",
+    "url": "jobs/launceston-region-permanent-position-nurse-practitioner-emergency-department-launceston-tasmania-sponsorship-available-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/land/ad/5957958426?se=EIccEecF8hGGnaO1hcyJ-w&utm_medium=api&utm_source=13c876f1&v=7E7DE5C37F40AB5DFDF7D3D58078F8D5F7A55F73",
+    "description": "Details Title: Nurse Practitioner - Emergency Department Location: Launceston, Tasmania Position Type: Permanent full time, day worker position, working up to 76 hours per fortnight, commencing as soon as possible. *hour..."
   },
   {
     "id": "adzuna-5956527430",
@@ -8690,6 +7494,32 @@ const JOBS_DATA = [
     "description": "VR GP – DPA – Melbourne west - 70% of Billings - flexible hours Location: Melbourne , VIC Position Summary A doctor owned practice west of Melbourne is seeking an additional full time or part time GP as one of the GPs ha..."
   },
   {
+    "id": "adzuna-5942044654",
+    "title": "GP needed - PEP transfer - DPA",
+    "company": "HealthcareLink",
+    "logoInitial": "H",
+    "location": "Geelong, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-26",
+    "slug": "geelong-gp-needed-pep-transfer-dpa-482-186-sponsorship",
+    "url": "jobs/geelong-gp-needed-pep-transfer-dpa-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5942044654?utm_medium=api&utm_source=13c876f1",
+    "description": "Well established busy practice Suitable for PEP transfer, Temp resident profile Weekend work on roster A well established practice in the Western District of Victoria approx 150 Km from Melbourne is seeking an additional..."
+  },
+  {
     "id": "adzuna-5941748550",
     "title": "General Practitioner (VR GP) – Central Coast, NSW (DPA Position)",
     "company": "HealthcareLink Recruitment Support Partner",
@@ -8826,7 +7656,7 @@ const JOBS_DATA = [
     "logoInitial": "S",
     "location": "Sydney, NSW",
     "state": "NSW",
-    "category": "healthcare",
+    "category": "management",
     "visas": [
       "482",
       "186"
@@ -8838,7 +7668,7 @@ const JOBS_DATA = [
     "salary": "",
     "type": "Full-time",
     "verifiedSponsor": false,
-    "anzsco": "253399",
+    "anzsco": "",
     "posted": "2026-10-10",
     "slug": "sydney-clinical-support-specialist-482-186-sponsorship",
     "url": "jobs/sydney-clinical-support-specialist-482-186-sponsorship.html",
@@ -8976,6 +7806,32 @@ const JOBS_DATA = [
     "description": "Consultant Psychiatrist – Inpatient Mental Health Location: Albury Wodonga, NSW/VIC Border Region, Australia Employment Type: Permanent Full-Time (part-time hours negotiable) Start Date: Negotiable Salary: Competitive (a..."
   },
   {
+    "id": "adzuna-5891364115",
+    "title": "General Practitioner (VR GP) - Central Coast (DPA)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Gosford Area, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-09-20",
+    "slug": "gosford-area-general-practitioner-vr-gp-central-coast-dpa-482-186-sponsorship",
+    "url": "jobs/gosford-area-general-practitioner-vr-gp-central-coast-dpa-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5891364115?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Due to strong patient demand, a well-established, ultra-modern, accredited mixed-billing clinic on the Central Coast is seeking a General Practitioner to join its growing team. With excellent earning potenti..."
+  },
+  {
     "id": "adzuna-5873713158",
     "title": "Child Psychiatrist | Regional Tertiary Hospital | North Queensland",
     "company": "Mediix",
@@ -9026,6 +7882,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-forensic-psychiatrist-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5873713160?utm_medium=api&utm_source=13c876f1",
     "description": "Consultant Forensic Psychiatrist Staff Specialist / Senior Staff Specialist Regional Tertiary Public Health Service | North Queensland Total remuneration up to AUD $534,040 p.a. FTE (inclusive of incentives) We are hirin..."
+  },
+  {
+    "id": "adzuna-5817380603",
+    "title": "GP - DPA - PEP - MDRAP",
+    "company": "Healthcarelink",
+    "logoInitial": "H",
+    "location": "Coffs Harbour Region, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-07-27",
+    "slug": "coffs-harbour-region-gp-dpa-pep-mdrap-482-186-sponsorship",
+    "url": "jobs/coffs-harbour-region-gp-dpa-pep-mdrap-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5817380603?utm_medium=api&utm_source=13c876f1",
+    "description": "Location: Rural NSW Position Summary A well established country practice located in northern New South Wales at the mouth of the Clarence River is urgently seeking an additional GP due to patient demand. They are current..."
   },
   {
     "id": "adzuna-5812610513",
