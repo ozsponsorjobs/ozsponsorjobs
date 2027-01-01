@@ -1035,6 +1035,7 @@ def load_baseline_jobs(ledger: JobLedger) -> list[dict]:
             baseline_catalog.append(job_copy)
 
     print(f"[*] Baseline Catalog: {len(baseline_catalog)} total jobs retained ({sum(1 for j in baseline_catalog if j.get('status') == 'expired')} expired).")
+    baseline_catalog = [job for job in baseline_catalog if revalidate_existing_job(job)]
     return baseline_catalog
 
 
@@ -1288,6 +1289,37 @@ def validate_job(job: dict) -> tuple[bool, str]:
         return False, "Stated salary maximum is below the 79,423 CSIT."
 
     return True, "Valid"
+
+
+def revalidate_existing_job(job: dict) -> bool:
+    """Re-apply validate_job() to a job already stored in the catalog.
+
+    Stored entries have no location_raw, and their city/state may have
+    been defaulted when first ingested, so the stored location must not
+    be presented as evidence that overrides a non-Australian signal in
+    the title or description. It is only used to satisfy the Australian
+    evidence rule when the stored text itself names no Australian place.
+    Expired entries keep only a generic closed-vacancy description, so
+    they are re-checked on their stored title and place, and rules that
+    depend on the original description, visa list or salary are not
+    re-applied to them; every other rule still applies.
+    """
+    candidate = dict(job)
+    if candidate.get("status") == "expired":
+        candidate["description_raw"] = f"{candidate.get('title', '')} {candidate.get('city', '')} {candidate.get('state', '')} Closed vacancy record retained for reference purposes only."
+        candidate["location_raw"] = ""
+    elif not candidate.get("description_raw"):
+        candidate["description_raw"] = candidate.get("summary") or ""
+    candidate["location_raw"] = candidate.get("location_raw") or ""
+    ok, reason = validate_job(candidate)
+    if ok:
+        return True
+    if reason == "no Australian state/city evidence" and candidate.get("state") in AU_STATES and candidate.get("city"):
+        return True
+    if candidate.get("status") == "expired" and reason in ("Job description too brief.", "No valid sponsorship visa.", "Invalid salary range.", "Stated salary maximum is below the 79,423 CSIT."):
+        return True
+    print(f"  [REVALIDATE-REJECT] {candidate.get('title', '')[:60]} - {reason}")
+    return False
 
 
 def build_rich_article_content(job: dict, location_breadcrumb_url: str) -> tuple[str, dict, dict]:
