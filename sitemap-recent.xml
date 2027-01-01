@@ -3,11 +3,23 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.visamigrate.com/</loc>
-    <lastmod>2027-01-01T06:20:16Z</lastmod>
+    <lastmod>2027-01-01T12:28:35Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- Freshest 35 Visa Sponsorship Jobs (Fast Indexing) -->
+  <url>
+    <loc>https://www.visamigrate.com/jobs/sydney-mechanical-engineer-482-186-sponsorship.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.visamigrate.com/jobs/melbourne-occupational-therapist-flexible-schedule-melbournes-west-482-186-sponsorship.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
   <url>
     <loc>https://www.visamigrate.com/jobs/hobart-physiotherapist-msk-482-494-sponsorship.html</loc>
     <lastmod>2026-12-31</lastmod>
@@ -141,6 +153,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.visamigrate.com/jobs/perth-bookkeeper-admin-officer-part-time-482-494-sponsorship.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
     <loc>https://www.visamigrate.com/jobs/sydney-hospitality-workers-bowen-basin-roadshow-mackay-482-186-sponsorship.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
@@ -197,24 +215,6 @@
   <url>
     <loc>https://www.visamigrate.com/jobs/melbourne-senior-associate-migration-services-482-186-sponsorship.html</loc>
     <lastmod>2026-12-19</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.visamigrate.com/jobs/sydney-consultant-emergency-medicine-australia-nswvicqld-other-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.visamigrate.com/jobs/sydney-urgent-care-registrar-new-zealand-north-island-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.visamigrate.com/jobs/sydney-personal-care-worker-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-18</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
