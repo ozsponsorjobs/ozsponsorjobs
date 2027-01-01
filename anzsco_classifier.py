@@ -576,7 +576,7 @@ def classify_job_anzsco(title: str, description: str = "") -> dict | None:
 
     # 2. Medical Doctors / Physicians / Specialists / GPs
     medical_specialist_keywords = [
-        "specialist", "registrar", "psychiatry", "psychiatrist", "surgeon", "surgery",
+        "medical specialist", "specialist physician", "registrar", "psychiatry", "psychiatrist", "surgeon", "surgery",
         "paediatrician", "pediatrician", "paediatric", "pediatric", "anaesthetist",
         "anesthetist", "cardiologist", "dermatologist", "neurologist", "oncologist",
         "pathologist", "radiologist", "obstetrician", "gynaecologist", "gynecologist",
