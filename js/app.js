@@ -6,6 +6,58 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6026593307",
+    "title": "Mechanical Engineer",
+    "company": "Employer Sponsored Jobs",
+    "logoInitial": "E",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "trades",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "321212",
+    "posted": "2027-01-01",
+    "slug": "sydney-mechanical-engineer-482-186-sponsorship",
+    "url": "jobs/sydney-mechanical-engineer-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6026593307?utm_medium=api&utm_source=13c876f1",
+    "description": "About the role Sydney, NSW, Australia Full-time Posted 4 Nov 2026 Up to $160,000 per year Visa sponsorship The employer builds HVAC equipment in Sydney and needs a degree-qualified mechanical engineer for a permanent, fu..."
+  },
+  {
+    "id": "adzuna-6026585975",
+    "title": "Occupational Therapist | Flexible Schedule | Melbourne's West",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Melbourne, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$120,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252411",
+    "posted": "2027-01-01",
+    "slug": "melbourne-occupational-therapist-flexible-schedule-melbournes-west-482-186-sponsorship",
+    "url": "jobs/melbourne-occupational-therapist-flexible-schedule-melbournes-west-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6026585975?utm_medium=api&utm_source=13c876f1",
+    "description": "Join a friendly, community-focused NDIS provider servicing Western Melbourne. This role is ideal for an experienced clinician or new graduate seeking their first role who is eager to upskill and is seeking a supportive e..."
+  },
+  {
     "id": "adzuna-6025781316",
     "title": "Physiotherapist | MSK",
     "company": "Mediix",
@@ -576,6 +628,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-retail-pharmacist-pharmacist-intern-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6015970615?utm_medium=api&utm_source=13c876f1",
     "description": "Our client is seeking to employ a Pharmacist / Pharmacist Intern to join their team at their pharmacy located in Deception Bay, Queensland 4508. This is a full time position and not suitable for a locum pharmacist. As on..."
+  },
+  {
+    "id": "adzuna-6015968013",
+    "title": "Bookkeeper / Admin Officer - Part Time",
+    "company": "11 Recruitment",
+    "logoInitial": "1",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-22",
+    "slug": "perth-bookkeeper-admin-officer-part-time-482-494-sponsorship",
+    "url": "jobs/perth-bookkeeper-admin-officer-part-time-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6015968013?utm_medium=api&utm_source=13c876f1",
+    "description": "RETAINED SEARCH / EXCLUSIVE LISTING About our client Our client is a family-owned company providing specialist technical services and equipment to support the energy and resources sector. With over three decades of indus..."
   },
   {
     "id": "adzuna-6015967266",
@@ -1774,6 +1852,32 @@ const JOBS_DATA = [
     "description": "About the Company Our client is a well-run, modern five-chair private practice in Hobart, known for being clinically progressive and genuinely supportive. An external call centre draws on a large patient base, so appoint..."
   },
   {
+    "id": "adzuna-5999819479",
+    "title": "Graduate Dentist | Mentorship & Career Pathway | Australia Wide",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-12",
+    "slug": "sydney-graduate-dentist-mentorship-career-pathway-australia-wide-482-186-sponsorship",
+    "url": "jobs/sydney-graduate-dentist-mentorship-career-pathway-australia-wide-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5999819479?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company The habits you form in your first role tend to stay with you. Gorilla Jobs is a healthcare recruitment agency focused on permanent staffing across Australia. We work with national dental groups and a la..."
+  },
+  {
     "id": "adzuna-5999819399",
     "title": "General Practitioner (VR) | 70% $1,300/day Guarantee | Southern Downs",
     "company": "Gorilla Jobs",
@@ -2112,6 +2216,32 @@ const JOBS_DATA = [
     "description": "SPECIALIST SMALL ANIMAL SURGEON Veterinary Emergency Care Australia (VECA) ABOUT VECA Veterinary Emergency Care Australia operates two state-of-the-art 24/7 emergency and specialist veterinary hospitals across New South ..."
   },
   {
+    "id": "adzuna-5995711110",
+    "title": "Dentist | Perth | Expression of Interest",
+    "company": "National Dental Care",
+    "logoInitial": "N",
+    "location": "Perth, WA",
+    "state": "WA",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-09",
+    "slug": "perth-dentist-perth-expression-of-interest-482-494-sponsorship",
+    "url": "jobs/perth-dentist-perth-expression-of-interest-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5995711110?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Description Dentist | Perth, WA | Expression of Interest Are you a Dentist considering your next career opportunity in Perth? National Dental Care is inviting expressions of interest from Dentists interested in curre..."
+  },
+  {
     "id": "adzuna-5995405127",
     "title": "Private Dentist",
     "company": "Zest Business Group",
@@ -2162,6 +2292,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-general-practitioner-gympie-qld-10004358-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5995336462?utm_medium=api&utm_source=13c876f1",
     "description": "Position Highlights Established, locally owned mixed billing practice with experienced GP, nursing and administration support Flexible full-time or part-time hours with no after-hours requirements Relocation assistance a..."
+  },
+  {
+    "id": "adzuna-5995027094",
+    "title": "Data Engineering Lead, Brisbane, Australia",
+    "company": "iGo Recruitment",
+    "logoInitial": "I",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "technology",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$155,000 - $185,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "261313",
+    "posted": "2026-12-09",
+    "slug": "brisbane-data-engineering-lead-brisbane-australia-482-494-sponsorship",
+    "url": "jobs/brisbane-data-engineering-lead-brisbane-australia-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5995027094?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Summary Data Engineering Lead, Brisbane, Australia – Relocation AvailableSalary: AUD $155,000–$185,000 per annum (approximately £78,500 – £93,500 GBP) Location: Brisbane, Queensland, Australia Job Type: Permanent, Fu..."
   },
   {
     "id": "adzuna-5994789356",
@@ -2240,6 +2396,32 @@ const JOBS_DATA = [
     "url": "jobs/hobart-general-practitioner-vr-private-billing-north-hobart-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5994673062?utm_medium=api&utm_source=13c876f1",
     "description": "Looking for a General Practitioner (VR) for a fantastic GP-owned clinic located in Hobart, Tasmania Benefits: Private billing medical clinic Lucrative earning potential Flexible days and hours and working arrangements on..."
+  },
+  {
+    "id": "adzuna-5994672990",
+    "title": "Graduate Dentist | Busier Books in Your First Role | Australia Wide",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "252312",
+    "posted": "2026-12-09",
+    "slug": "sydney-graduate-dentist-busier-books-in-your-first-role-australia-wide-482-186-sponsorship",
+    "url": "jobs/sydney-graduate-dentist-busier-books-in-your-first-role-australia-wide-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5994672990?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company Gorilla Jobs is a healthcare recruitment agency focused on permanent staffing across Australia. We work with national dental groups and a large network of private practices, helping Dentists find the ri..."
   },
   {
     "id": "adzuna-5994671933",
@@ -3202,6 +3384,32 @@ const JOBS_DATA = [
     "url": "jobs/cairns-physiotherapist-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5987148746?utm_medium=api&utm_source=13c876f1",
     "description": "Healthcare Professionals Group is partnering with an established Allied Health organisation based in Cairns, seeking an experienced Physiotherapist with an interest in paediatrics, disability and NDIS services. This is a..."
+  },
+  {
+    "id": "adzuna-5986359559",
+    "title": "OHT| Relocate to Regional Australia!",
+    "company": "Gorilla Jobs",
+    "logoInitial": "G",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$300,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-03",
+    "slug": "sydney-oht-relocate-to-regional-australia-482-186-sponsorship",
+    "url": "jobs/sydney-oht-relocate-to-regional-australia-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5986359559?utm_medium=api&utm_source=13c876f1",
+    "description": "Gorilla Jobs is one of the largest healthcare recruitment providers in Australia for permanent staffing. We partner with leading healthcare organisations, private clinics, community providers, and regional health service..."
   },
   {
     "id": "adzuna-5986358914",
@@ -8480,6 +8688,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-vr-gp-dpa-melbourne-west-70-of-billings-take-over-patient-base-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5943184758?utm_medium=api&utm_source=13c876f1",
     "description": "VR GP – DPA – Melbourne west - 70% of Billings - flexible hours Location: Melbourne , VIC Position Summary A doctor owned practice west of Melbourne is seeking an additional full time or part time GP as one of the GPs ha..."
+  },
+  {
+    "id": "adzuna-5941748550",
+    "title": "General Practitioner (VR GP) – Central Coast, NSW (DPA Position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-26",
+    "slug": "sydney-general-practitioner-vr-gp-central-coast-nsw-dpa-position-482-186-sponsorship",
+    "url": "jobs/sydney-general-practitioner-vr-gp-central-coast-nsw-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5941748550?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Join a thriving, GP-owned and run group on the beautiful Central Coast of NSW, offering DPA positions across three well-established clinics. With exceptional patient demand, strong nursing support, structure..."
   },
   {
     "id": "adzuna-5938962530",
