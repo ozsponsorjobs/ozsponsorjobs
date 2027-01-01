@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6028088291",
+    "title": "Qualified Stonemason",
+    "company": "CJ Recruitment Global",
+    "logoInitial": "C",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "trades",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "$80,000 - $89,999 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "331112",
+    "posted": "2027-01-02",
+    "slug": "brisbane-qualified-stonemason-482-494-sponsorship",
+    "url": "jobs/brisbane-qualified-stonemason-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6028088291?utm_medium=api&utm_source=13c876f1",
+    "description": "CJ-Recruitment Global is sourcing an experienced Stonemason for a well-established stone manufacturing business in Brisbane. The company works across high-quality residential and commercial projects, producing natural an..."
+  },
+  {
     "id": "adzuna-6026593307",
     "title": "Mechanical Engineer",
     "company": "Employer Sponsored Jobs",
@@ -1592,6 +1618,32 @@ const JOBS_DATA = [
     "description": "Mental Health Acute Care Team Clinician Join Murrumbidgee Local Health District's Acute Care Team and play a vital role in supporting people experiencing mental health crises. This is an exciting opportunity to use your ..."
   },
   {
+    "id": "adzuna-6003831845",
+    "title": "Mathematics Teacher",
+    "company": "Frontline Recruitment Group",
+    "logoInitial": "F",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "management",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$85,000 - $133,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "241411",
+    "posted": "2026-12-15",
+    "slug": "sydney-mathematics-teacher-482-186-sponsorship",
+    "url": "jobs/sydney-mathematics-teacher-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6003831845?utm_medium=api&utm_source=13c876f1",
+    "description": "Frontline Education is partnering with a well-established Catholic secondary school in regional NSW to recruit a passionate Mathematics Teacher for a full-time, 12-month contract commencing January 2027, with the possibi..."
+  },
+  {
     "id": "adzuna-6003831726",
     "title": "Registered Nurse (RN) | Wingham & Forster NSW (Casual Role)",
     "company": "Austcorp Executive",
@@ -2240,6 +2292,32 @@ const JOBS_DATA = [
     "url": "jobs/sydney-anaesthetic-registered-nurse-anaesthetic-technician-main-theatre-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5994789356?utm_medium=api&utm_source=13c876f1",
     "description": "St John of God Murdoch Hospital St John of God Murdoch Hospital is one of the leading private health campuses in Western Australia, and major health care hub in the southern region. Offering 507-beds, services include an..."
+  },
+  {
+    "id": "adzuna-5994675124",
+    "title": "VR or Expedited Pathway GP | 70% vs $180/hr | Geelong VIC",
+    "company": "Doctors&Co",
+    "logoInitial": "D",
+    "location": "Geelong, VIC",
+    "state": "VIC",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$250,000 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-12-09",
+    "slug": "geelong-vr-or-expedited-pathway-gp-70-vs-180hr-geelong-vic-482-186-sponsorship",
+    "url": "jobs/geelong-vr-or-expedited-pathway-gp-70-vs-180hr-geelong-vic-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5994675124?utm_medium=api&utm_source=13c876f1",
+    "description": "General Practitioner — Charlemont Rise Doctors, Geelong VIC A new practice opening in Geelong's southern growth corridor. We're looking for a GP who wants to help build something rather than inherit it. Why a new clinic ..."
   },
   {
     "id": "adzuna-5994673469",
@@ -3254,6 +3332,32 @@ const JOBS_DATA = [
     "url": "jobs/cairns-physiotherapist-482-494-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5987148746?utm_medium=api&utm_source=13c876f1",
     "description": "Healthcare Professionals Group is partnering with an established Allied Health organisation based in Cairns, seeking an experienced Physiotherapist with an interest in paediatrics, disability and NDIS services. This is a..."
+  },
+  {
+    "id": "adzuna-5986473758",
+    "title": "Contracts Manager - Pavement - Australia",
+    "company": "ConsultANZ",
+    "logoInitial": "C",
+    "location": "Brisbane, QLD",
+    "state": "QLD",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-03",
+    "slug": "brisbane-contracts-manager-pavement-australia-482-494-sponsorship",
+    "url": "jobs/brisbane-contracts-manager-pavement-australia-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5986473758?utm_medium=api&utm_source=13c876f1",
+    "description": "About the Company: ConsultANZ is looking for a Contracts Manager for a top civil construction company working on one of Australia’s largest infrastructure programs in Queensland. The role is focused on managing contracts..."
   },
   {
     "id": "adzuna-5986359559",
