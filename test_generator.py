@@ -58,7 +58,7 @@ def test_validation_anti_spam():
     }
     is_valid, reason = validate_job(short_desc_job)
     assert not is_valid, "Failed: Short description was not rejected!"
-    print("[PASS] Quality safeguard: Insufficient description rejected correctly.")
+    print("[PASS] Quality safeguard: Insufficient description rejected correctly."); _salary_base = {"title": "Occupational Therapist", "description_html": "<p>Valid job description with plenty of technical specifications and visa requirements.</p>" * 5, "state": "VIC", "visas": ["482"], "expiry_date": "2027-12-31T00:00:00Z"}; assert not validate_job({**_salary_base, "salary_min": 75000, "salary_max": 120000})[0], "Failed: 75000-120000 salary range was not rejected!"; assert not validate_job({**_salary_base, "salary_min": 75000, "salary_max": 85000})[0], "Failed: 75000-85000 salary range was not rejected!"; assert validate_job({**_salary_base, "salary_min": 79423, "salary_max": 90000})[0], "Failed: Salary range at/above CSIT was rejected!"; print("[PASS] Salary safeguard: Range minimum below CSIT rejected; at/above CSIT accepted.")
 
 
 def test_deduplication():
