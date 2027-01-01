@@ -1280,12 +1280,12 @@ def validate_job(job: dict) -> tuple[bool, str]:
     _smin, _smax = job.get("salary_min"), job.get("salary_max")
     if _smin is not None and (_smin <= 0 or (_smax is not None and _smax < _smin)):
         return False, "Invalid salary range."
-    # CSIT floor: a stated salary whose maximum is below the 79,423 Core
+    # CSIT floor: a stated salary whose minimum is below the 79,423 Core
     # Skills Income Threshold cannot support 482/186/494 sponsorship, so keep
-    # it out of the sponsorship hubs. Unspecified pay is not excluded here.
-    _stated_max = _smax if _smax is not None else _smin
-    if _stated_max is not None and _stated_max < 79423:
-        return False, "Stated salary maximum is below the 79,423 CSIT."
+    # it out of the sponsorship hubs. Super does not count toward the floor; unspecified pay is not excluded here.
+    _stated_min = _smin if _smin is not None else _smax
+    if _stated_min is not None and _stated_min < 79423:
+        return False, "Stated salary minimum is below the 79,423 CSIT."
 
     return True, "Valid"
 
