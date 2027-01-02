@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6028175423",
+    "title": "Head Waiter",
+    "company": "Employer Sponsored Jobs",
+    "logoInitial": "E",
+    "location": "Australia, WA",
+    "state": "WA",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2027-01-02",
+    "slug": "australia-head-waiter-482-494-sponsorship",
+    "url": "jobs/australia-head-waiter-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6028175423?utm_medium=api&utm_source=13c876f1",
+    "description": ""
+  },
+  {
     "id": "adzuna-6028088291",
     "title": "Qualified Stonemason",
     "company": "CJ Recruitment Global",
@@ -6662,6 +6688,32 @@ const JOBS_DATA = [
     "description": "Job Overview DPA position with visa sponsorship and relocation assistance available Established bulk billing practice with immediate patient demand and excellent earning potential Modern facilities with comprehensive nur..."
   },
   {
+    "id": "adzuna-5977038383",
+    "title": "General Practitioner - Coastal Central Coast, NSW (DPA position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Gosford Area, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-11-24",
+    "slug": "gosford-area-general-practitioner-coastal-central-coast-nsw-dpa-position-482-186-sponsorship",
+    "url": "jobs/gosford-area-general-practitioner-coastal-central-coast-nsw-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5977038383?utm_medium=api&utm_source=13c876f1",
+    "description": "Job Overview Relocate to Australia's stunning Central Coast and join a warm, incredibly well-reviewed and family-oriented mixed-billing practice that understands the challenges of an international move. Led by UK-trained..."
+  },
+  {
     "id": "adzuna-5976050220",
     "title": "MLHD - Staff Specialist Paediatrician - Griffith (Apply via eCredential)",
     "company": "Murrumbidgee Local Health District",
@@ -7546,6 +7598,32 @@ const JOBS_DATA = [
     "description": "Position Summary The medical centre is a mixed billing practice and urgently seeks an additional GP to join the team. Support can be provided for IMG doctors who are already registered with AHPRA Visa sponsorship availab..."
   },
   {
+    "id": "adzuna-5944925816",
+    "title": "General Practitioner (VR GP) – Central Coast NSW (DPA position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Gosford Area, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-29",
+    "slug": "gosford-area-general-practitioner-vr-gp-central-coast-nsw-dpa-position-482-186-sponsorship",
+    "url": "jobs/gosford-area-general-practitioner-vr-gp-central-coast-nsw-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5944925816?utm_medium=api&utm_source=13c876f1",
+    "description": "The Practice This established mixed billing clinic is home to eight experienced GPs and delivers comprehensive healthcare services to a large and growing patient community. The practice offers a diverse scope of medicine..."
+  },
+  {
     "id": "adzuna-5944925654",
     "title": "General Practitioner - DPA location - Coastal location MMM2",
     "company": "Healthcarelink",
@@ -7596,6 +7674,32 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-vr-gp-dpa-melbourne-west-70-of-billings-take-over-patient-base-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5943184758?utm_medium=api&utm_source=13c876f1",
     "description": "VR GP – DPA – Melbourne west - 70% of Billings - flexible hours Location: Melbourne , VIC Position Summary A doctor owned practice west of Melbourne is seeking an additional full time or part time GP as one of the GPs ha..."
+  },
+  {
+    "id": "adzuna-5942773668",
+    "title": "General Practitioner (VR GP) – Newcastle, NSW (DPA Position)",
+    "company": "HealthcareLink Recruitment Support Partner",
+    "logoInitial": "H",
+    "location": "Newcastle, NSW",
+    "state": "NSW",
+    "category": "healthcare",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "$374,400 AUD",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "253111",
+    "posted": "2026-10-27",
+    "slug": "newcastle-general-practitioner-vr-gp-newcastle-nsw-dpa-position-482-186-sponsorship",
+    "url": "jobs/newcastle-general-practitioner-vr-gp-newcastle-nsw-dpa-position-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/5942773668?utm_medium=api&utm_source=13c876f1",
+    "description": "The Practice Due to a long-term doctor retiring, this private billing clinic is looking for a GP to take over the established patient list and be part of a team that provides high quality healthcare. The practice is well..."
   },
   {
     "id": "adzuna-5942044654",
