@@ -6,6 +6,32 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
+    "id": "adzuna-6029694650",
+    "title": "GCP Network engineer",
+    "company": "Ampstek",
+    "logoInitial": "A",
+    "location": "Sydney, NSW",
+    "state": "NSW",
+    "category": "technology",
+    "visas": [
+      "482",
+      "186"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 186 ENS"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "263111",
+    "posted": "2027-01-03",
+    "slug": "sydney-gcp-network-engineer-482-186-sponsorship",
+    "url": "jobs/sydney-gcp-network-engineer-482-186-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6029694650?utm_medium=api&utm_source=13c876f1",
+    "description": "Google Cloud Platform Network Engineer Key Job Description Responsibilities Build, automate, and maintain secure, scalable infrastructure and workloads on Google Cloud Platform (GCP). Partner with engineering and securit..."
+  },
+  {
     "id": "adzuna-6028088291",
     "title": "Qualified Stonemason",
     "company": "CJ Recruitment Global",
