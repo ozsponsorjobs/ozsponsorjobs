@@ -1346,7 +1346,7 @@ def revalidate_existing_job(job: dict) -> bool:
     ok, reason = validate_job(candidate)
     if ok:
         return True
-    if reason == "no Australian state/city evidence" and candidate.get("state") in AU_STATES and candidate.get("city"):
+    if reason == "no Australian state/city evidence" and candidate.get("state") in AU_STATES and candidate.get("city") and validate_job({**candidate, "location_raw": f"{candidate.get('city', '')}, {candidate.get('state', '')}"})[0]:
         return True
     if candidate.get("status") == "expired" and reason in ("Job description too brief.", "No valid sponsorship visa.", "Invalid salary range.", "Stated salary maximum is below the 79,423 CSIT."):
         return True
