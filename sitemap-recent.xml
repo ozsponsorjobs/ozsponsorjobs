@@ -3,7 +3,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.visamigrate.com/</loc>
-    <lastmod>2027-01-02T05:44:38Z</lastmod>
+    <lastmod>2027-01-02T14:29:55Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -111,12 +111,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.visamigrate.com/jobs/sydney-fy27-sales-intern-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
     <loc>https://www.visamigrate.com/jobs/sydney-speech-and-language-pathologist-bundaberg-482-186-sponsorship.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>hourly</changefreq>
@@ -125,12 +119,6 @@
   <url>
     <loc>https://www.visamigrate.com/jobs/sydney-speech-pathologist-ipswich-482-186-sponsorship.html</loc>
     <lastmod>2026-12-24</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.visamigrate.com/jobs/sydney-sales-director-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-23</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -167,12 +155,6 @@
   <url>
     <loc>https://www.visamigrate.com/jobs/sydney-content-marketing-manager-482-186-sponsorship.html</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.visamigrate.com/jobs/melbourne-intern-project-engineer-482-186-sponsorship.html</loc>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -215,6 +197,24 @@
   <url>
     <loc>https://www.visamigrate.com/jobs/melbourne-senior-associate-migration-services-482-186-sponsorship.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.visamigrate.com/jobs/sydney-consultant-emergency-medicine-australia-nswvicqld-other-482-186-sponsorship.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.visamigrate.com/jobs/sydney-personal-care-worker-482-186-sponsorship.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.visamigrate.com/jobs/melbourne-paediatric-occuptational-ther-482-186-sponsorship.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>

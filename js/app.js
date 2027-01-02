@@ -6,32 +6,6 @@
 // Sample Australian Visa Sponsorship jobs
 const JOBS_DATA = [
   {
-    "id": "adzuna-6028175423",
-    "title": "Head Waiter",
-    "company": "Employer Sponsored Jobs",
-    "logoInitial": "E",
-    "location": "Australia, WA",
-    "state": "WA",
-    "category": "management",
-    "visas": [
-      "482",
-      "494"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 494 SESR"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2027-01-02",
-    "slug": "australia-head-waiter-482-494-sponsorship",
-    "url": "jobs/australia-head-waiter-482-494-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6028175423?utm_medium=api&utm_source=13c876f1",
-    "description": ""
-  },
-  {
     "id": "adzuna-6028088291",
     "title": "Qualified Stonemason",
     "company": "CJ Recruitment Global",
@@ -474,32 +448,6 @@ const JOBS_DATA = [
     "description": "For the past 25 years, ProPharma has improved the health and wellness of patients by providing advice and expertise that empowers biotech, med device, and pharmaceutical organizations of all sizes to confidently advance ..."
   },
   {
-    "id": "adzuna-6018592670",
-    "title": "FY27 Sales Intern",
-    "company": "Cisco",
-    "logoInitial": "C",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-12-24",
-    "slug": "sydney-fy27-sales-intern-482-186-sponsorship",
-    "url": "jobs/sydney-fy27-sales-intern-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6018592670?utm_medium=api&utm_source=13c876f1",
-    "description": "Please note this posting is to advertise potential job opportunities. This exact role may not be open today but could open in the near future. When you apply, a Cisco representative may contact you directly if a relevant..."
-  },
-  {
     "id": "adzuna-6018479230",
     "title": "Speech and Language Pathologist - Bundaberg",
     "company": "konnecting",
@@ -550,32 +498,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-speech-pathologist-ipswich-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/6018479235?utm_medium=api&utm_source=13c876f1",
     "description": "Our client is one of the trusted providers of disability and allied health services, committed to providing exceptional healthcare services to the local community. Takes pride in a patient-centered approach and dedicatio..."
-  },
-  {
-    "id": "jooble-6834774798898818686",
-    "title": "Sales Director",
-    "company": "Foundry",
-    "logoInitial": "F",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "131112",
-    "posted": "2026-12-23",
-    "slug": "sydney-sales-director-482-186-sponsorship",
-    "url": "jobs/sydney-sales-director-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/6834774798898818686",
-    "description": "&nbsp;...new business opportunities. You will be responsible for identifying, pursuing, and closing complex, high-value advertising, media, <b>sponsorship,</b> and event marketing opportunities with technology vendors, s..."
   },
   {
     "id": "jooble-5436444545297602807",
@@ -656,6 +578,32 @@ const JOBS_DATA = [
     "description": " Automotive design leads with 8+ years at OEMs or Tier 1 suppliers create original CNC part packages for a client project, and no AI experience is required. What makes this version automotive is the background it asks fo..."
   },
   {
+    "id": "adzuna-6015969264",
+    "title": "Admin and Operations",
+    "company": "Nawarddeken Academy",
+    "logoInitial": "N",
+    "location": "Darwin, NT",
+    "state": "NT",
+    "category": "management",
+    "visas": [
+      "482",
+      "494"
+    ],
+    "visaLabels": [
+      "Subclass 482 TSS",
+      "Subclass 494 SESR"
+    ],
+    "salary": "",
+    "type": "Full-time",
+    "verifiedSponsor": false,
+    "anzsco": "",
+    "posted": "2026-12-22",
+    "slug": "darwin-admin-and-operations-482-494-sponsorship",
+    "url": "jobs/darwin-admin-and-operations-482-494-sponsorship.html",
+    "apply_url": "https://www.adzuna.com.au/details/6015969264?utm_medium=api&utm_source=13c876f1",
+    "description": "Nawarddeken Academy runs schools in homeland communities in West Arnhem Land, where Bininj students learn on their own Country. Our Darwin office keeps the schools supported, supplied and compliant, so teachers and famil..."
+  },
+  {
     "id": "adzuna-6015968013",
     "title": "Bookkeeper / Admin Officer - Part Time",
     "company": "11 Recruitment",
@@ -732,32 +680,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-content-marketing-manager-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-6470056902581792841",
     "description": " About Buildkite \r\n Buildkite's CI platform is trusted by the world's leading engineering teams, helping ship software used by more than 1 billion people every day. Companies including Canva, Meta, Mistral AI, and NVIDIA..."
-  },
-  {
-    "id": "adzuna-6011913976",
-    "title": "Intern - Project Engineer",
-    "company": "GE Vernova",
-    "logoInitial": "G",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "254415",
-    "posted": "2026-12-20",
-    "slug": "melbourne-intern-project-engineer-482-186-sponsorship",
-    "url": "jobs/melbourne-intern-project-engineer-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/6011913976?utm_medium=api&utm_source=13c876f1",
-    "description": "Job Description Summary The intern will mainly assist with Wind Farm project engineering coordination, support Civil and Electrical Balance of Plant (BoP) activities, and help with grid testing and commissioning coordina..."
   },
   {
     "id": "jooble-3239226398031033595",
@@ -2840,32 +2762,6 @@ const JOBS_DATA = [
     "description": "Senior Specialist Mine Engineering Full Time 1d ago , from Gold Industry Group Careers At AGA, we value diverse perspectives. If you're ready to take on challenges and make an impact, we'd love to hear from you - even if..."
   },
   {
-    "id": "jooble-5531901451773799026",
-    "title": "Architect",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "engineering",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$59,280 - $98,800 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "232111",
-    "posted": "2026-12-05",
-    "slug": "sydney-architect-482-186-sponsorship",
-    "url": "jobs/sydney-architect-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/5531901451773799026",
-    "description": " Architects with a degree and strong hands-on Revit and BIM experience review AI-generated architectural content for a customer's AI training project. They check Revit workflows, drawings, models, details and constructio..."
-  },
-  {
     "id": "adzuna-5990452282",
     "title": "Orthodontist",
     "company": "Zest Business Group",
@@ -3230,32 +3126,6 @@ const JOBS_DATA = [
     "description": " Industrial parts specialists identify replacement parts for an AI project that tests models on real industrial photos, nameplates and records. Working from a picture, a nameplate, a description of a worn part or a catal..."
   },
   {
-    "id": "jooble--6130565105236822466",
-    "title": "Growth Marketing Manager",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$39,520 - $79,040 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "131112",
-    "posted": "2026-12-03",
-    "slug": "sydney-growth-marketing-manager-482-186-sponsorship",
-    "url": "jobs/sydney-growth-marketing-manager-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-6130565105236822466",
-    "description": " Growth and lifecycle marketers write realistic marketing tasks for a micro1 AI training project and grade AI-generated strategies on acquisition, activation, conversion and retention. The work includes reviewing custome..."
-  },
-  {
     "id": "jooble-7211342990421827122",
     "title": "Marketing Director",
     "company": "micro1",
@@ -3280,58 +3150,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-marketing-director-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/7211342990421827122",
     "description": " Senior marketing leaders build realistic scenarios for a micro1 AI training project and evaluate AI output on marketing strategy, brand positioning, go-to-market plans, budget allocation, revenue forecasts and growth de..."
-  },
-  {
-    "id": "jooble--8800046821785280831",
-    "title": "Marketing Analytics Lead",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$39,520 - $98,800 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-12-03",
-    "slug": "sydney-marketing-analytics-lead-482-186-sponsorship",
-    "url": "jobs/sydney-marketing-analytics-lead-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-8800046821785280831",
-    "description": " Marketing analysts and performance marketers create realistic analytics tasks for a micro1 AI training project and test how well AI reads performance data, measures campaigns and turns findings into business recommendat..."
-  },
-  {
-    "id": "jooble-9208271809286298807",
-    "title": "Product and Commercial Marketing Lead",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$39,520 - $98,800 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "225113",
-    "posted": "2026-12-03",
-    "slug": "sydney-product-and-commercial-marketing-lead-482-186-sponsorship",
-    "url": "jobs/sydney-product-and-commercial-marketing-lead-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/9208271809286298807",
-    "description": " Product, commercial and performance marketers create realistic marketing scenarios for a micro1 AI training project and grade AI output on positioning, launches, messaging, competitive analysis, pricing, budgets and rev..."
   },
   {
     "id": "adzuna-5987148746",
@@ -4374,32 +4192,6 @@ const JOBS_DATA = [
     "description": "Lexington Medical, Inc. is a medical device company developing and manufacturing minimally invasive surgical stapling solutions in the Boston area. With the highest standards in design engineering and smart manufacturing..."
   },
   {
-    "id": "adzuna-5946912334",
-    "title": "Qualified Baker",
-    "company": "Building Bridges Patisserie Cafe",
-    "logoInitial": "B",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$78,000 - $80,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351111",
-    "posted": "2026-11-27",
-    "slug": "sydney-qualified-baker-482-186-sponsorship",
-    "url": "jobs/sydney-qualified-baker-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5946912334?utm_medium=api&utm_source=13c876f1",
-    "description": "We are a family-run Italian-French-style bakery and patisserie, passionate about creating handmade products from scratch using premium ingredients and fresh Tasmanian produce. Our range includes artisan breads, viennoise..."
-  },
-  {
     "id": "adzuna-5947148458",
     "title": "Automotive Mechanic / Technician",
     "company": "konnecting",
@@ -4634,32 +4426,6 @@ const JOBS_DATA = [
     "description": "General Practitioner (VR GP) | FSP/PEP Registrars| 70% Billings| DPA/MMM3 | Mount Gambier SA VR General Practitioner (FRACGP/FACRRM) or PEP Registrars (Level 3 Supervision) looking to join a long-established GP-owned cli..."
   },
   {
-    "id": "adzuna-5953096491",
-    "title": "Poultry Collectors",
-    "company": "TLH Group",
-    "logoInitial": "T",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$54,080 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "sydney-poultry-collectors-482-186-sponsorship",
-    "url": "jobs/sydney-poultry-collectors-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5953096491?utm_medium=api&utm_source=13c876f1",
-    "description": "Looking for hands-on work? Ready to be part of a hardworking team? We’re on the lookout for reliable and physically fit Poultry Collectors to join our client’s team in Papakura! This is an active, hands-on role suited to..."
-  },
-  {
     "id": "adzuna-5954382205",
     "title": "Secondary Mathematics Teacher - Wide Bay-Burnett region - (Coastal)",
     "company": "Killeen Education Recruitment",
@@ -4892,58 +4658,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-food-and-beverage-attendant-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5961107428?utm_medium=api&utm_source=13c876f1",
     "description": "Job Identification: 230722 Job Category: Food and Beverage Job Schedule: Part time What We're Looking For  Previous hospitality or service experience preferred  Strong customer service skills and a warm, professional dem..."
-  },
-  {
-    "id": "adzuna-5961427817",
-    "title": "Speech Pathologist",
-    "company": "Jobsnvisa Anz",
-    "logoInitial": "J",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $120,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "253399",
-    "posted": "2026-11-27",
-    "slug": "melbourne-speech-pathologist-482-186-sponsorship",
-    "url": "jobs/melbourne-speech-pathologist-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5961427817?utm_medium=api&utm_source=13c876f1",
-    "description": "Job Title: Speech Pathologist Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Speech Pathologist is responsible for assessing..."
-  },
-  {
-    "id": "adzuna-5961428741",
-    "title": "Physiotherapy",
-    "company": "Jobsnvisa Anz",
-    "logoInitial": "J",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "healthcare",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $120,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "252511",
-    "posted": "2026-11-27",
-    "slug": "melbourne-physiotherapy-482-186-sponsorship",
-    "url": "jobs/melbourne-physiotherapy-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5961428741?utm_medium=api&utm_source=13c876f1",
-    "description": "Job Title: Physiotherapist Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (Skills in Demand (SID) Visa – Subclass 482) Role Overview We are seeking qualified a..."
   },
   {
     "id": "adzuna-5961429651",
@@ -5856,32 +5570,6 @@ const JOBS_DATA = [
     "description": "Job Overview Make world-famous Byron Bay your new home - Take advantage of a DPA position & visa sponsorship available at wo well-established private-billing clinics with a high-quality approach to care in Byron Bay! Abo..."
   },
   {
-    "id": "adzuna-5979759057",
-    "title": "Audit and Assurance Analyst",
-    "company": "konnecting",
-    "logoInitial": "K",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "finance",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$70,000 - $90,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "221111",
-    "posted": "2026-11-27",
-    "slug": "sydney-audit-and-assurance-analyst-482-186-sponsorship",
-    "url": "jobs/sydney-audit-and-assurance-analyst-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5979759057?utm_medium=api&utm_source=13c876f1",
-    "description": "Primary Role Statement An Audit Analyst is primarily responsible for coordinating staff members below them to coordinate the audit and deliver an audit file that addresses all key risks identified in conjunction with the..."
-  },
-  {
     "id": "jooble--599246196931369342",
     "title": "Senior Advanced NDT and Imaging Specialist",
     "company": "micro1",
@@ -5960,32 +5648,6 @@ const JOBS_DATA = [
     "description": " Curators, collection specialists, gallery and auction specialists and photo archivists review artworks and photographs, judging attribution, date, medium, edition and how each work should be shown and described. They fl..."
   },
   {
-    "id": "jooble-7018858800853040759",
-    "title": "Senior Metallurgist / Welding Inspector",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "trades",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$79,040 - $118,560 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "322313",
-    "posted": "2026-11-27",
-    "slug": "sydney-senior-metallurgist-welding-inspector-482-186-sponsorship",
-    "url": "jobs/sydney-senior-metallurgist-welding-inspector-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/7018858800853040759",
-    "description": " Metallurgists and welding inspectors decide whether micrographs, heat-treated parts, coatings, weldments and laser powder bed fusion builds meet the relevant standards, for a client in advanced manufacturing and materia..."
-  },
-  {
     "id": "jooble-5375962238101322380",
     "title": "Project Engineer/Senior Project Engineer ( MEP - Data Center Construction)",
     "company": "Turner & Townsend",
@@ -6062,32 +5724,6 @@ const JOBS_DATA = [
     "url": "jobs/sydney-regional-fleet-manager-482-186-sponsorship.html",
     "apply_url": "https://jooble.org/jdp/-6994881783455246129",
     "description": " About BYD \r\n BYD is a high-tech company devoted to technological innovations for a better life. BYD is dedicated to providing zero-emission energy solutions. \r\n As a leading battery-electric zero-emission vehicle (ZEV) ..."
-  },
-  {
-    "id": "jooble--1231112863261655923",
-    "title": "Senior Electronics Quality Engineer",
-    "company": "micro1",
-    "logoInitial": "M",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$79,040 - $118,560 AUD",
-    "type": "Temporary",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-27",
-    "slug": "sydney-senior-electronics-quality-engineer-482-186-sponsorship",
-    "url": "jobs/sydney-senior-electronics-quality-engineer-482-186-sponsorship.html",
-    "apply_url": "https://jooble.org/jdp/-1231112863261655923",
-    "description": " Electronics quality engineers share inspection know-how for a project on advanced assembly and inspection. You review PCB CAM and Gerber data for manufacturability, carry out IPC 610 and 620 visual inspections, analyze ..."
   },
   {
     "id": "jooble-2243966420575310298",
@@ -7156,32 +6792,6 @@ const JOBS_DATA = [
     "description": "Introduction Sheet Metal Fabricator – Visa Sponsorship Opportunity (Australia) Are you an experienced Sheet Metal Fabricator looking for an opportunity to work and build your career in Australia? We are currently recruit..."
   },
   {
-    "id": "adzuna-5961707717",
-    "title": "Head Chef, Sous Chef & Chef de Partie - Sponsorship Available",
-    "company": "Australia Chef Migration",
-    "logoInitial": "A",
-    "location": "Sydney, NSW",
-    "state": "NSW",
-    "category": "hospitality",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $90,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "351311",
-    "posted": "2026-11-12",
-    "slug": "sydney-head-chef-sous-chef-chef-de-partie-sponsorship-available-482-186-sponsorship",
-    "url": "jobs/sydney-head-chef-sous-chef-chef-de-partie-sponsorship-available-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5961707717?utm_medium=api&utm_source=13c876f1",
-    "description": "Are you an experienced Chef looking for your next career move? Do you want to work with an employer who will sponsor you through to the 186 visa? Are you currently on a 485 Graduate Visa or a 482 Skills in Demand Visa? A..."
-  },
-  {
     "id": "adzuna-5961428944",
     "title": "Disability Support Worker",
     "company": "Jobsnvisa Anz",
@@ -7206,32 +6816,6 @@ const JOBS_DATA = [
     "url": "jobs/melbourne-disability-support-worker-482-186-sponsorship.html",
     "apply_url": "https://www.adzuna.com.au/details/5961428944?utm_medium=api&utm_source=13c876f1",
     "description": "Job Title: Disability Support Worker Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Disability Support Worker provides perso..."
-  },
-  {
-    "id": "adzuna-5961428489",
-    "title": "Support Coordinator",
-    "company": "Jobsnvisa Anz",
-    "logoInitial": "J",
-    "location": "Melbourne, VIC",
-    "state": "VIC",
-    "category": "management",
-    "visas": [
-      "482",
-      "186"
-    ],
-    "visaLabels": [
-      "Subclass 482 TSS",
-      "Subclass 186 ENS"
-    ],
-    "salary": "$75,000 - $110,000 AUD",
-    "type": "Full-time",
-    "verifiedSponsor": false,
-    "anzsco": "",
-    "posted": "2026-11-11",
-    "slug": "melbourne-support-coordinator-482-186-sponsorship",
-    "url": "jobs/melbourne-support-coordinator-482-186-sponsorship.html",
-    "apply_url": "https://www.adzuna.com.au/details/5961428489?utm_medium=api&utm_source=13c876f1",
-    "description": "Job Title: Support Coordinator Location: Australia (Multiple Locations) Employment Type: Full-time / Permanent Visa Sponsorship: Available (SID Subclass 482) Role Overview A Support Coordinator works with participants of..."
   },
   {
     "id": "adzuna-5961428260",
